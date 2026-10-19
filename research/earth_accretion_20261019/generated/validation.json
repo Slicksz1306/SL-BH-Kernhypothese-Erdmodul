@@ -1,0 +1,118 @@
+{
+  "base_commit": "06edb1e05b7e4100447520cf74e836f3c204eb69",
+  "previous_research_hashes": "PASS",
+  "code_commit_blobs": 64,
+  "frozen_commit_and_worktree_artifacts": 332,
+  "snapshot_sha256": "bbc4b1580a3556fc2c4e7adce7c3429127bbe86d7e05f5d118032f221d8b0190",
+  "snapshot_status": "FROZEN_PARTIAL",
+  "changes_outside_new_study": [],
+  "tests": {
+    "new_earth_tests": {
+      "run": 13,
+      "errors": 0,
+      "failures": 0,
+      "skips": 0
+    },
+    "previous_research_tests": {
+      "run": 11,
+      "errors": 0,
+      "failures": 0,
+      "skips": 0
+    },
+    "cern_tests": {
+      "run": 212,
+      "errors": 0,
+      "failures": 0,
+      "skips": 0
+    },
+    "root_ci_tests": {
+      "run": 26,
+      "errors": 1,
+      "failures": 0,
+      "skips": 0,
+      "status": "BLOCKED_TEMP_DIRECTORY_PERMISSION"
+    }
+  },
+  "status": "PARTIAL_ENVIRONMENT",
+  "all_technical_gates_passed": false,
+  "scientific_status": "PARTIAL",
+  "controls": [
+    {
+      "variant": "H0",
+      "DOP853_max_error": 6.061817714453355e-14,
+      "energy_residual": 1.9984014443252818e-15
+    },
+    {
+      "variant": "H+",
+      "DOP853_max_error": 6.838973831690964e-14,
+      "energy_residual": 2.220446049250313e-15
+    }
+  ],
+  "core_mass_quadrature_relative_error": 0.0,
+  "hydrostatic_derivative_relative_errors": [
+    3.4898972600672096e-11,
+    1.7319479184152442e-14,
+    2.1338486533295509e-13
+  ],
+  "compensation_quadrature": {
+    "normalization": 1.0,
+    "second_moment_over_R2": 0.3333333333333333
+  },
+  "source_sha256": {
+    "earth_bounds.py": "a002c696512c879a493fad14b783d4d9c97fefff7eab73ed26061110ef14f68b",
+    "prem_core_excerpt.csv": "11173d49c52e0adbbebd3586578fe1e092fe294e18d25f9bbd1dcd863d36a9c8",
+    "run_earth_study.py": "bdb907b6242888770020a2332bb29138dee60442fddb90f69604d13db696e884",
+    "test_earth_bounds.py": "7a77106d4c2f1a66fbae86ce376f7a04146aeddbb42bfd6110468fcd762ee7f9"
+  },
+  "constants_dimensions": {
+    "P_H": [
+      1,
+      2,
+      -3,
+      0
+    ],
+    "Mdot": [
+      1,
+      0,
+      -1,
+      0
+    ],
+    "T_H": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "r_s": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "alpha": [
+      3,
+      0,
+      -1,
+      0
+    ]
+  },
+  "uncertainties": {
+    "G_relative_standard": 2.2474266964325848e-05,
+    "heat_reference_TW": 47,
+    "heat_published_uncertainty_TW": 2,
+    "age_reference_years": 4540000000.0,
+    "capture_rate": null,
+    "deposition_fraction": null,
+    "half_mass_threshold_age_relative_sensitivity": 0.3333333333333333,
+    "half_mass_threshold_G_relative_sensitivity": -0.6666666666666666
+  },
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "numpy": "2.5.2",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.1",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "resources": "local CPU; no GPU/QE; no network during generation"
+  },
+  "elapsed_s": 19.90857049999977
+}

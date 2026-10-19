@@ -1,0 +1,21 @@
+{
+  "cern_tests.txt": "02e7a1e394bfaa3690a9a63ffd09e95c1b16145836b920eebe10a5ca1b4e98ab",
+  "compensated_gravity.csv": "bd4f8399ca5d44822daa398c8869ca7616385b4911b575535f12ebf9aa30d5c9",
+  "conditional_bounds.png": "d76ae9a073bbf42512aa4f7df34aa5cbd1842ed70b8932ed06c0991468fd9239",
+  "conditional_bounds.svg": "1fc3fe3a82a30d4857bb337093d797789e822d268ecc7fb09b95529e98c68580",
+  "convergence.csv": "94cc9959818e7089e0a025f27f32c05dfc153aac64fa63d4fab9bd1dc5824604",
+  "earth_control.png": "17d465bbc33650129802e07a95fc4da475480bfe95d5e234bedcaec0e046283c",
+  "earth_control.svg": "d72a4abf9995ca5da73dd32510c0782233e4d0be755da5c7dcde269911daa8e1",
+  "geological_bounds.csv": "d0f835134af5ce372dfdb05ea3f627f09ba3bba8e151f13252e146e605caf051",
+  "long_time_comparison.png": "9a4282d066462d98683eb7ae2010da081eeb61e96e21f83b1c8bf6b8e9165719",
+  "long_time_comparison.svg": "217facc6786356afabc052cb9c437b0d3889d5790673fa9b5848f24a6b101867",
+  "new_earth_tests.txt": "2401b9b20f1a8415c0105e1d8dc155045f283b76ea1a3bcec0ed2f850e6fb2f6",
+  "no_SL_core_reference.csv": "05d97479314321454f951fc6f9447ad49f376077d8bb246441a998ecb30103eb",
+  "paired_geological_reference.csv": "e0d20880cc47f8e74b5317a05b39258e721b131421c0d775ba67ce9ca0bffa9f",
+  "previous_research_tests.txt": "11bf728ebd5802191e3889d77286e75598b0f1d75d548f537b0a96257ed294fe",
+  "regime_checks.csv": "9ac964465872194416b4652228a9851a822dbd579585aabc46becb5d767325de",
+  "results.json": "54c2664c6a07cf8e65191317f4b261cbc3e0e8179e319672f78d06aa4bbb21e7",
+  "root_ci_tests.txt": "23fc6a5ddfa26267338ec04916385ee97af7b7c44243747d025aab08d3c79b74",
+  "vacuum_time_comparison.csv": "018e23ce5158850909c0620860c152f49e5aabfc5053599290312f287a854e5c",
+  "validation.json": "1d0f25e982b7977be30c8255e0c99589bf50adad2e203529b45e47c1452b56d7"
+}
