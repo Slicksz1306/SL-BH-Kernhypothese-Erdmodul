@@ -1,0 +1,494 @@
+{
+  "base_commit": "c9876a25d06a37cff55278e9f8753113dc272d2f",
+  "code_manifest_entries": 64,
+  "snapshot_artifacts": 332,
+  "snapshot_status": "FROZEN_PARTIAL",
+  "snapshot_sha256": "bbc4b1580a3556fc2c4e7adce7c3429127bbe86d7e05f5d118032f221d8b0190",
+  "fresh_worktree_frozen_bytes": "PASS",
+  "fresh_worktree_code_exact_bytes": 10,
+  "fresh_worktree_code_eol_only": [
+    {
+      "path": "outputs/a35_cern_layer/.gitattributes",
+      "commit_sha256": "4f9462d42759e482b08a4e934df853c298f664dae2f4887e36f484d309cb84de",
+      "worktree_sha256": "25d56df1ac9160f302a47957c878ac769e0f8e387a97a5785735378e545d2f31",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/COLLIDER_README.md",
+      "commit_sha256": "d5183e94884582db0dbb83597159b62c2d9955fef18c8d7d2beef784e347973d",
+      "worktree_sha256": "8c92d153d89c19087f07e4f825ab0dac95e1416fffce2be5f810e7019d90dc61",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/dependency-lock.txt",
+      "commit_sha256": "79b7f1b38f2ae8645f05d4aa82698999042c7c6658a7d9540e18769a79e64fe9",
+      "worktree_sha256": "e0a6039ca6bed652007c10f5a7cbdcdd39392fbc41b099b2606e23d9c08c3379",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/pyproject.toml",
+      "commit_sha256": "85b22c80659e6eedd58c9b1939efb8ae42e265e40f4f80b52cfc814c0bc454e9",
+      "worktree_sha256": "6710c055fe27238e88d1c6479183c1e54dd86167bca7d3b936c2ad028afdcdcb",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/README.md",
+      "commit_sha256": "859ecc507f6dd18d836c43c01c95ac5a97659cd88db1c3e440f7f15c63f4461d",
+      "worktree_sha256": "25a21cc7dd0a4edad0960ad9645ef71f3130f5a8b62571de5d57e35cf594cf19",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/requirements-collider.lock.txt",
+      "commit_sha256": "5a75736eb2ae1450c0698784951062a49cdcf2078cc8e6ac5da2ab39dacd7887",
+      "worktree_sha256": "6af0e7a83b40693fdaa4d5cdf39baefeb194b4f9331ba877132d75fa80da5a4a",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/schemas/common.schema.json",
+      "commit_sha256": "fe35b394d717931217a9e97891d7ff28800e745ff727f5407257c64465318211",
+      "worktree_sha256": "1cdab282ea7e5c88f641de780152f68a12860959235f7788a0743c552020a855",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/sl_constraints/__init__.py",
+      "commit_sha256": "a609924ebf57772b50e055961839456a31b92bed35be684bb0dff57f455fbd58",
+      "worktree_sha256": "cc7b7d9437824ad3966b448176d653669a1503edf33ad67d75a5e8bf24cff13d",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/sl_constraints/a35/__init__.py",
+      "commit_sha256": "7dc43a2ce5a8c5afff4a42236d4a9a1f7faf9e42c357af8549b3fe9feb57b347",
+      "worktree_sha256": "306d5f7b61a7d3f6f14a724613d28e82985d090ca3c56a0cba5856227aa5d4dc",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/sl_constraints/a35/ledger.py",
+      "commit_sha256": "7d1d10f3a131aeb5be67c395702501b075772f18e55374f80e6501f7fa3127d5",
+      "worktree_sha256": "02d3f853c869544a44cdbef15c289e3062021326678d388715a40d0f449009b5",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/sl_constraints/a35/material.py",
+      "commit_sha256": "542ba399fb06f00458e9b53c72e7224286fffba06c71b7ecb156474c25856ebc",
+      "worktree_sha256": "11ac9e8fc7cd3d69876c1b566bb8f1f389b9be2dff25b2ff1285ace1cb388478",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/sl_constraints/a35/readiness.py",
+      "commit_sha256": "7c684ebaab2e56ddf36f9e361316f996cefb8412c4a2fd1049f30ce3236dbd25",
+      "worktree_sha256": "0593c06154df6c4d573341c8021e9856f6c3ce7d164d1a2a7b16ce7876443e8d",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/sl_constraints/collider/__init__.py",
+      "commit_sha256": "3ed68c4f01441c03029ea52ccb9550ef3857c303a5a9ad97c51f997d46c636b8",
+      "worktree_sha256": "d50400249d64e39a799f476a04d4318287c8f3e821777d935459f79b250c9ad1",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/sl_constraints/collider/benchmark.py",
+      "commit_sha256": "155e360e3724298eea1c9ea1f4628c43a67c2f8308616394a3a7d661a254b2ea",
+      "worktree_sha256": "59958ba09c16b6c430929abe72469359309e43382559b3fa8b5fa67d4859fc96",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/sl_constraints/collider/contracts.py",
+      "commit_sha256": "7feb11751cadd8bc50ce8a2107cf8935b68ef03cfacbb743311914c68e60fe8f",
+      "worktree_sha256": "733e1df865eb072511a69e737587c5531d44738075c59e15f507711ea08f87c0",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/sl_constraints/collider/coverage.py",
+      "commit_sha256": "070a6ca513d4fb1f20af892b7881011462a669653ce45dcbe313b4c32f4a30b5",
+      "worktree_sha256": "0ea0593ec89a1c7bbde77a2e0b6688b89235afd1f6f26789959561f6f3a175c1",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/sl_constraints/collider/extraction.py",
+      "commit_sha256": "aad90c2830e58ef6b09b555fb87490e479b7c372718094b47e4bfe980cd80d95",
+      "worktree_sha256": "3fcecea3efdd3f6287027f660f5d2c539ebf0689a0991ce98e3c36e1a0de0ea8",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/sl_constraints/collider/normalize.py",
+      "commit_sha256": "b440319c83061e7f6c2f2346d3e583bd60d105fac5135d9f399dc759ae99e29a",
+      "worktree_sha256": "74ae5b8f4ce8ce8a72f7b3c41f8f7c16e2ceecdfbca046d8693878239b95befd",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/sl_constraints/collider/reproduce.py",
+      "commit_sha256": "c12cd0a89146623bc0f5252716fdc66dca422a803b1b3b6884bb3c94d23376a4",
+      "worktree_sha256": "f6efee49830ef13846ac33ffd596f18977d67882d128a4c84a5c59c6bc2edd89",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/sl_constraints/collider/schema_document.py",
+      "commit_sha256": "e7c1966a3eab0e723c843800669857f16670e79aca1ef55108d9f66e69e1feb2",
+      "worktree_sha256": "4ebd66808f4655b0d0facb58386458daf0da9f71a3a1c3353ff28a79b4b78605",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/sl_constraints/collider/sources.py",
+      "commit_sha256": "d47191ce69f5120989d84cce5fa9793fdfff13d45f18812c2f71095a21c90724",
+      "worktree_sha256": "fd68bb9b8efdfbf9a7381afd827ba52600d57d2bc3dbb70116ae75bfad75e119",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/sl_constraints/common/__init__.py",
+      "commit_sha256": "af640e32a5ba0052b78c2500248a75b93a876238e2ee251496860f02a61f8c82",
+      "worktree_sha256": "00dab73e97eee38ff1a27d038a9f63418ff6322a1ec8cdba5f28a981ee35a1b4",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/sl_constraints/common/numerics.py",
+      "commit_sha256": "dad9f2f511b968456dad12203d84d90a0b51118d02e30e59a931dec5e81984a9",
+      "worktree_sha256": "760ece3071f79627406da2a39c8c3926f059f0df5ca840d13205323ef236b0ce",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/sl_constraints/common/provenance.py",
+      "commit_sha256": "45ec359f995cfb6dd9d279101f92f5a3c78a74ddd15d261f0836b7b20e826288",
+      "worktree_sha256": "ce70056afc18d9faffb3ac1f321e4e27240d26fede580e99dfbc3e15811cd6e8",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/sl_constraints/common/schema.py",
+      "commit_sha256": "cce0333f5b00d41fa6a82071d581160751d4d36924095e8a1e36f1b7c0251457",
+      "worktree_sha256": "5e5b6482624a9bb88adc5b585b544c788f9f8417d15c2201c23c622d98b93955",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/sl_constraints/common/types.py",
+      "commit_sha256": "f93cc5255bc0ce324c074857a5552ce8eed5d8567b53049d3df15b2f329aeb18",
+      "worktree_sha256": "0340c8cf29f586b5c044924656ef14049764023338577613034ed57dc68eb9e5",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/sl_constraints/common/units.py",
+      "commit_sha256": "b1f272d92932cf023f06e475ff713fdb9c4f0fd5653bf5bde5d8d5ec936b5592",
+      "worktree_sha256": "e9602e2e2724d3d5223a6fe95f4b90807367fdce327f9927c93977c304dee468",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/tests/collider_fixtures.py",
+      "commit_sha256": "fb31f568b3bfabf2f94bc30a4e95e8acabd465bdd3cfdfe3fe6086fb3d3e5afa",
+      "worktree_sha256": "55b2b646938180612cafec2a9a1c66fb4077f779eb82d9e5935011b486f1982b",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/tests/fixtures.py",
+      "commit_sha256": "4f3f1c3c5b03d07a2d4c2f3a9d441b8fc811d5e496cdc447ae795237027dadb9",
+      "worktree_sha256": "e1f1bbb11385aa0d1a6031a0801d365a9b74d0365a4429cade6285dcc24da5ff",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/tests/test_benchmark_schema.py",
+      "commit_sha256": "bbfc57e656a6e9bb97c4e5ef7b5d2ee12a8334cd847d3d54b7b55f2e5ee6d338",
+      "worktree_sha256": "c5e121a3f1b43e31a0875a94aeb5f3625f72e619890685452187262b98e220ae",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/tests/test_collider_reproduction.py",
+      "commit_sha256": "9ba6d3144b676e554ae66e3b758708c1a4640bdb2dfce68ae6299e07cb558b2d",
+      "worktree_sha256": "d9b3673d2b733b34b0980be2506c69c1deaec440f0864bb5392cfab7d3358eb5",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/tests/test_collider_review.py",
+      "commit_sha256": "10a5883f538ce5e1d2ce41dea12373fada096e4b73cb97eebfd9a31732ac4e4f",
+      "worktree_sha256": "d8590864bae27ea7f186b7fbb8efb7fc3de0ec542aea3cb4bd0962c3c918d8d4",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/tests/test_contracts_units.py",
+      "commit_sha256": "95802050b6f95d16b2a72f46e04710c56d31ce3837175191892965a332cb89b7",
+      "worktree_sha256": "cf38b81ca0bd8dfd72a195fd8d830779190d53671cf59cc3cd478be85e6ec52a",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/tests/test_http_receipts.py",
+      "commit_sha256": "ee5227afa17d4555881cf1982708f1b2a6b2f6aaf2abc71fb0753fb1288983a0",
+      "worktree_sha256": "5882a781210bbd1b9b7bae120150c248fce31f1b6fa7c835231fa08ae31fc5cf",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/tests/test_ledger.py",
+      "commit_sha256": "301084c55bd213871176238ac4f0ccef7bb95991bcaf52e465a92df593f5a399",
+      "worktree_sha256": "9156ad791701cdcd75252e46f9ec6f5d47c348280dedc269795e3e1eb80d78de",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/tests/test_local_integration.py",
+      "commit_sha256": "ec6f387846cad3745602ad99e6864960eceb3dae3cf7cce859db04b24c2b7829",
+      "worktree_sha256": "b28c84b563483998b680d4122897dbd37912b84b26bab5ba997a58819632953c",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/tests/test_material.py",
+      "commit_sha256": "66f8d33f8c0f1988a2383439e0dd588179cbbba6a40bdcc2f7a26d4ffe34615c",
+      "worktree_sha256": "3900c503fa8883d3ffc586f0b0993773ecd363a2f9fc3527c72ae6d3bbf620ca",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/tests/test_normalize.py",
+      "commit_sha256": "9acec7ccfa382b8fb9fda331e976602957b50c04ef47a4acbea2015490f5a84d",
+      "worktree_sha256": "471cb28093def2f8ba18fd0ae4d24b3dcc94e943e0582ab3c4d17664ae36daaa",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/tests/test_provenance.py",
+      "commit_sha256": "3810e5d96d87f3d2a4552cde2948c2137588936a726991faf5f991bad6bcb734",
+      "worktree_sha256": "f60157ae193aff0ced624b858ed21342f57a8b25bdc641bb846c2984273102c8",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/tests/test_readiness_boundaries.py",
+      "commit_sha256": "81cedf75c88ccb3d3f4bcfa5242da7de0b9dc3749f4b47daa78dba6f5987db7f",
+      "worktree_sha256": "cd0355b753f0f0c5b0df46a18caea30bb779fbf6cd542ac3709dac6b711b1d57",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/tests/test_review_guards.py",
+      "commit_sha256": "dedaf0a63f1095c4e99483601ec320f3fe6d6637394ce3e6602b4cf1968be747",
+      "worktree_sha256": "59d01fbf6454f63fc63f36444f796b5722cf110d18e49f5753b25cba00a3bbcf",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/tests/test_source_ingestion.py",
+      "commit_sha256": "a7f7cf024aaec73a685c27f6eb58c1c3fffa70167ed5c22a238df55ce4f5508a",
+      "worktree_sha256": "05d32d83085cb22b5a1428d8ac6b89f4dbf4114b56eff85ecad97ffe3e307e06",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/a35_cern_layer/tests/test_wire_and_domain.py",
+      "commit_sha256": "88bad7693e0728b69d012caf8f17606f05bc050a610634d0847a3d3c1a410bd6",
+      "worktree_sha256": "4a02e5bbda2ab425543f066a19eb16f8b284636806327486570a26ebbe245204",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/CERN_DATA_LAYER_IMPLEMENTATION_REPORT.md",
+      "commit_sha256": "cf2f75f95ca8ac915fa07ca89e728b56cd02e20bdd7b96acf0d9e29d2a5012fc",
+      "worktree_sha256": "a2664431cd26908902c1bd602c12d8ef947b76fbfb09e75a4ccf607d165d2345",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/CERN_FINAL_CODE_RECHECK.md",
+      "commit_sha256": "171cb1cc4cc0ec20de927928d53aa147540f63f645d405e1555609225caceef6",
+      "worktree_sha256": "e720eb7d4f8e44085d750236a98a389a8d030d3c2421e9c76139a042f5c0087d",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/CERN_GITHUB_SYNC_PREPARATION.md",
+      "commit_sha256": "b9fe9947370b23a9216b2a013737cf6d1bac8384afbb7b8a0b3a09728318709d",
+      "worktree_sha256": "3523f700cddd275e4e3dc19923bd84b3d27c9c60f9d6506aba00c09bec17a56d",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/CERN_INDEPENDENT_REVIEW.md",
+      "commit_sha256": "70311780cec26d00527797266f82830154921baac1ee58455e6317ce152717b1",
+      "worktree_sha256": "15088d222659b9a1621eeb8406a34794baf7a7dd1964d1ff0eb56eed3c5422e0",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "outputs/HEPDATA_RETRIEVAL_DIAGNOSIS.md",
+      "commit_sha256": "2761c6da3b331945fb49d62d492cae4b50c57252cf69703d65aec14557bf8b46",
+      "worktree_sha256": "bf79d5224a723c9bf618172dbbd5eaf529daf4dca10504408f4d463400ba20a4",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "work/acquire_collider_sources.py",
+      "commit_sha256": "501632d0eef650a892d62b3503b5b284268d168612ba3c9179534430b343473e",
+      "worktree_sha256": "04b85d308bbfc5bb25109de5bd1239e3a3e09ad238eb0fbaeb06b43cdebefc42",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "work/build_collider_snapshot.py",
+      "commit_sha256": "dec4132cd3186b8f3e07d8b4d802d96a4453450b4307b27f1ddc859884ed1905",
+      "worktree_sha256": "dbfdfb657f8ef2f712daab585b625d7be4516f71c977337c8d23e0225bd154cb",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "work/finish_collider_acquisition.py",
+      "commit_sha256": "fd79e642a65b41650004b82282b06ec185b630962973bc79a553545b113c68df",
+      "worktree_sha256": "dc339cee980e3bd63cbe9cf866d5b3cfcbdbff6cfc01560291a1824055a5853f",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "work/recheck_hepdata.py",
+      "commit_sha256": "e2ad2845ecb60fefdd339cb70aac8960ac5bb4d11aeb1847924ac8daa62b21d9",
+      "worktree_sha256": "37f04efcf5643db8113b512bbb497a09c1f2f2b71d99d47ee9ea3a78e38cb015",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "work/run_collider_final_tests.py",
+      "commit_sha256": "b3de2bba474ae2888d399a3dc45bb961bd39e62b65310b82704d32044af3e5e9",
+      "worktree_sha256": "2bf9394c4041f49d2fc682e511cd9fb18395eeeaee847512b2360409b70371eb",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    },
+    {
+      "path": "work/verify_collider_delivery.py",
+      "commit_sha256": "3abd836869c5a53c59f200446f920eab7055a824c9e3d3c5083aa99197bcb166",
+      "worktree_sha256": "fcf516b33ab095b0125d39c0484965df0ef284d77620122155bbed9d86189a93",
+      "cause": "CRLF_CHECKOUT_OF_LF_BLOB"
+    }
+  ],
+  "fresh_worktree_code_unexplained": [],
+  "historical_manifest_sha256": "797e0285fb4425b96a511f581fbe8cbaef8853f61e00ca216e07dca1e63382df",
+  "integration_manifest_sha256": "6cd436e4623fe414bf0affd1c0dd80fe3d4f40f0b94d3c7d259b8db287b7031d",
+  "scope_changes_outside_study": [],
+  "project_sources_commit_byte_sha256": {
+    "THEORIE.md": "c011b7ea9312fe41c460b36698a3336659131c42f95103ced5d41bf9b513b47d",
+    "README.md": "eaae792d2def428e895a2816b263868ac060427ea8e20acf5f78cb7ee07c8ab4",
+    "TEST_STATUS.md": "c93c24df5eba744b7cb45ff8caf45fec8347cd6b80025b7439b9afa7d26f39f8",
+    "STAGE3_95B_A35_WDM_CHARGE_CLOSURE_SPEC.md": "131cfc48301dd5e8ee6a93a346e35f0345212e8c831e6712d5e291ca70f57df5",
+    "STAGE3_95C_A35_WDM_THEORETICAL_CLOSURE_ARCHITECTURE.md": "3cfb0592c39a0ab646d3b6c5e7c4690a8d6cf99d60d0643cdf6501a42a57c399",
+    "outputs/HEPDATA_RETRIEVAL_DIAGNOSIS.md": "2761c6da3b331945fb49d62d492cae4b50c57252cf69703d65aec14557bf8b46"
+  },
+  "new_tests": {
+    "run": 11,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0
+  },
+  "collider_regression": {
+    "run": 212,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "returncode": 0
+  },
+  "validation_status": "PASS",
+  "numerical_status": "PASS_FOR_CONDITIONAL_REFERENCE_ONLY",
+  "scientific_status": "PARTIAL",
+  "earth_and_collider_predictions": "UNDEFINED",
+  "max_energy_residual_over_M0c2": 1.4432899320127035e-15,
+  "independent_DOP853_controls": [
+    {
+      "beta": 0,
+      "variant": "H+",
+      "RK4_vs_DOP853_max_abs_x": 8.22897305852166e-13
+    },
+    {
+      "beta": 0,
+      "variant": "H0",
+      "RK4_vs_DOP853_max_abs_x": 0.0
+    },
+    {
+      "beta": 0.25,
+      "variant": "H+",
+      "RK4_vs_DOP853_max_abs_x": 1.0665912597573879e-12
+    },
+    {
+      "beta": 0.25,
+      "variant": "H0",
+      "RK4_vs_DOP853_max_abs_x": 7.327471962526033e-15
+    },
+    {
+      "beta": 1,
+      "variant": "H+",
+      "RK4_vs_DOP853_max_abs_x": 0.0
+    },
+    {
+      "beta": 1,
+      "variant": "H0",
+      "RK4_vs_DOP853_max_abs_x": 5.74207348336131e-13
+    },
+    {
+      "beta": 2,
+      "variant": "H+",
+      "RK4_vs_DOP853_max_abs_x": 2.977840196649595e-12
+    },
+    {
+      "beta": 2,
+      "variant": "H0",
+      "RK4_vs_DOP853_max_abs_x": 2.319477943046877e-12
+    }
+  ],
+  "dimensions": {
+    "P_H": [
+      1,
+      2,
+      -3,
+      0
+    ],
+    "Mdot": [
+      1,
+      0,
+      -1,
+      0
+    ],
+    "T_H": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "r_s": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "alpha": [
+      3,
+      0,
+      -1,
+      0
+    ]
+  },
+  "G_relative_standard_uncertainty": 2.2474266964325848e-05,
+  "constants_only_relative_power_uncertainty": 4.4948533928651696e-05,
+  "constants_only_relative_time_uncertainty": 4.4948533928651696e-05,
+  "parameters": {
+    "mass_scan_kg": [
+      100000000.0,
+      1000000000000000.0
+    ],
+    "M0_trajectories_kg": 100000000000.0,
+    "beta": [
+      0,
+      0.25,
+      1,
+      2
+    ],
+    "f_sensitivity": [
+      0.5,
+      1,
+      2
+    ],
+    "growth_diagram_prescribed_a_per_kg_s": [
+      1e-48,
+      1e-14
+    ],
+    "main_s_end": 0.2,
+    "steps": 400,
+    "allowed_mass_ratio": [
+      0.5,
+      2
+    ]
+  },
+  "constants": {
+    "G": 6.6743e-11,
+    "c": 299792458.0,
+    "hbar": 1.0545718176461565e-34,
+    "kB": 1.380649e-23,
+    "A_BB": 3.5616221447784954e+32,
+    "alpha_BB": 3962839079029602.0,
+    "planck_mass_kg": 2.1764343427178984e-08,
+    "planck_length_m": 1.6162550244237053e-35
+  },
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "numpy": "2.5.2",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.1",
+    "resources": "local CPU only, no GPU/QE/network"
+  },
+  "wall_time_s": 28.727820899999642,
+  "source_sha256": {
+    "model.py": "cb921e81dec007a8575c5fa14e3d2f21f2ad31d9b0a8fa27dbd6812d2d7fb20b",
+    "run_study.py": "9ad5dcab13b37feeff55218fa46fb515077a3194f441cd7731dd1c44f4a5153f",
+    "test_model.py": "1c4f9578e7cff2ba3e7289444838ee628f6f8a3ce99bf803c7e7ec77b46ca96c"
+  }
+}

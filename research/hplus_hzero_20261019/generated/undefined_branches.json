@@ -1,0 +1,34 @@
+{
+  "earth_H+": {
+    "status": "UNDEFINED",
+    "mass_curve": null,
+    "lifetime": null,
+    "capture_cross_section": null,
+    "Q_eq": null,
+    "missing": [
+      "energy-matched capture kernels",
+      "Fe-Ni-light-element EOS",
+      "transport matrices",
+      "charge matching",
+      "radiation feedback"
+    ]
+  },
+  "earth_H0": {
+    "status": "UNDEFINED",
+    "mass_curve": null,
+    "lifetime": null,
+    "capture_cross_section": null,
+    "Q_eq": null,
+    "missing": [
+      "energy-matched capture kernels",
+      "Fe-Ni-light-element EOS",
+      "transport matrices",
+      "charge matching",
+      "radiation feedback"
+    ]
+  },
+  "charged_rotating_evolution": "UNDEFINED: torque/current/emission kernels absent",
+  "collider_prediction": "UNDEFINED: production, branching, lifetime, detector response absent",
+  "full_Hawking_standard_model": "UNDEFINED in this study: no greybody spectral solver",
+  "HEPData": "SOURCE_MISSING: historical HTTP403 receipts, not re-requested"
+}
