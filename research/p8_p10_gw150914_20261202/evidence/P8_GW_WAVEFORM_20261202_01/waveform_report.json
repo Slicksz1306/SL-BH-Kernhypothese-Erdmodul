@@ -1,0 +1,15 @@
+{
+  "status": "NR_TEMPLATE_SCALED",
+  "source_url": "https://gwosc.org/GW150914data/P150914/fig2-unfiltered-waveform-H.txt",
+  "prior_report_sha256": "91f85239a8a99837c9b1645958259dae4dada1dcd1659428a8328ecb5ba787af",
+  "samples": 3440,
+  "source_sha256": "5491333215efa58d2423bf7467fd5b2c4e919b9d0523f81fe0fc2376e30667dd",
+  "scaled_sha256": "36b81dafd6711249f31179079bf205385107060d4fe53d93aeb47545407c96a4",
+  "time_scale": 9.514590308674685e-27,
+  "frequency_scale": 1.0510174033329376e+26,
+  "original_duration_s": 0.20989990234375,
+  "scaled_duration_s": 1.9971115766316066e-27,
+  "max_component_Hplus_fractional_loss_over_window": 3.662370663201773e-29,
+  "Hplus_shape_approximation_eligible": true,
+  "scope": "GWOSC Fig2 projected NR template, not raw detector strain; normalized amplitude, no actual Earth strain, no likelihood fit; Hplus diagnostic assumes same initial masses only over this brief template window; no strong-field evaporating merger solution."
+}

@@ -1,0 +1,59 @@
+test_amplitude_SM (test_reference.RefTests.test_amplitude_SM) ... ok
+
+test_amplitude_floor (test_reference.RefTests.test_amplitude_floor) ... ok
+
+test_amplitude_sign_degeneracy (test_reference.RefTests.test_amplitude_sign_degeneracy) ... ok
+
+test_capture_guard (test_reference.RefTests.test_capture_guard) ... ok
+
+test_capture_mass_scaling (test_reference.RefTests.test_capture_mass_scaling) ... ok
+
+test_capture_near_field (test_reference.RefTests.test_capture_near_field) ... ok
+
+test_capture_symmetry (test_reference.RefTests.test_capture_symmetry) ... ok
+
+test_capture_tidal_fail (test_reference.RefTests.test_capture_tidal_fail) ... ok
+
+test_capture_velocity (test_reference.RefTests.test_capture_velocity) ... ok
+
+test_h0 (test_reference.RefTests.test_h0) ... ok
+
+test_inspiral_additive (test_reference.RefTests.test_inspiral_additive) ... ok
+
+test_inspiral_cut (test_reference.RefTests.test_inspiral_cut) ... ok
+
+test_inspiral_scaling (test_reference.RefTests.test_inspiral_scaling) ... ok
+
+test_inspiral_zero (test_reference.RefTests.test_inspiral_zero) ... ok
+
+test_invalid_nonfinite (test_reference.RefTests.test_invalid_nonfinite) ... ok
+
+test_no_SL_limit (test_reference.RefTests.test_no_SL_limit) ... ok
+
+test_no_merger_time (test_reference.RefTests.test_no_merger_time) ... ok
+
+test_recoil_energy (test_reference.RefTests.test_recoil_energy) ... ok
+
+test_recoil_forbidden (test_reference.RefTests.test_recoil_forbidden) ... ok
+
+test_recoil_zero (test_reference.RefTests.test_recoil_zero) ... ok
+
+test_signal_bad_eff (test_reference.RefTests.test_signal_bad_eff) ... ok
+
+test_signal_yield (test_reference.RefTests.test_signal_yield) ... ok
+
+test_small_mass (test_reference.RefTests.test_small_mass) ... ok
+
+test_vacuum_half (test_reference.RefTests.test_vacuum_half) ... ok
+
+test_vacuum_stop (test_reference.RefTests.test_vacuum_stop) ... ok
+
+
+
+----------------------------------------------------------------------
+
+Ran 25 tests in 0.001s
+
+
+
+OK

@@ -1,0 +1,19 @@
+test_alternate_closure (test_transition.T.test_alternate_closure) ... ok
+test_bad (test_transition.T.test_bad) ... ok
+test_boundary_ambiguous (test_transition.T.test_boundary_ambiguous) ... ok
+test_boundary_bracket (test_transition.T.test_boundary_bracket) ... ok
+test_convergence (test_transition.T.test_convergence) ... ok
+test_cut (test_transition.T.test_cut) ... ok
+test_equal_analytic (test_transition.T.test_equal_analytic) ... ok
+test_factor (test_transition.T.test_factor) ... ok
+test_half (test_transition.T.test_half) ... ok
+test_mass_scaling (test_transition.T.test_mass_scaling) ... ok
+test_monotonic (test_transition.T.test_monotonic) ... ok
+test_short (test_transition.T.test_short) ... ok
+test_swap (test_transition.T.test_swap) ... ok
+test_zero (test_transition.T.test_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.039s
+
+OK

@@ -1,0 +1,66 @@
+{
+  "status": "TECHNICAL_PASS",
+  "scientific_status": "PARTIAL",
+  "scope": "isolated neutral classical 4D Kerr merger; no dynamical solution; zero recoil reference",
+  "base_commit": "1475605289013e25ef443f7d7540eee8af8590e4",
+  "source_hashes": {
+    "research\\hplus_hzero_20261019\\model.py": "cb921e81dec007a8575c5fa14e3d2f21f2ad31d9b0a8fa27dbd6812d2d7fb20b",
+    "research\\earth_accretion_20261019\\earth_bounds.py": "a002c696512c879a493fad14b783d4d9c97fefff7eab73ed26061110ef14f68b",
+    "research\\hplus_hzero_20261019\\REPORT.md": "5a2cc92b687df9e12b2463b60979a4c2985676912563cfa6860d4e87dc8449a3",
+    "research\\earth_accretion_20261019\\REPORT.md": "aa067d02e9f71600c61e06c1572645c6c92ff29c2b91a3f408afc146efcd125b"
+  },
+  "tests": 17,
+  "grid_cases": 5376,
+  "area_compatible": 2803,
+  "area_incompatible": 2573,
+  "equal_nonspin_final_nonspin_epsilon_max": 0.2928932188134524,
+  "equal_nonspin_final_spin_0686_epsilon_max": 0.2391865023792079,
+  "zeptometer_reference": {
+    "m1_kg": 673295.4607500545,
+    "m2_kg": 673295.4607500545,
+    "mf_kg": 1281954.5572681036,
+    "radiated_energy_J": 5.809226708823391e+21,
+    "area_ratio": 1.565732185478898,
+    "epsilon_bound": 0.2391865023792079,
+    "mass_energy_relative_residual": 0.0,
+    "J_final_kg_m2_s": 2.509888320344717e-07,
+    "r_s_equivalent_final_m": 1.9039999999999998e-21,
+    "kerr_outer_coordinate_radius_m": 1.6446766654190103e-21,
+    "physical_merger_rate_s": null,
+    "physical_heat_deposition_W": null,
+    "initial_each_schwarzschild_radius_m": 1e-21,
+    "conditional_event_rates_s_for_heat_budget": {
+      "0": null,
+      "0.001": 8.090577688870993e-06,
+      "0.01": 8.090577688870993e-07,
+      "0.1": 8.090577688870992e-08,
+      "1": 8.090577688870993e-09
+    }
+  },
+  "mass_for_1zm_kg": 673295.4607500545,
+  "14TeV_mass_equivalent_kg": 2.4957266902790566e-23,
+  "14TeV_over_4D_Planck_mass": 1.1467043325379762e-15,
+  "14TeV_formal_4D_rs_m": 3.7067332779858704e-50,
+  "planck_mass_kg": 2.1764343427178984e-08,
+  "classical_project_guard_kg": 0.021764343427178985,
+  "physical_earth_merger_rate": "UNDEFINED",
+  "physical_H0_Hplus_evolution": "UNDEFINED",
+  "sigma_SL_project": "UNDEFINED",
+  "missing": [
+    "initial mass/spin/charge/position/velocity distribution",
+    "capture and binary formation kernel in matter",
+    "energy and angular momentum fluxes, recoil, local matching",
+    "Hplus spin-dependent emission and H0 physical closure",
+    "quantum/extra-dimensional merger law and CMS mapping"
+  ],
+  "scope_caveat": "Area compatibility is necessary only. The grid is a parameter scan, not sampled probabilities, simulated mergers or observations. No Hawking radiation inference from the area law.",
+  "repo_unchanged": true,
+  "artifact_sha256": {
+    "merger_bounds.py": "e72e375951129c9f783e7fe1643cbc3206c3577d809c4a22f41dd06d38892258",
+    "test_merger_bounds.py": "ae9677ccb7844ddcba8b956f3a7af072bbfe5338eac44b841f45ad7c6dd17326",
+    "run_study.py": "b2481832627210e8da508296412bcde9264f7560105b77de97a69de2cd7c00ee",
+    "tests.log": "7d3ec8229e04f90383659e1bb99e39e14d70fdb61daa86b38e73bf4a7bfda875",
+    "area_grid.csv": "5f8dc9951ed8acbcade644d4ef972d51b190270359b2c8f445976affb9986fab",
+    "SOURCES.md": "4cafc6892f0864e8878a662291e3098b409f24fb6fcc51d26b033c79b6249a62"
+  }
+}
