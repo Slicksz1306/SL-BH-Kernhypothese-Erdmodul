@@ -40,3 +40,6 @@ jobs:
 
       - name: Verify expanded ADD P4 evidence
         run: python -B research/cms_exo_24_011_p4_750_20261202/verify_bundle.py
+
+      - name: Verify final ADD P4 evidence
+        run: python -B research/cms_exo_24_011_p4_1000_20261202/verify_bundle.py
