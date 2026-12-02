@@ -49,3 +49,6 @@ jobs:
 
       - name: Verify P12-P19.1 reference evidence and portable tests
         run: python -B research/p12_p19_1_20261202/verify_bundle.py
+
+      - name: Verify P20.6-P23 checkpoint
+        run: python -B research/p20_6_p23_20261202/verify_checkpoint.py
