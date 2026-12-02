@@ -37,3 +37,6 @@ jobs:
 
       - name: Verify CMS EXO-24-011 evidence
         run: python -B research/cms_exo_24_011_20261202/verify_bundle.py
+
+      - name: Verify expanded ADD P4 evidence
+        run: python -B research/cms_exo_24_011_p4_750_20261202/verify_bundle.py
