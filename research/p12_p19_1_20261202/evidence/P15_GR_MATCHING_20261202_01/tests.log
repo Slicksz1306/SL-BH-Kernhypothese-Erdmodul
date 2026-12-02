@@ -1,0 +1,32 @@
+test_H0 (test_matching_gr.Test.test_H0) ... ok
+test_Hplus (test_matching_gr.Test.test_Hplus) ... ok
+test_bounds (test_matching_gr.Test.test_bounds) ... ok
+test_domain (test_matching_gr.Test.test_domain) ... ok
+test_gravity_scaling (test_matching_gr.Test.test_gravity_scaling) ... ok
+test_inverse_temp (test_matching_gr.Test.test_inverse_temp) ... ok
+test_mass (test_matching_gr.Test.test_mass) ... ok
+test_mass_guard (test_matching_gr.Test.test_mass_guard) ... ok
+test_massless (test_matching_gr.Test.test_massless) ... ok
+test_monotonic (test_matching_gr.Test.test_monotonic) ... ok
+test_negative (test_matching_gr.Test.test_negative) ... ok
+test_no_SL (test_matching_gr.Test.test_no_SL) ... ok
+test_no_emission (test_matching_gr.Test.test_no_emission) ... ok
+test_no_matching (test_matching_gr.Test.test_no_matching) ... ok
+test_nonfinite (test_matching_gr.Test.test_nonfinite) ... ok
+test_polarization (test_matching_gr.Test.test_polarization) ... ok
+test_series (test_matching_gr.Test.test_series) ... ok
+test_temperature (test_matching_gr.Test.test_temperature) ... FAIL
+
+======================================================================
+FAIL: test_temperature (test_matching_gr.Test.test_temperature)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\LOCAL_USER\Documents\Codex\P15_GR_MATCHING_20261202_01\test_matching_gr.py", line 8, in test_temperature
+    def test_temperature(self):self.assertAlmostEqual(thermals(1e-21,G,C,H,EV)[1],15.70279324013728,places=7)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 15.702782172747916 != 15.70279324013728 within 7 places (1.1067389364072255e-05 difference)
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.107s
+
+FAILED (failures=1)

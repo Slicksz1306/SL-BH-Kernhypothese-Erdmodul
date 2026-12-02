@@ -1,0 +1,1 @@
+Attempt 01 failed only the hardcoded temperature expectation. Independent 60-digit decimal evaluation of h*c/(8*pi^2*r*e*1e12) = 15.7027821727479134520961545369146141389550179744239319060652 TeV. Corrected test oracle only. Model and runner byte-identical to attempt 01. Failed tests log SHA256: c206ca2987d7ecd8052ffe4e275fcde5e47e28c4438530d53131eba685e8970f

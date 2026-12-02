@@ -1,0 +1,35 @@
+test_density_unit_conversion (test_earth_bounds.EarthBoundsTests.test_density_unit_conversion) ... ok
+
+test_deposition_not_total_emission (test_earth_bounds.EarthBoundsTests.test_deposition_not_total_emission) ... ok
+
+test_enclosed_mass_small_radius_and_continuity (test_earth_bounds.EarthBoundsTests.test_enclosed_mass_small_radius_and_continuity) ... ok
+
+test_external_gravity_cancels (test_earth_bounds.EarthBoundsTests.test_external_gravity_cancels) ... ok
+
+test_growth_bound_solves_prescribed_growth (test_earth_bounds.EarthBoundsTests.test_growth_bound_solves_prescribed_growth) ... ok
+
+test_hzero_unchanged_and_hplus_decreases (test_earth_bounds.EarthBoundsTests.test_hzero_unchanged_and_hplus_decreases) ... ok
+
+test_icb_one_sided_values (test_earth_bounds.EarthBoundsTests.test_icb_one_sided_values) ... ok
+
+test_inertia_redistribution_sign (test_earth_bounds.EarthBoundsTests.test_inertia_redistribution_sign) ... ok
+
+test_invalid_domains_rejected (test_earth_bounds.EarthBoundsTests.test_invalid_domains_rejected) ... ok
+
+test_no_physical_pass_from_reference (test_earth_bounds.EarthBoundsTests.test_no_physical_pass_from_reference) ... ok
+
+test_small_loss_not_erased_by_cancellation (test_earth_bounds.EarthBoundsTests.test_small_loss_not_erased_by_cancellation) ... ok
+
+test_smooth_compensation_normalization (test_earth_bounds.EarthBoundsTests.test_smooth_compensation_normalization) ... ok
+
+test_vacuum_stops_without_declaring_destruction (test_earth_bounds.EarthBoundsTests.test_vacuum_stops_without_declaring_destruction) ... ok
+
+
+
+----------------------------------------------------------------------
+
+Ran 13 tests in 0.001s
+
+
+
+OK

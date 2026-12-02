@@ -1,0 +1,471 @@
+{
+  "status": "TECHNICAL_PASS",
+  "scientific_status": "PARTIAL",
+  "base_commit": "aa20a213e8ab41f7f1e4d2b2c3fa264f5321a9bd",
+  "tests": 32,
+  "fixture_purpose": "TEST_FIXTURE",
+  "current_basis": [
+    "uR",
+    "dR",
+    "Q23",
+    "Q32",
+    "Q13",
+    "Q31",
+    "L2",
+    "muR"
+  ],
+  "coefficient_count": 36,
+  "ordered_matrix_rank": 1,
+  "hermiticity_residual": 0.0,
+  "unique_coefficients_TeV^-2": {
+    "uR*uR": [
+      -1.8e-05,
+      0.0
+    ],
+    "uR*dR": [
+      4.8e-05,
+      0.0
+    ],
+    "uR*Q23": [
+      -1.2e-05,
+      -2.4e-05
+    ],
+    "uR*Q32": [
+      -1.2e-05,
+      2.4e-05
+    ],
+    "uR*Q13": [
+      2.4000000000000003e-06,
+      -3.6e-06
+    ],
+    "uR*Q31": [
+      2.4000000000000003e-06,
+      3.6e-06
+    ],
+    "uR*L2": [
+      -6e-05,
+      0.0
+    ],
+    "uR*muR": [
+      2.4e-05,
+      0.0
+    ],
+    "dR*dR": [
+      -3.2e-05,
+      0.0
+    ],
+    "dR*Q23": [
+      1.6e-05,
+      3.2e-05
+    ],
+    "dR*Q32": [
+      1.6e-05,
+      -3.2e-05
+    ],
+    "dR*Q13": [
+      -3.2000000000000003e-06,
+      4.8e-06
+    ],
+    "dR*Q31": [
+      -3.2000000000000003e-06,
+      -4.8e-06
+    ],
+    "dR*L2": [
+      8e-05,
+      0.0
+    ],
+    "dR*muR": [
+      -3.2e-05,
+      0.0
+    ],
+    "Q23*Q23": [
+      5.999999999999999e-06,
+      -8e-06
+    ],
+    "Q23*Q32": [
+      -1.9999999999999998e-05,
+      6.950820127804569e-22
+    ],
+    "Q23*Q13": [
+      3.2e-06,
+      4.000000000000002e-07
+    ],
+    "Q23*Q31": [
+      -1.6e-06,
+      2.8e-06
+    ],
+    "Q23*L2": [
+      -2e-05,
+      -4e-05
+    ],
+    "Q23*muR": [
+      8e-06,
+      1.6e-05
+    ],
+    "Q32*Q32": [
+      5.999999999999999e-06,
+      8e-06
+    ],
+    "Q32*Q13": [
+      -1.6e-06,
+      -2.8e-06
+    ],
+    "Q32*Q31": [
+      3.2e-06,
+      -4.000000000000002e-07
+    ],
+    "Q32*L2": [
+      -2e-05,
+      4e-05
+    ],
+    "Q32*muR": [
+      8e-06,
+      -1.6e-05
+    ],
+    "Q13*Q13": [
+      9.999999999999997e-08,
+      2.4e-07
+    ],
+    "Q13*Q31": [
+      -5.2e-07,
+      -1.192473311935338e-23
+    ],
+    "Q13*L2": [
+      4.000000000000001e-06,
+      -5.999999999999999e-06
+    ],
+    "Q13*muR": [
+      -1.6000000000000001e-06,
+      2.4e-06
+    ],
+    "Q31*Q31": [
+      9.999999999999997e-08,
+      -2.4e-07
+    ],
+    "Q31*L2": [
+      4.000000000000001e-06,
+      5.999999999999999e-06
+    ],
+    "Q31*muR": [
+      -1.6000000000000001e-06,
+      -2.4e-06
+    ],
+    "L2*L2": [
+      -5e-05,
+      0.0
+    ],
+    "L2*muR": [
+      4e-05,
+      0.0
+    ],
+    "muR*muR": [
+      -8e-06,
+      0.0
+    ]
+  },
+  "fixture_parameters": {
+    "M_X_TeV": 50,
+    "g_u": 0.3,
+    "g_d": -0.4,
+    "g_bs": [
+      0.1,
+      0.2
+    ],
+    "g_bd": [
+      -0.02,
+      0.03
+    ],
+    "g_L": 0.5,
+    "g_R": -0.2
+  },
+  "flavor_tree_EW_matching_fixture": {
+    "s": {
+      "kL_TeV^-2": [
+        -2e-05,
+        -4e-05
+      ],
+      "kR_TeV^-2": [
+        8e-06,
+        1.6e-05
+      ],
+      "kNu_TeV^-2": [
+        -2e-05,
+        -4e-05
+      ],
+      "delta_C9_EW_tree": [
+        0.007300478247346174,
+        0.014600956494692348
+      ],
+      "delta_C10_EW_tree": [
+        -0.017034449243807738,
+        -0.034068898487615476
+      ],
+      "kDeltaF2_TeV^-2": [
+        5.999999999999999e-06,
+        -8e-06
+      ],
+      "C9_C10_at_mb": null
+    },
+    "d": {
+      "kL_TeV^-2": [
+        4.000000000000001e-06,
+        -5.999999999999999e-06
+      ],
+      "kR_TeV^-2": [
+        -1.6000000000000001e-06,
+        2.4e-06
+      ],
+      "kNu_TeV^-2": [
+        4.000000000000001e-06,
+        -5.999999999999999e-06
+      ],
+      "delta_C9_EW_tree": [
+        -0.007300478247346174,
+        0.010950717371019256
+      ],
+      "delta_C10_EW_tree": [
+        0.017034449243807738,
+        -0.0255516738657116
+      ],
+      "kDeltaF2_TeV^-2": [
+        9.999999999999997e-08,
+        2.4e-07
+      ],
+      "C9_C10_at_mb": null
+    }
+  },
+  "flavor_input_scope": "v=.246 TeV, alpha=1/128, lambda_s=-.04, lambda_d=-.008 are rounded illustrative constants, not a fit; matching at EW scale neglects running; no low-scale BR prediction.",
+  "parton_cases": [
+    {
+      "M_X_TeV": 30.0,
+      "sqrt_s_hat_TeV": 1.0,
+      "status": "TEST_FIXTURE",
+      "s_over_M2": 0.0011111111111111111,
+      "contact_squared_fb": 0.0001377147697345553,
+      "exact_t_channel_vector_squared_fb": 0.0001375619231532739,
+      "exact_over_contact_integrated": 0.9988901220865706,
+      "SM_QCD_tree_interference_color_factor": 0,
+      "physical_SL_sigma_fb": null
+    },
+    {
+      "M_X_TeV": 30.0,
+      "sqrt_s_hat_TeV": 3.0,
+      "status": "TEST_FIXTURE",
+      "s_over_M2": 0.010000000000000002,
+      "contact_squared_fb": 0.0012394329276109977,
+      "exact_t_channel_vector_squared_fb": 0.0012271613144663343,
+      "exact_over_contact_integrated": 0.9900990099009901,
+      "SM_QCD_tree_interference_color_factor": 0,
+      "physical_SL_sigma_fb": null
+    },
+    {
+      "M_X_TeV": 30.0,
+      "sqrt_s_hat_TeV": 5.0,
+      "status": "TEST_FIXTURE",
+      "s_over_M2": 0.027777777777777776,
+      "contact_squared_fb": 0.003442869243363883,
+      "exact_t_channel_vector_squared_fb": 0.0033498187232729676,
+      "exact_over_contact_integrated": 0.972972972972973,
+      "SM_QCD_tree_interference_color_factor": 0,
+      "physical_SL_sigma_fb": null
+    },
+    {
+      "M_X_TeV": 30.0,
+      "sqrt_s_hat_TeV": 10.0,
+      "status": "EFT_GUARD_FAIL",
+      "s_over_M2": 0.1111111111111111
+    },
+    {
+      "M_X_TeV": 30.0,
+      "sqrt_s_hat_TeV": 13.0,
+      "status": "EFT_GUARD_FAIL",
+      "s_over_M2": 0.1877777777777778
+    },
+    {
+      "M_X_TeV": 30.0,
+      "sqrt_s_hat_TeV": 14.0,
+      "status": "EFT_GUARD_FAIL",
+      "s_over_M2": 0.2177777777777778
+    },
+    {
+      "M_X_TeV": 50.0,
+      "sqrt_s_hat_TeV": 1.0,
+      "status": "TEST_FIXTURE",
+      "s_over_M2": 0.0004,
+      "contact_squared_fb": 1.784783415759837e-05,
+      "exact_t_channel_vector_squared_fb": 1.7840697878446992e-05,
+      "exact_over_contact_integrated": 0.9996001599360256,
+      "SM_QCD_tree_interference_color_factor": 0,
+      "physical_SL_sigma_fb": null
+    },
+    {
+      "M_X_TeV": 50.0,
+      "sqrt_s_hat_TeV": 3.0,
+      "status": "TEST_FIXTURE",
+      "s_over_M2": 0.0036,
+      "contact_squared_fb": 0.0001606305074183853,
+      "exact_t_channel_vector_squared_fb": 0.00016005431189556127,
+      "exact_over_contact_integrated": 0.9964129135113591,
+      "SM_QCD_tree_interference_color_factor": 0,
+      "physical_SL_sigma_fb": null
+    },
+    {
+      "M_X_TeV": 50.0,
+      "sqrt_s_hat_TeV": 5.0,
+      "status": "TEST_FIXTURE",
+      "s_over_M2": 0.010000000000000002,
+      "contact_squared_fb": 0.0004461958539399592,
+      "exact_t_channel_vector_squared_fb": 0.0004417780732078804,
+      "exact_over_contact_integrated": 0.9900990099009901,
+      "SM_QCD_tree_interference_color_factor": 0,
+      "physical_SL_sigma_fb": null
+    },
+    {
+      "M_X_TeV": 50.0,
+      "sqrt_s_hat_TeV": 10.0,
+      "status": "TEST_FIXTURE",
+      "s_over_M2": 0.04000000000000001,
+      "contact_squared_fb": 0.0017847834157598368,
+      "exact_t_channel_vector_squared_fb": 0.0017161378997690739,
+      "exact_over_contact_integrated": 0.9615384615384615,
+      "SM_QCD_tree_interference_color_factor": 0,
+      "physical_SL_sigma_fb": null
+    },
+    {
+      "M_X_TeV": 50.0,
+      "sqrt_s_hat_TeV": 13.0,
+      "status": "TEST_FIXTURE",
+      "s_over_M2": 0.06760000000000001,
+      "contact_squared_fb": 0.003016283972634124,
+      "exact_t_channel_vector_squared_fb": 0.002825294092013979,
+      "exact_over_contact_integrated": 0.9366804046459347,
+      "SM_QCD_tree_interference_color_factor": 0,
+      "physical_SL_sigma_fb": null
+    },
+    {
+      "M_X_TeV": 50.0,
+      "sqrt_s_hat_TeV": 14.0,
+      "status": "TEST_FIXTURE",
+      "s_over_M2": 0.07840000000000001,
+      "contact_squared_fb": 0.0034981754948892802,
+      "exact_t_channel_vector_squared_fb": 0.003243857098376558,
+      "exact_over_contact_integrated": 0.9272997032640949,
+      "SM_QCD_tree_interference_color_factor": 0,
+      "physical_SL_sigma_fb": null
+    },
+    {
+      "M_X_TeV": 100.0,
+      "sqrt_s_hat_TeV": 1.0,
+      "status": "TEST_FIXTURE",
+      "s_over_M2": 0.0001,
+      "contact_squared_fb": 1.115489634849898e-06,
+      "exact_t_channel_vector_squared_fb": 1.115378097040194e-06,
+      "exact_over_contact_integrated": 0.9999000099990001,
+      "SM_QCD_tree_interference_color_factor": 0,
+      "physical_SL_sigma_fb": null
+    },
+    {
+      "M_X_TeV": 100.0,
+      "sqrt_s_hat_TeV": 3.0,
+      "status": "TEST_FIXTURE",
+      "s_over_M2": 0.0009,
+      "contact_squared_fb": 1.003940671364908e-05,
+      "exact_t_channel_vector_squared_fb": 1.0030379372214089e-05,
+      "exact_over_contact_integrated": 0.9991008092716556,
+      "SM_QCD_tree_interference_color_factor": 0,
+      "physical_SL_sigma_fb": null
+    },
+    {
+      "M_X_TeV": 100.0,
+      "sqrt_s_hat_TeV": 5.0,
+      "status": "TEST_FIXTURE",
+      "s_over_M2": 0.0025000000000000005,
+      "contact_squared_fb": 2.788724087124745e-05,
+      "exact_t_channel_vector_squared_fb": 2.7817696629673267e-05,
+      "exact_over_contact_integrated": 0.9975062344139651,
+      "SM_QCD_tree_interference_color_factor": 0,
+      "physical_SL_sigma_fb": null
+    },
+    {
+      "M_X_TeV": 100.0,
+      "sqrt_s_hat_TeV": 10.0,
+      "status": "TEST_FIXTURE",
+      "s_over_M2": 0.010000000000000002,
+      "contact_squared_fb": 0.0001115489634849898,
+      "exact_t_channel_vector_squared_fb": 0.0001104445183019701,
+      "exact_over_contact_integrated": 0.9900990099009901,
+      "SM_QCD_tree_interference_color_factor": 0,
+      "physical_SL_sigma_fb": null
+    },
+    {
+      "M_X_TeV": 100.0,
+      "sqrt_s_hat_TeV": 13.0,
+      "status": "TEST_FIXTURE",
+      "s_over_M2": 0.016900000000000002,
+      "contact_squared_fb": 0.00018851774828963276,
+      "exact_t_channel_vector_squared_fb": 0.00018538474608086614,
+      "exact_over_contact_integrated": 0.9833808634083981,
+      "SM_QCD_tree_interference_color_factor": 0,
+      "physical_SL_sigma_fb": null
+    },
+    {
+      "M_X_TeV": 100.0,
+      "sqrt_s_hat_TeV": 14.0,
+      "status": "TEST_FIXTURE",
+      "s_over_M2": 0.019600000000000003,
+      "contact_squared_fb": 0.00021863596843058001,
+      "exact_t_channel_vector_squared_fb": 0.000214433080061377,
+      "exact_over_contact_integrated": 0.9807767752059631,
+      "SM_QCD_tree_interference_color_factor": 0,
+      "physical_SL_sigma_fb": null
+    }
+  ],
+  "valid_parton_cases": 15,
+  "trace_crosschecks": 105,
+  "max_trace_relative_error": 0,
+  "max_propagator_quadrature_error": 2.220446049250313e-16,
+  "paired_reference_BH_mass_kg": 673295.4607500545,
+  "H0_Hplus": [
+    {
+      "variant": "H0",
+      "Hawking_mass_loss_kg_s": 0.0,
+      "mediator_emission_kg_s": null,
+      "total_mass_evolution": null,
+      "SL_match": null
+    },
+    {
+      "variant": "H+",
+      "Hawking_mass_loss_kg_s": -8741.683209572433,
+      "mediator_emission_kg_s": null,
+      "total_mass_evolution": null,
+      "SL_match": null
+    }
+  ],
+  "predictions_if_candidate_true": [
+    "rank-one current coefficient identities at tree matching scale",
+    "left muon current also couples to muon neutrino",
+    "nonzero flavor-changing quark current produces correlated DeltaF=2 operators",
+    "light-quark currents generate dijet contact amplitudes; distinct uR dR pure squared color-singlet piece has zero tree QCD interference"
+  ],
+  "missing": [
+    "UV gauge completion and anomaly cancellation",
+    "SL microphysics to mediator/coefficients matching",
+    "SMEFT/WET RG evolution and hadronic/lifetime inputs",
+    "full partonic channels and SM interference, PDFs, acceptance and likelihood",
+    "H+ new-sector emission and H0 fundamental consistency"
+  ],
+  "prior_P12_report_sha256": "8a4ec5f8727a9327cfa3b10f4979050224d33e144240234ed8bec72995b8d71a",
+  "prior_regression_sha256": "19c7a29f2beda3c14b3ceb70cde2768e47ec667d95da5eb1cecc8a1927bf3e22",
+  "SL_specific_matching": "UNDEFINED",
+  "sigma_SL_project": "UNDEFINED",
+  "SL_exclusion": "UNDEFINED",
+  "repo_unchanged": true,
+  "scope": "Hypothetical gauge-invariant local operators under SM symmetries; not a new fundamental theory, not a UV-complete vector model or numerical BH production. Wilson coefficients arbitrary fixture only. No official experimental fit.",
+  "artifact_sha256": {
+    "eft.py": "aa43590cc42e05eb620580ddd22bb9533176b7cde689549c6040b0c54876cdfd",
+    "run_study.py": "cb999b7b8b91e557c82973424aa1d04047e9a0a93b51be4e4e991523927949ad",
+    "SOURCES.md": "cf69ffbf4e8dc5529c07a00c3018660fd569dfc9b0aa4830159a428f14f9fde1",
+    "test_eft.py": "223d312d7a36af62d5ff7c0ab813506b1571aa444dc6d2b11ac6dab7723010a7",
+    "tests.log": "5869200ac883e38d18786275d30d511d8f4e0796adc22b4ef5ca9e4771920678"
+  }
+}

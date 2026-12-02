@@ -1,0 +1,312 @@
+{
+  "status": "TECHNICAL_PASS",
+  "scope": "fresh local regression of all discovered core test suites, extension unit tests and stored evidence integrity; no new collider toys",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "head": "aa20a213e8ab41f7f1e4d2b2c3fa264f5321a9bd",
+  "gates": {
+    "snapshot": {
+      "status": "PASS",
+      "snapshot_sha256": "bbc4b1580a3556fc2c4e7adce7c3429127bbe86d7e05f5d118032f221d8b0190",
+      "artifact_count": 332,
+      "snapshot_status": "FROZEN_PARTIAL",
+      "verification": "EvidenceStore.read_snapshot"
+    },
+    "integration_manifest": {
+      "status": "PASS",
+      "git_blobs": 64,
+      "manifest_sha256": "95e86c6dfd3f401c6b1ca4bca5ea974e35bca39453e50efabb5c85e8c64910af"
+    },
+    "new_ADD_evidence": {
+      "status": "PASS",
+      "p5_report_sha256": "666cd862ce2cfdb8e390d0617b43827d1d0fe13e3793d3e98bd660193f87d9de",
+      "verified_root_outputs": 12,
+      "verified_restored_workspaces": 3,
+      "observed_tev_regression": 5,
+      "p4_toys": 250,
+      "robust_exclusion": "OPEN"
+    },
+    "expanded_ADD_evidence": {
+      "status": "PASS",
+      "p4_combined_sha256": "45a107295dc952a84e0df0d0e243466651f7b0c1740902beb96b9ac805eada0a",
+      "p5_report_sha256": "14d96682be40be574acf99a7e838092b04935f9003f43dfb1118a5a0e67ade57",
+      "verified_root_outputs": 9,
+      "p4_toys": 750,
+      "robust_exclusion": "OPEN"
+    },
+    "previous_GitHub_bundle": {
+      "status": "PASS",
+      "output": "PASS: 161 archived files; report consistency only, not a new physics calculation."
+    },
+    "final_ADD_evidence": {
+      "status": "PASS",
+      "p4_combined_sha256": "9fcd7e14546a8d4624e94f9bbebd6f4f14b25516d36a565756a6be32a5533234",
+      "p5_report_sha256": "e4065ded80d9c966598cbefd95110b315fc9dd23d07f86f7a389e580be1c417e",
+      "verified_root_outputs": 6,
+      "p4_toys": 1000,
+      "robust_crossing_brackets_GeV": []
+    },
+    "previous_750_GitHub_bundle": {
+      "status": "PASS",
+      "output": "PASS: 20 extension files, P4 750 toys, P5 inconclusive MC boundary, P6 286 archived tests."
+    },
+    "previous_1000_GitHub_bundle": {
+      "status": "PASS",
+      "output": "PASS: 20 extension files, P4 1000 toys, P5 inconclusive MC boundary, P6 286 archived tests."
+    },
+    "P8_P9_evidence_integrity": {
+      "status": "PASS",
+      "artifact_counts": [
+        6,
+        10
+      ],
+      "physical_status": "PARTIAL"
+    },
+    "P8_GW_evidence": {
+      "status": "PASS",
+      "waveform_samples": 3440,
+      "solver_crosschecks": 15,
+      "prior_pairs": 33,
+      "threshold_cases": 6,
+      "physical_status": "PARTIAL"
+    },
+    "P12_matching_evidence": {
+      "status": "PASS",
+      "P12_report_sha256": "8a4ec5f8727a9327cfa3b10f4979050224d33e144240234ed8bec72995b8d71a",
+      "P11_verifier": "PASS",
+      "physical_status": "PARTIAL"
+    },
+    "P13_EFT_evidence": {
+      "status": "PASS",
+      "P13_report_sha256": "2d833ac1c61191990c58114eff5a209b87f0b892de8283955d79a083a8981608",
+      "trace_crosschecks": 105,
+      "physical_status": "PARTIAL"
+    },
+    "P14_QCD_evidence": {
+      "status": "PASS",
+      "P14_report_sha256": "08b1c65d901b1e12c2daaf4f9977ab58608730c17b6c057c0a4c04787c4d3960",
+      "solver_crosschecks": 6,
+      "physical_status": "PARTIAL"
+    },
+    "P15_GR_matching_evidence": {
+      "status": "PASS",
+      "P15_report_sha256": "69feee796000de89650afee76641d111e78289a55962e0fb07bbc9541004bbcf",
+      "thermal_cases": 9,
+      "physical_status": "PARTIAL"
+    },
+    "repo_unchanged": {
+      "status": "PASS",
+      "head": "aa20a213e8ab41f7f1e4d2b2c3fa264f5321a9bd",
+      "worktree_clean": true
+    }
+  },
+  "suites": {
+    "earth": {
+      "status": "PASS",
+      "count": 13,
+      "expected": 13,
+      "exitcode": 0,
+      "log_sha256": "3ad6fc71bbb37befa20030239c3ea14e0ac0f22be515fbd36b4b74c25c318345",
+      "command": [
+        "C:\\Users\\LOCAL_USER\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "-v",
+        "test_earth_bounds"
+      ]
+    },
+    "h0_hplus": {
+      "status": "PASS",
+      "count": 11,
+      "expected": 11,
+      "exitcode": 0,
+      "log_sha256": "324272156d726a8b9909254b64683cf7a66c87a4473014589ae6c58cf45c5fcb",
+      "command": [
+        "C:\\Users\\LOCAL_USER\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "-v",
+        "test_model"
+      ]
+    },
+    "root_all": {
+      "status": "PASS",
+      "count": 42,
+      "expected": null,
+      "exitcode": 0,
+      "log_sha256": "67bf32b7cee2090f04fe80dc787c6b84fe5fbb1640260088382791036561261b",
+      "command": [
+        "C:\\Users\\LOCAL_USER\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-v",
+        "-s",
+        ".",
+        "-p",
+        "test_stage3_*.py"
+      ]
+    },
+    "a35_full": {
+      "status": "PASS",
+      "count": 212,
+      "expected": 212,
+      "exitcode": 0,
+      "log_sha256": "93606fc280532a464a1d51287da4212ccd308b7ffc8289731d3eceb11db83913",
+      "command": [
+        "C:\\Users\\LOCAL_USER\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-v",
+        "-s",
+        "tests"
+      ]
+    },
+    "extension_unit": {
+      "status": "PASS",
+      "count": 8,
+      "expected": 8,
+      "exitcode": 0,
+      "log_sha256": "9117d08072d7c51acb27563e75a9802c1eb4680683346b31205aac08d29d7c82",
+      "command": [
+        "C:\\Users\\LOCAL_USER\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-v",
+        "-s",
+        "tests"
+      ]
+    },
+    "p8_classical": {
+      "status": "PASS",
+      "count": 17,
+      "expected": 17,
+      "exitcode": 0,
+      "log_sha256": "1d53e177bcddcad09b59293b1044e85c0c1d1234af2ff485f0dd712a9a96a00e",
+      "command": [
+        "C:\\Users\\LOCAL_USER\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "-v",
+        "test_merger_bounds"
+      ]
+    },
+    "p8_p9_conditional": {
+      "status": "PASS",
+      "count": 25,
+      "expected": 25,
+      "exitcode": 0,
+      "log_sha256": "987696bd7f04f32710a364a27f960b41cbb0269b7b4823ec2f8b5115cd04ac9d",
+      "command": [
+        "C:\\Users\\LOCAL_USER\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "-v",
+        "test_reference"
+      ]
+    },
+    "p8_gw_paired": {
+      "status": "PASS",
+      "count": 17,
+      "expected": 17,
+      "exitcode": 0,
+      "log_sha256": "d04ee110ac5adf7f796122e0e24874eef3d608adc9982865188360768be9c238",
+      "command": [
+        "C:\\Users\\LOCAL_USER\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "-v",
+        "test_paired"
+      ]
+    },
+    "p8_gw_transition": {
+      "status": "PASS",
+      "count": 14,
+      "expected": 14,
+      "exitcode": 0,
+      "log_sha256": "b6a441c594bdce61c6503c621e0a768b73f5c6393ad515a2fd7d82a867b4680c",
+      "command": [
+        "C:\\Users\\LOCAL_USER\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "-v",
+        "test_transition"
+      ]
+    },
+    "p12_matching": {
+      "status": "PASS",
+      "count": 30,
+      "expected": 30,
+      "exitcode": 0,
+      "log_sha256": "693a3115b13af22fc9328f199f66e3dfad6172b5928554902d9a166c02a33756",
+      "command": [
+        "C:\\Users\\LOCAL_USER\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "-v",
+        "test_matching"
+      ]
+    },
+    "p13_eft": {
+      "status": "PASS",
+      "count": 32,
+      "expected": 32,
+      "exitcode": 0,
+      "log_sha256": "1ba1d3431d7bf82a93e39ff06eb8f446fa4ae6b77369fe54aa2cad3e07fa9022",
+      "command": [
+        "C:\\Users\\LOCAL_USER\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "-v",
+        "test_eft"
+      ]
+    },
+    "p14_qcd": {
+      "status": "PASS",
+      "count": 18,
+      "expected": 18,
+      "exitcode": 0,
+      "log_sha256": "41ec8647800c3de75f3ad40646cf2c947d85ed79ea34bf02258b159a4c38b1ed",
+      "command": [
+        "C:\\Users\\LOCAL_USER\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "-v",
+        "test_running"
+      ]
+    },
+    "p15_gr": {
+      "status": "PASS",
+      "count": 18,
+      "expected": 18,
+      "exitcode": 0,
+      "log_sha256": "a17a846108c11c8e4a6f6df24d1167979962e4de4d01d689008837c004597170",
+      "command": [
+        "C:\\Users\\LOCAL_USER\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "-v",
+        "test_matching_gr"
+      ]
+    }
+  },
+  "scientific_status": "PARTIAL",
+  "git_status_before": "",
+  "dependency_path": "C:\\Users\\LOCAL_USER\\Documents\\Codex\\2026-10-07\\files-pasted-by-the-user-sl\\work\\schema-prefix\\Lib\\site-packages",
+  "dependency_lock_versions_verified": true,
+  "total_tests": 457
+}

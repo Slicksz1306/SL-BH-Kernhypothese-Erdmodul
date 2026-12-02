@@ -1,0 +1,6 @@
+# P14 source and scope
+- Buras, Jaeger, Urban, https://doi.org/10.1016/S0550-3213(01)00207-3 ; https://arxiv.org/abs/hep-ph/0102316 ; eq 3.1, 3.19, 6.10 and 7.1. PDF indexed text accessible; screenshot retrieval failed. Only leading QCD factor used.
+- HFLAV https://hflav.web.cern.ch/results ; delta m_d=.5069(.0019), delta m_s=17.766(.006) ps^-1.
+- UTfit Summer 2025 https://utfit.org/Fit_Results/Summer25/New_Physics_Fit/index.html ; h=abs(A_NP/A_SM) below approximately .25 at 95% posterior probability in each system. Full 2026 page retrieval failed. No joint posterior acquired. Triangle bound h/(1-h) uses central observed mixing, is a necessary reference screen, not a model-specific credible/confidence limit.
+- Dated hadronic reference Nf=2+1+1: https://doi.org/10.1140/epjc/s10052-022-10583-8 ; F_Bd sqrt(Bhat)=210.6(5.5) MeV, F_Bs sqrt(Bhat)=256.1(5.7) MeV. Not claimed latest lattice average. Rounded meson masses and alpha_s=.118 at MZ, top threshold 173 GeV, mb=4.18 GeV, alpha_s sensitivity .001 chosen for illustration.
+- P13 synthetic couplings unchanged. Pure VLL Hamiltonian H=-L. No full UV or SL derivation. No joint fit to LHCb, no correlations or NLO scheme matching. H0/H+ have the same flavor amplitudes by construction; the Hawking switch has no derived effect on the mediator.

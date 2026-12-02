@@ -1,0 +1,26 @@
+test_bad_fraction (test_balance.Test.test_bad_fraction) ... ok
+test_bad_variant (test_balance.Test.test_bad_variant) ... ok
+test_bounds (test_balance.Test.test_bounds) ... ok
+test_convergence (test_balance.Test.test_convergence) ... ok
+test_empty (test_balance.Test.test_empty) ... ok
+test_eq_derivative (test_balance.Test.test_eq_derivative) ... ok
+test_eq_j (test_balance.Test.test_eq_j) ... ok
+test_eq_mixed (test_balance.Test.test_eq_mixed) ... ok
+test_equilibrium (test_balance.Test.test_equilibrium) ... ok
+test_equilibrium_exhaustion (test_balance.Test.test_equilibrium_exhaustion) ... ok
+test_h0_accretion (test_balance.Test.test_h0_accretion) ... ok
+test_h0_age (test_balance.Test.test_h0_age) ... ok
+test_heat (test_balance.Test.test_heat) ... ok
+test_heat_h0 (test_balance.Test.test_heat_h0) ... ok
+test_ledger (test_balance.Test.test_ledger) ... ok
+test_merger_only (test_balance.Test.test_merger_only) ... ok
+test_perturb_down (test_balance.Test.test_perturb_down) ... ok
+test_perturb_up (test_balance.Test.test_perturb_up) ... ok
+test_reservoir (test_balance.Test.test_reservoir) ... ok
+test_vacuum_h0 (test_balance.Test.test_vacuum_h0) ... ok
+test_vacuum_hp (test_balance.Test.test_vacuum_hp) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.070s
+
+OK

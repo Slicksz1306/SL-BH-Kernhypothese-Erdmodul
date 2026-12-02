@@ -1,0 +1,17 @@
+test_boundary (test_geo.T.test_boundary) ... ok
+test_central_guard (test_geo.T.test_central_guard) ... ok
+test_chord_linear (test_geo.T.test_chord_linear) ... ok
+test_chord_sign (test_geo.T.test_chord_sign) ... ok
+test_fraction (test_geo.T.test_fraction) ... ok
+test_guard (test_geo.T.test_guard) ... ok
+test_inertia (test_geo.T.test_inertia) ... ok
+test_monotonic (test_geo.T.test_monotonic) ... ok
+test_norm (test_geo.T.test_norm) ... ok
+test_outside (test_geo.T.test_outside) ... ok
+test_pressure_linear (test_geo.T.test_pressure_linear) ... ok
+test_scaling (test_geo.T.test_scaling) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.001s
+
+OK

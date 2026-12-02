@@ -1,0 +1,69 @@
+test_bad_interference (test_matching.P12.test_bad_interference) ... ok
+
+test_bad_response (test_matching.P12.test_bad_response) ... ok
+
+test_c10_branches (test_matching.P12.test_c10_branches) ... ok
+
+test_c10_complex (test_matching.P12.test_c10_complex) ... ok
+
+test_c10_flip (test_matching.P12.test_c10_flip) ... ok
+
+test_c10_negative (test_matching.P12.test_c10_negative) ... ok
+
+test_c10_sm (test_matching.P12.test_c10_sm) ... ok
+
+test_coupling_guard (test_matching.P12.test_coupling_guard) ... ok
+
+test_eff_guard (test_matching.P12.test_eff_guard) ... ok
+
+test_eft_guard (test_matching.P12.test_eft_guard) ... ok
+
+test_gate_complete_not_physical (test_matching.P12.test_gate_complete_not_physical) ... ok
+
+test_gate_empty (test_matching.P12.test_gate_empty) ... ok
+
+test_gate_numeric (test_matching.P12.test_gate_numeric) ... ok
+
+test_gate_unknown (test_matching.P12.test_gate_unknown) ... ok
+
+test_grav_alpha (test_matching.P12.test_grav_alpha) ... ok
+
+test_interference_sign (test_matching.P12.test_interference_sign) ... ok
+
+test_kinematic (test_matching.P12.test_kinematic) ... ok
+
+test_mass (test_matching.P12.test_mass) ... ok
+
+test_nan (test_matching.P12.test_nan) ... ok
+
+test_negative_sigma (test_matching.P12.test_negative_sigma) ... ok
+
+test_no_limit (test_matching.P12.test_no_limit) ... ok
+
+test_no_sigma (test_matching.P12.test_no_sigma) ... ok
+
+test_response (test_matching.P12.test_response) ... ok
+
+test_shape_guard (test_matching.P12.test_shape_guard) ... ok
+
+test_shape_invariance (test_matching.P12.test_shape_invariance) ... ok
+
+test_shape_negative (test_matching.P12.test_shape_negative) ... ok
+
+test_shape_sum (test_matching.P12.test_shape_sum) ... ok
+
+test_sm (test_matching.P12.test_sm) ... ok
+
+test_yield (test_matching.P12.test_yield) ... ok
+
+test_zero_sigma (test_matching.P12.test_zero_sigma) ... ok
+
+
+
+----------------------------------------------------------------------
+
+Ran 30 tests in 0.175s
+
+
+
+OK
