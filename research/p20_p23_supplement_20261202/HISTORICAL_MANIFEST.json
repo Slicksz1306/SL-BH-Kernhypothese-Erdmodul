@@ -1,0 +1,63 @@
+{
+  "files": {
+    "P20_5_6a_20261202T102137831037Z.json": {
+      "sha256": "e34bc7196d7d915156b5b2f9dc92e4acaa267884f4f0172c15c85c4172675366",
+      "bytes": 1191,
+      "lines": 28,
+      "status": "HISTORICAL_UNVALIDATED_OR_SUPERSEDED",
+      "parse_status": "PARSE_OK"
+    },
+    "P20_5_6a_branch_diagnostic.py": {
+      "sha256": "1eb8797e00fbc2c2018f2b82d86727fa4ea635bf3ab49996555d50796f011138",
+      "bytes": 1872,
+      "lines": 35,
+      "status": "HISTORICAL_UNVALIDATED_OR_SUPERSEDED",
+      "parse_status": "PARSE_OK"
+    },
+    "P20_5_6a_profile.py": {
+      "sha256": "15a5bff00e5d5059487d34950492d28229805b61603d036732c465c5a04cee69",
+      "bytes": 9386,
+      "lines": 151,
+      "status": "HISTORICAL_UNVALIDATED_OR_SUPERSEDED",
+      "parse_status": "PARSE_OK"
+    },
+    "P20_5_6a_profile_v2.py": {
+      "sha256": "daf308b379a6183c72ef9827b401c5e2a046797028f7c0454092de66715746a1",
+      "bytes": 10633,
+      "lines": 160,
+      "status": "HISTORICAL_UNVALIDATED_OR_SUPERSEDED",
+      "parse_status": "PARSE_OK"
+    },
+    "P20_5_6a_v2_20261202T102333274601Z.json": {
+      "sha256": "37d134ba297d6bd9f998bdad32e7bacf441f609666b6b894c7ef0db43cbcd6c9",
+      "bytes": 221175,
+      "lines": 6325,
+      "status": "HISTORICAL_UNVALIDATED_OR_SUPERSEDED",
+      "parse_status": "PARSE_OK"
+    },
+    "P20_6a_200TeV.py": {
+      "sha256": "2c892cdfcb88d696cd2e660deaf5117a22abcb3cddeffe61efdfec0de99fd7b1",
+      "bytes": 6903,
+      "lines": 88,
+      "status": "HISTORICAL_UNVALIDATED_OR_SUPERSEDED",
+      "parse_status": "PARSE_OK"
+    },
+    "P20_6d_verify.py": {
+      "sha256": "1173f2dfd8f6633a9af3fd84d0ff36946ee5a6a293f7978ab6412b5b7b9770f1",
+      "bytes": 2763,
+      "lines": 39,
+      "status": "HISTORICAL_UNVALIDATED_OR_SUPERSEDED",
+      "parse_status": "PARSE_OK"
+    },
+    "P20_5_7a_provenance.py.txt": {
+      "sha256": "9d330f4f9f08c1aa98144aa1b9cc40f7d48684b2c66cb2d18d9aff7cfa109250",
+      "bytes": 6875,
+      "lines": 99,
+      "status": "HISTORICAL_UNVALIDATED_OR_SUPERSEDED",
+      "parse_status": "PARSE_FAIL_HISTORICAL_DO_NOT_RUN",
+      "original_filename": "P20_5_7a_provenance.py"
+    }
+  },
+  "scope": "Local EFT directory; original bytes; not the canonical result chain",
+  "raw_event_files_tracked": []
+}

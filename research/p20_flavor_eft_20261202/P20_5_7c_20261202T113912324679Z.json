@@ -1,0 +1,771 @@
+{
+  "status": "TECHNICAL_PASS",
+  "scientific_status": "PARTIAL",
+  "inputs": {
+    "P20_5_7a_20261202T110238903961Z.json": "3ded07a25f0461582e76c41382bbb8257d2586c966d1907257e41a2e28db91cb",
+    "P20_5_7b_20261202T110708229483Z.json": "da9847ba0d8abdb4fce6f6a3965dc1571e4b6b9214f55d601171083c32aa4207",
+    "P20_5_6c_20261202T103237687502Z.json": "cd566a9330e5f5323ca54f4c13aad4a68e45c48295fb189a24df7976d9f025d5",
+    "HFLAV_charm_24532668_verified.json": "4f7bac295b929df8f92c3465f3b48b324139151474de3f6910db33976fd203a5"
+  },
+  "script_sha256": "f3cb57bf197c17adea61f1d06fc515ad95277c2194a250087635b85f5d58e491",
+  "sources": {
+    "HFLAV": "https://zenodo.org/records/24532668",
+    "MINUIT": "https://hflav-eos.web.cern.ch/hflav-eos/charm/CKM25/figures/CKM25_MINUIT.pdf",
+    "convention": "https://hflav-eos.web.cern.ch/hflav-eos/charm/CKM25/results_mix_cpv.html",
+    "CERN_open_data": "https://opendata.cern.ch/search?q=2026&f=collision_energy%3A13TeV&f=collision_energy%3A13.6TeV&f=collision_energy%3A13TeV%2C%2013.6TeV&f=experiment%3ALHCb&f=experiment%3AATLAS&f=type%3ADataset&l=list&order=asc&p=1&s=50&sort=bestmatch",
+    "LHCb_ntupling": "https://opendata.cern/docs/lhcb-getting-started"
+  },
+  "notes": [
+    "JSON correlation fields are identities; not treated as physical covariance",
+    "CKM25 Fit 3b covariance separately transcribed from p.3, matching rounded values and FCN; Gaussian diagnostic only",
+    "x,y and x12,y12 not double counted; full four diagnostic not independent of long-distance calibration",
+    "CP phase is convention-dependent; direct comparison assumes compatible decay phase convention; no formal Charm likelihood",
+    "Gamma12 NP ignored; CP prediction conditional on native long-distance inputs; no refit",
+    "SM/P13 separate from Hawking H0/H+; identical EFT inputs for both by construction",
+    "CERN open data catalog reference only; no event files imported"
+  ],
+  "fits": [
+    {
+      "name": "Global Fit for D0 mixing and CPV, All CPV allowed",
+      "fit": {
+        "chi2": 70.711,
+        "ndf": 53
+      },
+      "identity_matrix": true,
+      "averages": {
+        "xmix": {
+          "central": 0.405,
+          "uncertainty": 0.043,
+          "unit": "\\%"
+        },
+        "ymix": {
+          "central": 0.636,
+          "uncertainty": 0.024,
+          "unit": "\\%"
+        },
+        "qoverp": {
+          "central": 0.983,
+          "uncertainty": [
+            -0.014,
+            0.015
+          ]
+        },
+        "phi": {
+          "central": -1.51,
+          "uncertainty": [
+            -1.06,
+            1.03
+          ],
+          "unit": "^{\\circ}"
+        },
+        "xmix12": {
+          "central": 0.406,
+          "uncertainty": 0.043,
+          "unit": "\\%"
+        },
+        "ymix12": {
+          "central": 0.635,
+          "uncertainty": 0.024,
+          "unit": "\\%"
+        },
+        "phiM": {
+          "central": -0.03,
+          "uncertainty": [
+            -0.71,
+            0.7
+          ],
+          "unit": "^{\\circ}"
+        },
+        "phiG": {
+          "central": 2.03,
+          "uncertainty": [
+            -1.52,
+            1.54
+          ],
+          "unit": "^{\\circ}"
+        },
+        "phi12": {
+          "central": 0.0,
+          "uncertainty": 0.0,
+          "unit": "^{\\circ}"
+        },
+        "delta_Kpi": {
+          "central": 14.8,
+          "uncertainty": [
+            -3.3,
+            3.2
+          ],
+          "unit": "^{\\circ}"
+        },
+        "delta_Kpipi": {
+          "central": 24.2,
+          "uncertainty": [
+            -22.5,
+            21.5
+          ],
+          "unit": "^{\\circ}"
+        },
+        "RD": {
+          "central": 0.344,
+          "uncertainty": 0.001,
+          "unit": "\\%"
+        },
+        "AD": {
+          "central": -0.81,
+          "uncertainty": 0.88,
+          "unit": "\\%"
+        },
+        "Api": {
+          "central": 0.225,
+          "uncertainty": 0.057,
+          "unit": "\\%"
+        },
+        "AK": {
+          "central": 0.068,
+          "uncertainty": 0.051,
+          "unit": "\\%"
+        }
+      }
+    },
+    {
+      "name": "Global Fit for D0 mixing and CPV, No subleading amplitudes in indirect CPV",
+      "fit": {
+        "chi2": 72.797,
+        "ndf": 55
+      },
+      "identity_matrix": true,
+      "averages": {
+        "xmix": {
+          "central": 0.405,
+          "uncertainty": 0.043,
+          "unit": "\\%"
+        },
+        "ymix": {
+          "central": 0.638,
+          "uncertainty": 0.023,
+          "unit": "\\%"
+        },
+        "qoverp": {
+          "central": 1.002,
+          "uncertainty": 0.005
+        },
+        "phi": {
+          "central": -0.08,
+          "uncertainty": 0.19,
+          "unit": "^{\\circ}"
+        },
+        "xmix12": {
+          "central": 0.409,
+          "uncertainty": 0.044,
+          "unit": "\\%"
+        },
+        "ymix12": {
+          "central": 0.637,
+          "uncertainty": 0.024,
+          "unit": "\\%"
+        },
+        "phiM": {
+          "central": -0.78,
+          "uncertainty": [
+            -1.63,
+            1.6
+          ],
+          "unit": "^{\\circ}"
+        },
+        "phiG": {
+          "central": 0.0,
+          "uncertainty": 0.0,
+          "unit": "^{\\circ}"
+        },
+        "phi12": {
+          "central": -0.78,
+          "uncertainty": [
+            -1.63,
+            1.6
+          ],
+          "unit": "^{\\circ}"
+        },
+        "delta_Kpi": {
+          "central": 15.2,
+          "uncertainty": [
+            -3.3,
+            3.1
+          ],
+          "unit": "^{\\circ}"
+        },
+        "delta_Kpipi": {
+          "central": 24.4,
+          "uncertainty": [
+            -22.5,
+            21.5
+          ],
+          "unit": "^{\\circ}"
+        },
+        "RD": {
+          "central": 0.344,
+          "uncertainty": 0.001,
+          "unit": "\\%"
+        },
+        "AD": {
+          "central": 0.0,
+          "uncertainty": 0.0,
+          "unit": "\\%"
+        },
+        "Api": {
+          "central": 0.202,
+          "uncertainty": 0.055,
+          "unit": "\\%"
+        },
+        "AK": {
+          "central": 0.045,
+          "uncertainty": 0.048,
+          "unit": "\\%"
+        }
+      }
+    },
+    {
+      "name": "Global Fit for D0 mixing and CPV, No indirect CPV",
+      "fit": {
+        "chi2": 72.817,
+        "ndf": 56
+      },
+      "identity_matrix": true,
+      "averages": {
+        "xmix": {
+          "central": 0.398,
+          "uncertainty": 0.043,
+          "unit": "\\%"
+        },
+        "ymix": {
+          "central": 0.636,
+          "uncertainty": 0.023,
+          "unit": "\\%"
+        },
+        "qoverp": {
+          "central": 1.0,
+          "uncertainty": 0.0
+        },
+        "phi": {
+          "central": 0.0,
+          "uncertainty": 0.0,
+          "unit": "^{\\circ}"
+        },
+        "xmix12": {
+          "central": 0.398,
+          "uncertainty": 0.043,
+          "unit": "\\%"
+        },
+        "ymix12": {
+          "central": 0.636,
+          "uncertainty": 0.023,
+          "unit": "\\%"
+        },
+        "phiM": {
+          "central": 0.0,
+          "uncertainty": 0.0,
+          "unit": "^{\\circ}"
+        },
+        "phiG": {
+          "central": 0.0,
+          "uncertainty": 0.0,
+          "unit": "^{\\circ}"
+        },
+        "phi12": {
+          "central": 0.0,
+          "uncertainty": 0.0,
+          "unit": "^{\\circ}"
+        },
+        "delta_Kpi": {
+          "central": 14.9,
+          "uncertainty": [
+            -3.3,
+            3.2
+          ],
+          "unit": "^{\\circ}"
+        },
+        "delta_Kpipi": {
+          "central": 24.7,
+          "uncertainty": [
+            -22.6,
+            21.5
+          ],
+          "unit": "^{\\circ}"
+        },
+        "RD": {
+          "central": 0.344,
+          "uncertainty": 0.001,
+          "unit": "\\%"
+        },
+        "AD": {
+          "central": 0.0,
+          "uncertainty": 0.0,
+          "unit": "\\%"
+        },
+        "Api": {
+          "central": 0.212,
+          "uncertainty": 0.051,
+          "unit": "\\%"
+        },
+        "AK": {
+          "central": 0.055,
+          "uncertainty": 0.043,
+          "unit": "\\%"
+        }
+      }
+    }
+  ],
+  "minuit": {
+    "names": [
+      "x_percent",
+      "y_percent",
+      "qoverp",
+      "phi_rad"
+    ],
+    "central": [
+      0.40535,
+      0.6356,
+      0.98315,
+      -0.026335
+    ],
+    "sigma": [
+      0.043147,
+      0.023594,
+      0.014509,
+      0.018119
+    ],
+    "corr": [
+      [
+        1.0,
+        -0.025,
+        -0.037,
+        0.066
+      ],
+      [
+        -0.025,
+        1.0,
+        0.102,
+        0.153
+      ],
+      [
+        -0.037,
+        0.102,
+        1.0,
+        0.848
+      ],
+      [
+        0.066,
+        0.153,
+        0.848,
+        1.0
+      ]
+    ],
+    "cov": [
+      [
+        0.001861663609,
+        -2.5450257950000002e-05,
+        -2.3162733450999997e-05,
+        5.1597512538e-05
+      ],
+      [
+        -2.5450257950000002e-05,
+        0.000556676836,
+        3.4917185291999996e-05,
+        6.5407451958e-05
+      ],
+      [
+        -2.3162733450999997e-05,
+        3.4917185291999996e-05,
+        0.00021051108099999998,
+        0.00022292950820799995
+      ],
+      [
+        5.1597512538e-05,
+        6.5407451958e-05,
+        0.00022292950820799995,
+        0.000328298161
+      ]
+    ],
+    "corr_eigenvalues": [
+      0.14403958935394412,
+      0.9527848933947366,
+      1.0181287054073689,
+      1.8850468118439507
+    ],
+    "cp_cov": [
+      [
+        0.00021051108099999998,
+        0.00022292950820799995
+      ],
+      [
+        0.00022292950820799995,
+        0.000328298161
+      ]
+    ],
+    "chi2": 70.71058
+  },
+  "LD_constraints": {
+    "M12_D a_bb": {
+      "central": 0.0,
+      "distribution": "flavio.statistics.probability.DeltaDistribution(0.0)"
+    },
+    "M12_D a_bs": {
+      "central": 0.0,
+      "distribution": "flavio.statistics.probability.NormalDistribution(0.0, 0.1)"
+    },
+    "M12_D a_ss": {
+      "central": -0.1,
+      "distribution": "flavio.statistics.probability.NormalDistribution(-0.1, 0.1)"
+    },
+    "Gamma12_D a_bb": {
+      "central": 0.0,
+      "distribution": "flavio.statistics.probability.DeltaDistribution(0.0)"
+    },
+    "Gamma12_D a_bs": {
+      "central": 0.0,
+      "distribution": "flavio.statistics.probability.NormalDistribution(0.0, 0.35)"
+    },
+    "Gamma12_D a_ss": {
+      "central": -0.35,
+      "distribution": "flavio.statistics.probability.NormalDistribution(-0.35, 0.1)"
+    }
+  },
+  "LD_yaml": [
+    {
+      "file": "parameters_metadata.yml",
+      "lines_1_based": [
+        1738,
+        1756
+      ],
+      "text": "  description: coefficient of the three-gluon Weinberg operator contribution to the neutron EDM\n\n# Parameters for SM contribution to D-Dbar mixing\nM12_D a_bb:\n  tex: $a_{bb}$\n  description: SM contribution to the dispersive part of the $D^0$-$\\bar D^0$ mixing amplitude multiplied by $V_{ub}V_{cb}^\\ast$ in inverse picoseconds\nM12_D a_bs:\n  tex: $a_{bb}$\n  description: SM contribution to the dispersive part of the $D^0$-$\\bar D^0$ mixing amplitude multiplied by $V_{ub}V_{cs}^\\ast$ in inverse picoseconds\nM12_D a_ss:\n  tex: $a_{bb}$\n  description: SM contribution to the dispersive part of the $D^0$-$\\bar D^0$ mixing amplitude multiplied by $V_{us}V_{cs}^\\ast$ in inverse picoseconds\nGamma12_D a_bb:\n  tex: $a_{bb}$\n  description: SM contribution to the absorptive part of the $D^0$-$\\bar D^0$ mixing amplitude multiplied by $V_{ub}V_{cb}^\\ast$ in inverse picoseconds\nGamma12_D a_bs:\n  tex: $a_{bb}$\n  description: SM contribution to the absorptive part of the $D^0$-$\\bar D^0$ mixing amplitude multiplied by $V_{ub}V_{cs}^\\ast$ in inverse picoseconds\nGamma12_D a_ss:"
+    },
+    {
+      "file": "parameters_uncorrelated.yml",
+      "lines_1_based": [
+        373,
+        391
+      ],
+      "text": "Lambdab->Lambda(1520) H6 a2: 0.00679\nLambdab->Lambda(1520) H6 a4: -0.000220\n\n\n# Parameters for SM contribution to D-Dbar mixing\n# As it is poorly known, these are only conservative guesses to\n# accomodate the experimental measurement\nM12_D a_bb: 0\nM12_D a_bs: 0 \u00b1 0.1\nM12_D a_ss: -0.1 \u00b1 0.1\nGamma12_D a_bb: 0\nGamma12_D a_bs: 0 \u00b1 0.35\nGamma12_D a_ss: -0.35 \u00b1 0.1\n\n# Parameters for neutron EDM\n# taken from 1308.6493, eq. (22), e~1/3\nnEDM ~rho_d: 0.2 */ 2  # 0.1..0.4\nnEDM ~rho_u: 0.1 */ 2  # 0.05..0.2\nnEDM ~rho_s: 0 \u00b1 0.5  # poorly known"
+    }
+  ],
+  "source_code": {
+    "M12_u_SM": "def M12_u_SM(par):\n    xi_b = ckm.xi('b', 'uc')(par)\n    xi_s = ckm.xi('s', 'uc')(par)\n    a_bb = par['M12_D a_bb']\n    a_bs = par['M12_D a_bs']\n    a_ss = par['M12_D a_ss']\n    return (a_ss * xi_s**2 + a_bs * xi_b*xi_s + a_bb * xi_b**2)/_ps\n",
+    "G12_u_SM": "def G12_u_SM(par):\n    xi_b = ckm.xi('b', 'uc')(par)\n    xi_s = ckm.xi('s', 'uc')(par)\n    a_bb = par['Gamma12_D a_bb']\n    a_bs = par['Gamma12_D a_bs']\n    a_ss = par['Gamma12_D a_ss']\n    return (a_ss * xi_s**2 + a_bs * xi_b*xi_s + a_bb * xi_b**2)/_ps\n",
+    "phi12": "def phi12(wc_obj, par, meson):\n    r\"\"\"$\\phi_{12}=\\text{arg}(-M_{12}/\\Gamma_{12})\"\"\"\n    M12, G12 = get_M12_G12(wc_obj, par, meson)\n    return phase(M12 / G12)\n",
+    "q_over_p": "def q_over_p(M12, G12):\n    r\"\"\"Ratio $q/p$ as a function of $M_{12}$ and $\\Gamma_{12}$.\n    The sign is chosen such that $\\Delta M$ is positive in the $B$ system.\"\"\"\n    if 2*M12-1j*G12 == 0:\n        return -1\n    return -cmath.sqrt((2*M12.conjugate()-1j*G12.conjugate())/(2*M12-1j*G12))\n"
+  },
+  "models": {
+    "native:SM": {
+      "prediction_xy_percent_qp_phi_rad": [
+        0.3947092901206422,
+        0.6907412577111236,
+        1.0,
+        -6.717671523002237e-05
+      ],
+      "phi12_flavio_deg": -0.0,
+      "phi12_HFLAV_no_absorptive_CPV_marginal_pull": 0.48297213622291024,
+      "cp_only_conditional_score": 2.1182199961744628,
+      "cp_zero_score": 2.1305417241951785,
+      "cp_rho_sensitivity": {
+        "-0.5": 6.845499792499284,
+        "0.0": 3.4504730193265996,
+        "0.5": 2.355761592371647,
+        "0.848": 2.1182199961744628
+      },
+      "full_four_diagnostic_not_independent": 6.758739781800763,
+      "marginal_pulls": [
+        -0.24661528911298072,
+        2.3370881457626322,
+        1.1613481287476761,
+        1.4497391293542679
+      ],
+      "cp_delta_vs_SM": 0.0
+    },
+    "native:30": {
+      "prediction_xy_percent_qp_phi_rad": [
+        0.3901618632607602,
+        0.6907341580470052,
+        0.9960600587523502,
+        0.0021626833430518355
+      ],
+      "phi12_flavio_deg": -0.5281911237477566,
+      "phi12_HFLAV_no_absorptive_CPV_marginal_pull": 0.15591880882491854,
+      "cp_only_conditional_score": 3.175353223371553,
+      "cp_zero_score": 2.1305417241951785,
+      "cp_rho_sensitivity": {
+        "-0.5": 6.219915536888145,
+        "0.0": 3.2654586728315653,
+        "0.5": 2.48797425732936,
+        "0.848": 3.175353223371553
+      },
+      "full_four_diagnostic_not_independent": 7.769911697056737,
+      "marginal_pulls": [
+        -0.35200910235334554,
+        2.336787236034804,
+        0.8897965919326063,
+        1.5728066307771862
+      ],
+      "cp_delta_vs_SM": 1.0571332271970904
+    },
+    "native:50": {
+      "prediction_xy_percent_qp_phi_rad": [
+        0.3901279461607685,
+        0.6907340516999695,
+        0.9960306348943485,
+        0.002179174132435882
+      ],
+      "phi12_flavio_deg": -0.5321672571110008,
+      "phi12_HFLAV_no_absorptive_CPV_marginal_pull": 0.1534568067424144,
+      "cp_only_conditional_score": 3.1870947190932553,
+      "cp_zero_score": 2.1305417241951785,
+      "cp_rho_sensitivity": {
+        "-0.5": 6.215751935719852,
+        "0.0": 3.264717589187712,
+        "0.5": 2.4901616354473797,
+        "0.848": 3.1870947190932553
+      },
+      "full_four_diagnostic_not_independent": 7.781781373986742,
+      "marginal_pulls": [
+        -0.3527951848154327,
+        2.336782728658533,
+        0.8877686190880517,
+        1.5737167687199007
+      ],
+      "cp_delta_vs_SM": 1.0688747229187925
+    },
+    "native:100": {
+      "prediction_xy_percent_qp_phi_rad": [
+        0.3900833302249608,
+        0.6907339104104013,
+        0.9959918766331703,
+        0.002200893130979042
+      ],
+      "phi12_flavio_deg": -0.5374054553249308,
+      "phi12_HFLAV_no_absorptive_CPV_marginal_pull": 0.15021334035608003,
+      "cp_only_conditional_score": 3.202647711722731,
+      "cp_zero_score": 2.1305417241951785,
+      "cp_rho_sensitivity": {
+        "-0.5": 6.210279089185675,
+        "0.0": 3.2637559098947495,
+        "0.5": 2.4930700038669924,
+        "0.848": 3.202647711722731
+      },
+      "full_four_diagnostic_not_independent": 7.797512336369209,
+      "marginal_pulls": [
+        -0.35382922972719333,
+        2.336776740289958,
+        0.8850972936226053,
+        1.574915455101222
+      ],
+      "cp_delta_vs_SM": 1.0844277155482684
+    },
+    "FLAG_2plus1:SM": {
+      "prediction_xy_percent_qp_phi_rad": [
+        0.3947092901206422,
+        0.6907412577111236,
+        1.0,
+        -6.717671523002237e-05
+      ],
+      "phi12_flavio_deg": -0.0,
+      "phi12_HFLAV_no_absorptive_CPV_marginal_pull": 0.48297213622291024,
+      "cp_only_conditional_score": 2.1182199961744628,
+      "cp_zero_score": 2.1305417241951785,
+      "cp_rho_sensitivity": {
+        "-0.5": 6.845499792499284,
+        "0.0": 3.4504730193265996,
+        "0.5": 2.355761592371647,
+        "0.848": 2.1182199961744628
+      },
+      "full_four_diagnostic_not_independent": 6.758739781800763,
+      "marginal_pulls": [
+        -0.24661528911298072,
+        2.3370881457626322,
+        1.1613481287476761,
+        1.4497391293542679
+      ],
+      "cp_delta_vs_SM": 0.0
+    },
+    "FLAG_2plus1:30": {
+      "prediction_xy_percent_qp_phi_rad": [
+        0.3946583962002336,
+        0.6907412577008069,
+        1.0000047455111993,
+        -6.988807983199299e-05
+      ],
+      "phi12_flavio_deg": 0.000631231065529599,
+      "phi12_HFLAV_no_absorptive_CPV_marginal_pull": 0.483362991371845,
+      "cp_only_conditional_score": 2.1175669728410615,
+      "cp_zero_score": 2.1305417241951785,
+      "cp_rho_sensitivity": {
+        "-0.5": 6.846334824611516,
+        "0.0": 3.450798957458833,
+        "0.5": 2.3557957286120366,
+        "0.848": 2.1175669728410615
+      },
+      "full_four_diagnostic_not_independent": 6.758948898479606,
+      "marginal_pulls": [
+        -0.24779483625203175,
+        2.337088145325371,
+        1.1616752023708985,
+        1.4495894872878199
+      ],
+      "cp_delta_vs_SM": -0.0006530233334012259
+    },
+    "FLAG_2plus1:50": {
+      "prediction_xy_percent_qp_phi_rad": [
+        0.395220182061159,
+        0.690734491369357,
+        0.9961655391534467,
+        0.0021310041267378226
+      ],
+      "phi12_flavio_deg": -0.5106483410427524,
+      "phi12_HFLAV_no_absorptive_CPV_marginal_pull": 0.16678121297662393,
+      "cp_only_conditional_score": 3.1424629261101193,
+      "cp_zero_score": 2.1305417241951785,
+      "cp_rho_sensitivity": {
+        "-0.5": 6.243061720814695,
+        "0.0": 3.2729524387866915,
+        "0.5": 2.484811449283148,
+        "0.848": 3.1424629261101193
+      },
+      "full_four_diagnostic_not_independent": 7.62958832313195,
+      "marginal_pulls": [
+        -0.23477455996572164,
+        2.3368013634549882,
+        0.8970665899405043,
+        1.5710582331661695
+      ],
+      "cp_delta_vs_SM": 1.0242429299356566
+    },
+    "FLAG_2plus1:100": {
+      "prediction_xy_percent_qp_phi_rad": [
+        0.39522615340887274,
+        0.6907343556689662,
+        0.9961273679623265,
+        0.0021529627171707473
+      ],
+      "phi12_flavio_deg": -0.5157374331232693,
+      "phi12_HFLAV_no_absorptive_CPV_marginal_pull": 0.16363007236949273,
+      "cp_only_conditional_score": 3.1576563927000167,
+      "cp_zero_score": 2.1305417241951785,
+      "cp_rho_sensitivity": {
+        "-0.5": 6.237791012899325,
+        "0.0": 3.2720486715474064,
+        "0.5": 2.48767211122709,
+        "0.848": 3.1576563927000167
+      },
+      "full_four_diagnostic_not_independent": 7.64340525636662,
+      "marginal_pulls": [
+        -0.23463616453350755,
+        2.3367956119761883,
+        0.8944357269506178,
+        1.5722701427877228
+      ],
+      "cp_delta_vs_SM": 1.039436396525554
+    },
+    "FLAG_2plus1plus1:SM": {
+      "prediction_xy_percent_qp_phi_rad": [
+        0.3947092901206422,
+        0.6907412577111236,
+        1.0,
+        -6.717671523002237e-05
+      ],
+      "phi12_flavio_deg": -0.0,
+      "phi12_HFLAV_no_absorptive_CPV_marginal_pull": 0.48297213622291024,
+      "cp_only_conditional_score": 2.1182199961744628,
+      "cp_zero_score": 2.1305417241951785,
+      "cp_rho_sensitivity": {
+        "-0.5": 6.845499792499284,
+        "0.0": 3.4504730193265996,
+        "0.5": 2.355761592371647,
+        "0.848": 2.1182199961744628
+      },
+      "full_four_diagnostic_not_independent": 6.758739781800763,
+      "marginal_pulls": [
+        -0.24661528911298072,
+        2.3370881457626322,
+        1.1613481287476761,
+        1.4497391293542679
+      ],
+      "cp_delta_vs_SM": 0.0
+    },
+    "FLAG_2plus1plus1:30": {
+      "prediction_xy_percent_qp_phi_rad": [
+        0.3949531072405196,
+        0.6907410696907631,
+        0.9993596815655864,
+        0.00029906285264154857
+      ],
+      "phi12_flavio_deg": -0.08516804679802974,
+      "phi12_HFLAV_no_absorptive_CPV_marginal_pull": 0.4302365035306318,
+      "cp_only_conditional_score": 2.220281218505471,
+      "cp_zero_score": 2.1305417241951785,
+      "cp_rho_sensitivity": {
+        "-0.5": 6.734911423543764,
+        "0.0": 3.4089300607941326,
+        "0.5": 2.355568738573922,
+        "0.848": 2.220281218505471
+      },
+      "full_four_diagnostic_not_independent": 6.83068181305104,
+      "marginal_pulls": [
+        -0.24096444154820532,
+        2.3370801767721896,
+        1.1172156293050137,
+        1.4699521415443209
+      ],
+      "cp_delta_vs_SM": 0.10206122233100823
+    },
+    "FLAG_2plus1plus1:50": {
+      "prediction_xy_percent_qp_phi_rad": [
+        0.39495511065113,
+        0.6907410670989813,
+        0.9993552856329329,
+        0.0003015798530492582
+      ],
+      "phi12_flavio_deg": -0.08575271217442976,
+      "phi12_HFLAV_no_absorptive_CPV_marginal_pull": 0.42987448162574016,
+      "cp_only_conditional_score": 2.2210776566064805,
+      "cp_zero_score": 2.1305417241951785,
+      "cp_rho_sensitivity": {
+        "-0.5": 6.734166504467229,
+        "0.0": 3.4086615812731633,
+        "0.5": 2.3555977122612073,
+        "0.848": 2.2210776566064805
+      },
+      "full_four_diagnostic_not_independent": 6.831269112247713,
+      "marginal_pulls": [
+        -0.2409180093371499,
+        2.337080066923,
+        1.1169126495921764,
+        1.470091056517979
+      ],
+      "cp_delta_vs_SM": 0.10285766043201772
+    },
+    "FLAG_2plus1plus1:100": {
+      "prediction_xy_percent_qp_phi_rad": [
+        0.38814958836952146,
+        0.6907364849769668,
+        0.9967644466181436,
+        0.001753936069042084
+      ],
+      "phi12_flavio_deg": -0.4347737526874252,
+      "phi12_HFLAV_no_absorptive_CPV_marginal_pull": 0.21376238223688845,
+      "cp_only_conditional_score": 2.907281059197535,
+      "cp_zero_score": 2.1305417241951785,
+      "cp_rho_sensitivity": {
+        "-0.5": 6.317901023889016,
+        "0.0": 3.2837587992548882,
+        "0.5": 2.438789107457353,
+        "0.848": 2.907281059197535
+      },
+      "full_four_diagnostic_not_independent": 7.569180176227324,
+      "marginal_pulls": [
+        -0.3986467571436839,
+        2.336885859835838,
+        0.9383449319831549,
+        1.5502475892180632
+      ],
+      "cp_delta_vs_SM": 0.7890610630230723
+    }
+  },
+  "runtime_s": 0.029386499998508953
+}

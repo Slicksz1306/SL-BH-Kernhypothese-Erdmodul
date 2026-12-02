@@ -1,0 +1,235 @@
+{
+  "status": "TECHNICAL_PASS",
+  "scientific_status": "PARTIAL",
+  "inputs": {
+    "P20_5_6c_20261202T103237687502Z.json": "cd566a9330e5f5323ca54f4c13aad4a68e45c48295fb189a24df7976d9f025d5",
+    "P20_5_7a_20261202T110238903961Z.json": "3ded07a25f0461582e76c41382bbb8257d2586c966d1907257e41a2e28db91cb",
+    "P20_5_7b_20261202T110708229483Z.json": "da9847ba0d8abdb4fce6f6a3965dc1571e4b6b9214f55d601171083c32aa4207",
+    "P20_5_7c_20261202T113912324679Z.json": "238dab29adb2cdb52c638b5db154164809caef01d56521b61f9c7a9a955db4b4",
+    "P20_5_7d_20261202T114356259307Z.json": "11a986f2ed2bf7291eb020d3b5aac45fd6cc1325fd23bee8540c2ab48b00252c",
+    "P20_5_7e_20261202T114756888833Z.json": "a3bf882e6ba3f52ecb5e820e2a307b0263b57164909952dfb787c1b076ffeea5",
+    "P20_5_2_full_20261202T100232305236Z.json": "e5c6c518f578a1907257e9920dfc82254112acff5928c628005c3e5ff2af2c82",
+    "P20_5_3b_20261202T100825174533Z.json": "6f8bdbb2b10fb1eebcc1841350546818df321032a8c8cb2056e2639a45b3c5ab",
+    "P20_5_4_20261202T101206960499Z.json": "a2fbbdeca7072328de1d9db894552714951ce843c525278ca70fa48c916e1507",
+    "P20_5_5_20261202T101524673297Z.json": "0422a1ff94d66cb86b50638bd6ab8fa92450741d237644dd08756e151e868f3e",
+    "P20_5_7f_20261202T115826746050Z.json": "0dba844c740ff7a801ff610cf985c79510f4a0f476aff4cacb4627c0004cc9a0",
+    "P20_5_7f_joint_cov.py": "4c853d6709fb69f50fa7fa8eda6dd63443488e0f89e79d6f190ed7cd96ceb593",
+    "P20_5_7f_corrected_20261202T115852087433Z.json": "e1b627757bf0f5814ab50b11fb6d0fc1b74db486e3666312ce2d0b191e954e57",
+    "P20_5_7f_belle_signal_correction.py": "7b63c938ee4094e509793091962ab710eca38bfa1427c9f1e01ae454f32c32be",
+    "P20_5_7g_20261202T120211756393Z.json": "de0c1acaff78297b9b2773ecc394c648594a03cdbff1a8e88dbcb71b82f78fa5",
+    "P20_5_6b_20261202T102822167188Z.json": "42e2f1f5c6c356779aab6457a0f141eb83e4d4546798d6ff9b0e71530eaf7873",
+    "P20_5_3a_20261202T100614334639Z.json": "bb44a89b47d42e2279f021b42b2b2a2e1d2eacf4dba30e8381e52c2b6c3c2d55",
+    "HFLAV_charm_24532668_verified.json": "4f7bac295b929df8f92c3465f3b48b324139151474de3f6910db33976fd203a5",
+    "P20_5_6c_positive_branch.py": "89fd6c51429b84d165f2c2e755aa9ed0b250cb23b7a254fbff20a0309525f4e4",
+    "P20_5_7a_provenance_v2.py": "1469f7400c1bfa7c33c00fa9fa3294f8d22c456899ee59021def06282c9dcbc1",
+    "P20_5_7b_kaon.py": "d6b9fa04c46b5b0d9bfc642768c941de8fb79e2002acfd711c2d3fe0a0582b66",
+    "P20_5_7c_charm.py": "f3cb57bf197c17adea61f1d06fc515ad95277c2194a250087635b85f5d58e491",
+    "P20_5_7d_rare_B.py": "e447a505132ee86ea2d527ab611abc5aa98aeb3899964414973ecd6d5c26bc86",
+    "P20_5_7e_semileptonic.py": "e7892b3d9cbc553adfe87dac8df9625d34f2b6df07d5e41492a78e2cfcee90dd",
+    "P20_5_2_full_v1.py": "17cb3f67bb671a3e077d19c727f24da1c74e48bab0f63e61f7e11eac5ab8dfd9",
+    "P20_5_3b_ckm2026.py": "171e59237748ea192078f6850cc3e5c6066c81250e432cdb43e3af41205ac967",
+    "P20_5_4_hadronic.py": "9556220b48f1f0fd6995aaa0260e24f7a5f1357450e65898ff6c43ee32afde1f",
+    "P20_5_5_joint.py": "b49e536c247c5c0c33369f1cc59426a39d3ceac11597e573902c4f706aabc8f2",
+    "P20_5_7g_toy_calibration.py": "56bc8f563fd91cd9fd2084739df5aa4d0d7b759a842fa5fd83a9895a174f0304",
+    "P20_5_6b_phase_profile.py": "3832b8f3209b0036e7116613572aaa407b59a02daf4504c04623e9bf9beb22d8",
+    "P20_5_3a_matching.py": "5a4f29b9b78aff6ed2592019280f907705a0ec43936ad64ef11de1c87e50fe35",
+    "requirements-lock.txt": "22681b4734a803d7476d6523dd2a3b384b4789977e4c34c2a076f6d23f57866a",
+    "P20_5_7h_20261202T120628321365Z.json": "05e669524174ae85b35aae9889d3e6835811f02afbb44f8c5940e7a1f49eb766",
+    "P20_6a_20261202T122443053917Z.json": "47f1ca8766604ddd3338801d44a0ec4b3f6288ced701e84c873985173d5aa587",
+    "P20_6a_200TeV_v2.py": "33aa1e1d4c444cc4774cffe0e8d7942de5b745eb3308ce64bd27b8d056b09a44",
+    "P20_6b_20261202T123013632352Z.json": "3598b2f45cb8571fef056f231f1d2460a2b8bf595cdab430fa7b82ed4842549a",
+    "P20_6b_sign_branches.py": "900472fc52ab0d191c4e7900410b051e2fd7a505c63ea8bf77012ac2b4fc01db",
+    "P20_6c_20261202T123520990607Z.json": "d2909432b636130444b62eb1e88c30f57a81fd8185edf8ec499b231357ad73a7",
+    "P20_6c_wet_audit_20261202T123721132384Z.json": "07c3bd1f80a6498c3f37acc4f2adefd897bb9d8cc4a52b4ea5b1c89f54613f21",
+    "P20_6c_factorial.py": "2ad75a02e7a39a457fb2d08668fd8b0c6968da5c936ee8446880801045e3cb63",
+    "P20_6c_wet_audit.py": "16546a5c8ac58e9f8c4ce4f8e893914bd05651c9957f65fa4fb3d251d3ad188b",
+    "P20_6d_20261202T124449970595Z.json": "908664b82f215e519f1c2f042ba280797f15076f6f11e33754da2bcc798759d6",
+    "P20_6d_joint_cov.py": "02c1b087d19d9324c7fb19a5c805f117a4722db15e24b4d847e231612275d5a9",
+    "P20_6e_20261202T124802844324Z.json": "1fe510ccc9375e1f69b00d5f3046b53754d8d473ef0c8437e2ead0ce1cf55382",
+    "P20_6e_toy_grid.py": "def8aca58cf80860fc3bfaf709584a1f615aa0787a757b6c3eeb594cee71ba80",
+    "P20_5_7h_final_audit.py": "ec0f4c52aa27d61df64cb8cfbe14080ac6e548c76004db2cd877e00a31d771c8",
+    "P20_6f_20261202T125309871000Z.json": "bd7901a9cbe22908a1f8cc2aa8ef95c845e819ee9f5704507906e225eef88e31",
+    "P20_6f_final_audit.py": "22228408e02dfb1e14de1bf450f2a8bca4d4d358a8e56819c3d2b86fea136054",
+    "P21_1_20261202T125731129091Z.json": "9f337c9a060df0659ea42f42823b4f2f4c1180cbaa121deff5fa6ecb830f1e90",
+    "P21_1_muon_reference.py": "d2b87e8cc89f2727558f9c7c0f19e824a8d652512cf829099d9d87dcd324f634",
+    "P21_2_20261202T130132434337Z.json": "b8b10eb0cd08ec45f4a54c0451a341e5aa05a93eaac0fe3fc2bcb5e07566c430",
+    "P21_2_clock_hypothesis.py": "1fbe8e08cf687350691bd79c93401c45af2078acedf0a731cd57797031f994e6",
+    "P21_3_20261202T130552097534Z.json": "9aeade0a8f4a7a1a9414e824e293c119d532e66af60a41b9fa8f42d355bfc97c",
+    "P21_3_dispersion.py": "ad7357a3caf939335d3e6845f0b1ad8fdf3d8cb65895f19ac4e9177344b0d5ba",
+    "P21_4_20261202T131017059097Z.json": "90513300c7e04688bf0f1a73213eadb44e3bb510e7af8f0515fc0f864ba1bf3b",
+    "P21_4_gravity_clocks.py": "d34bae9654c539705ceb2751a3ef86597771fe6b8e57e37abceb44e5c77beca7",
+    "P21_5_20261202T131541758508Z.json": "e4fc22cd0bae38c3f4c0aa3cbd253dee37644dbb731f9279b4c49395f22b334a",
+    "P21_5_decay_channels.py": "0e584f37dc48e4e85a683a7d9853e3b6eefafe2a654c93610c78ed1bf802d479",
+    "P21_6_20261202T132253145905Z.json": "4582118ae4e314bb0b1f4e6db3e2a686a069d55d41d39aea31831a97eba5ebc4",
+    "P21_6_falsification_audit.py": "c5e10a795ee231e72d300d9b60c0fa5ec2e8010fa21e4c396e5f31e57e815229",
+    "P22_1_20261202T132636864912Z.json": "7d9e6786e2f95be5e4511cff6c8748dd89b90cc94878b70e21b2690821863d83",
+    "P22_1_scalar_matching.py": "8369018dd73b4edf430cbc2ed685b7d0fbca67fb89139e9fa1ded55b5b101272",
+    "P22_2_20261202T133019733542Z.json": "7d957f7c406dfa1ec7f6cd68b3c4b28201dd8ffc86a949120afa71fb3fe2b423",
+    "P22_2_vector_symmetry.py": "18e5ef07ff71c05b0507c2bf2d20c126b6f1c3c7e65f75e60225d4dee09642df",
+    "P22_2a_20261202T133632884528Z.json": "b57533ef759a3c8dc26f6924ba3b90298d481f01ea5a80236825760761927e89",
+    "P22_2a_kerr_newman.py": "e09d7494d7fd0f781cd516e3d0a9f554428ac848ce203f64cc9d4452bcb2041f",
+    "P22_2b_20261202T134022303870Z.json": "c273b983d527aeec3edbd16900514b5c37951d2ffaf3b914f20c88b37239adc8",
+    "P22_2b_dynamics.py": "08ddf6392341961d8f04edd22b5b52e65c4b60aa2f26aa84ea812271c5dcaf85",
+    "P22_3_20261202T134405535833Z.json": "1728be36cf89ff87bd60962d03ca9a8dd29e081ab472a645e2202460daa84f23",
+    "P22_3_rge.py": "f1bf160510c727a47c0524fd0a0d87f504ffd1b18395966156c40299657e5e6c",
+    "P22_4_20261202T134737312324Z.json": "63fb290c8981f0014372e7db6661b2cdbeb6ef987caa99a39197812ee38938c5",
+    "P22_4_clfv.py": "7962dbd54fc320baa884e25547eee2864f884af5a2ba5bb2eb508c6bc59bf74e",
+    "P22_5_20261202T135047692501Z.json": "4815d0b572c47d038840d2ad6db846971c8992185f06ac788f9072ccc32d732e",
+    "P22_5_curvature_state.py": "39d029cb11747fbeab016a1a49aab5ecab14e6b68eaa55429b4e925cca8a145a",
+    "P22_6_20261202T135415616002Z.json": "9a070ad6d461f52044ab3389a16c070d1ec6e6f310a3ff0708d4ac7c3ae97962",
+    "P22_6_final_audit.py": "f16bd73f28ea1f6e6b6138fc7ee81e2dda832d2dc8db37843210a886ad7cf88d",
+    "P23_1_20261202T135818482965Z.json": "b3ff2c8d72e46daac42202736b3751d61746786fa5b4d9451c26d57f1b0f82f9",
+    "P23_1_accretion.py": "0d6ec844c3bd24d434c5ccbfe2cbca883261231eb6812b0fc53a8f2677ca293d",
+    "P23_2_20261202T140150385507Z.json": "01495e73c22f8f7cdcf372257873f23826de4c9ae3b98e6869629cc0f9c1280f",
+    "P23_2_equilibrium.py": "01d60057b0f1a90beef74741be6ce3b2a8f769ba74f26d9f0a16b95b69617adc",
+    "P23_3_20261202T140521131637Z.json": "0e36f04eda9b37155b63120cef72207814acc1216d437f826341963184d92b9d",
+    "P23_3_stability.py": "ed71485cba67a25a1f63a70a5502dd9d398a996b1bf13f606bb04be07544500b"
+  },
+  "script_sha256": "34ae2acb33983dd3fed61c9d836b5f15ea0bdad22aa86ee3a47b69575bc03abf",
+  "reference": {
+    "rho": 13100.0,
+    "cp": 650.0,
+    "inner_core_radius_m": 1221000.0,
+    "Earth_radius_m": 6371000.0,
+    "heat_W": 47000000000000.0,
+    "initial_toy_power_W": 8.070928885274634e+20,
+    "mass_energy_J": 5.970401902373185e+22
+  },
+  "conduction": [
+    {
+      "k_W_m_K": 100,
+      "diffusivity_m2_s": 1.1743981209630064e-05,
+      "diffusion_s": {
+        "1": 85150.0,
+        "100": 851500000.0,
+        "1000": 85150000000.0,
+        "1221000.0": 1.2694511115e+17
+      },
+      "steady_full_power_delta_K": {
+        "1000.0": 641738098882160.0,
+        "100000.0": 5896626302023.782,
+        "1000000.0": 116249278567.9978
+      },
+      "steady_1TW_delta_K": {
+        "1000.0": 795122.9753157753,
+        "100000.0": 7306.007010893312,
+        "1000000.0": 144.03457175802154
+      }
+    },
+    {
+      "k_W_m_K": 200,
+      "diffusivity_m2_s": 2.348796241926013e-05,
+      "diffusion_s": {
+        "1": 42575.0,
+        "100": 425750000.0,
+        "1000": 42575000000.0,
+        "1221000.0": 6.3472555575e+16
+      },
+      "steady_full_power_delta_K": {
+        "1000.0": 320869049441080.0,
+        "100000.0": 2948313151011.891,
+        "1000000.0": 58124639283.9989
+      },
+      "steady_1TW_delta_K": {
+        "1000.0": 397561.4876578876,
+        "100000.0": 3653.003505446656,
+        "1000000.0": 72.01728587901077
+      }
+    },
+    {
+      "k_W_m_K": 300,
+      "diffusivity_m2_s": 3.523194362889019e-05,
+      "diffusion_s": {
+        "1": 28383.333333333336,
+        "100": 283833333.3333334,
+        "1000": 28383333333.333336,
+        "1221000.0": 4.231503705e+16
+      },
+      "steady_full_power_delta_K": {
+        "1000.0": 213912699627386.7,
+        "100000.0": 1965542100674.5942,
+        "1000000.0": 38749759522.66594
+      },
+      "steady_1TW_delta_K": {
+        "1000.0": 265040.99177192507,
+        "100000.0": 2435.335670297771,
+        "1000000.0": 48.01152391934052
+      }
+    }
+  ],
+  "pulse": [
+    {
+      "deposition_fraction": 1.0,
+      "energy_J": 5.970401902373185e+22,
+      "uniform_delta_K": {
+        "1000.0": 1673903.0681290922,
+        "10000.0": 1673.9030681290917,
+        "100000.0": 1.6739030681290918,
+        "1221000.0": 0.0009195668644246503
+      },
+      "radius_for_100K_m": 25580.56318887868,
+      "radius_for_1000K_m": 11873.44564550254
+    },
+    {
+      "deposition_fraction": 0.001,
+      "energy_J": 5.970401902373185e+19,
+      "uniform_delta_K": {
+        "1000.0": 1673.9030681290922,
+        "10000.0": 1.6739030681290918,
+        "100000.0": 0.001673903068129092,
+        "1221000.0": 9.195668644246503e-07
+      },
+      "radius_for_100K_m": 2558.0563188878687,
+      "radius_for_1000K_m": 1187.344564550254
+    },
+    {
+      "deposition_fraction": 1e-06,
+      "energy_J": 5.970401902373185e+16,
+      "uniform_delta_K": {
+        "1000.0": 1.673903068129092,
+        "10000.0": 0.0016739030681290918,
+        "100000.0": 1.673903068129092e-06,
+        "1221000.0": 9.195668644246502e-10
+      },
+      "radius_for_100K_m": 255.80563188878688,
+      "radius_for_1000K_m": 118.73445645502542
+    }
+  ],
+  "steady_budget": {
+    "max_deposition_duty_product": 5.823369362819098e-08,
+    "full_power_CMB_not_computed": true,
+    "surface_average_W_m2": 0.09214521416091215,
+    "hypothetical_full_steady_surface_W_m2": 1582335.0438534536
+  },
+  "geoneutrino_reference": {
+    "KamLAND_2022_fission_reactor_limit_TW_90CL": 1.26,
+    "Borexino_2020_central_fission_limit_TW_95CL": 2.4,
+    "applicable_to_generic_BH": "NO_SPECTRUM_AND_DETECTOR_RESPONSE_REQUIRED"
+  },
+  "H0_Hplus": {
+    "H0_thermal_source": "ZERO_BY_ASSUMPTION_OTHER_CHANNELS_UNKNOWN",
+    "Hplus": "NEUTRAL_TOY_INITIAL_POWER_AND_TOTAL_REST_ENERGY_BENCHMARK"
+  },
+  "limitations": [
+    "Homogeneous isotropic constant k,rho,cp; fixed perturbation temperature at inner-core boundary. No mantle transport, convection, melting, phase change, radiation shower, neutrino transport or feedback.",
+    "Diffusion time r^2/D is scale, not arrival time. Point source steady solution valid only outside actual deposition zone and small perturbations; huge delta values diagnose failure, not predicted temperature.",
+    "Pulse uniform sphere calorimetric equivalent, not actual deposition radius. Total rest energy only for complete evaporation with no accretion; not energy emitted in 24 s at constant initial power. Gaussian tested mathematically only.",
+    "Heat budget conditional on steady state. Georeactor bounds specific to fission spectra, not transferable to generic Hawking radiation. No evidence of Earth-core BH."
+  ],
+  "sources": {
+    "inner_core": "https://doi.org/10.1038/s41598-024-59520-7",
+    "transport_review": "https://doi.org/10.1016/j.pepi.2025.107416",
+    "Earth_heat": "https://doi.org/10.5194/se-1-5-2010",
+    "KamLAND": "https://doi.org/10.1029/2022GL099566",
+    "Borexino": "https://doi.org/10.1103/PhysRevD.101.012009"
+  },
+  "tests": {
+    "previous": 269,
+    "new": 15,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "cumulative_bookkeeping": 833
+  },
+  "runtime_s": 11.222114599993802
+}
