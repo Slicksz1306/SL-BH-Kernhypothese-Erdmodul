@@ -1,0 +1,248 @@
+{
+  "status": "TECHNICAL_PASS",
+  "scientific_status": "PARTIAL",
+  "inputs": {
+    "P20_5_6c_20261202T103237687502Z.json": "cd566a9330e5f5323ca54f4c13aad4a68e45c48295fb189a24df7976d9f025d5",
+    "P20_5_7a_20261202T110238903961Z.json": "3ded07a25f0461582e76c41382bbb8257d2586c966d1907257e41a2e28db91cb",
+    "P20_5_7b_20261202T110708229483Z.json": "da9847ba0d8abdb4fce6f6a3965dc1571e4b6b9214f55d601171083c32aa4207",
+    "P20_5_7c_20261202T113912324679Z.json": "238dab29adb2cdb52c638b5db154164809caef01d56521b61f9c7a9a955db4b4",
+    "P20_5_7d_20261202T114356259307Z.json": "11a986f2ed2bf7291eb020d3b5aac45fd6cc1325fd23bee8540c2ab48b00252c",
+    "P20_5_7e_20261202T114756888833Z.json": "a3bf882e6ba3f52ecb5e820e2a307b0263b57164909952dfb787c1b076ffeea5",
+    "P20_5_2_full_20261202T100232305236Z.json": "e5c6c518f578a1907257e9920dfc82254112acff5928c628005c3e5ff2af2c82",
+    "P20_5_3b_20261202T100825174533Z.json": "6f8bdbb2b10fb1eebcc1841350546818df321032a8c8cb2056e2639a45b3c5ab",
+    "P20_5_4_20261202T101206960499Z.json": "a2fbbdeca7072328de1d9db894552714951ce843c525278ca70fa48c916e1507",
+    "P20_5_5_20261202T101524673297Z.json": "0422a1ff94d66cb86b50638bd6ab8fa92450741d237644dd08756e151e868f3e",
+    "P20_5_7f_20261202T115826746050Z.json": "0dba844c740ff7a801ff610cf985c79510f4a0f476aff4cacb4627c0004cc9a0",
+    "P20_5_7f_joint_cov.py": "4c853d6709fb69f50fa7fa8eda6dd63443488e0f89e79d6f190ed7cd96ceb593",
+    "P20_5_7f_corrected_20261202T115852087433Z.json": "e1b627757bf0f5814ab50b11fb6d0fc1b74db486e3666312ce2d0b191e954e57",
+    "P20_5_7f_belle_signal_correction.py": "7b63c938ee4094e509793091962ab710eca38bfa1427c9f1e01ae454f32c32be",
+    "P20_5_7g_20261202T120211756393Z.json": "de0c1acaff78297b9b2773ecc394c648594a03cdbff1a8e88dbcb71b82f78fa5",
+    "P20_5_6b_20261202T102822167188Z.json": "42e2f1f5c6c356779aab6457a0f141eb83e4d4546798d6ff9b0e71530eaf7873",
+    "P20_5_3a_20261202T100614334639Z.json": "bb44a89b47d42e2279f021b42b2b2a2e1d2eacf4dba30e8381e52c2b6c3c2d55",
+    "HFLAV_charm_24532668_verified.json": "4f7bac295b929df8f92c3465f3b48b324139151474de3f6910db33976fd203a5",
+    "P20_5_6c_positive_branch.py": "89fd6c51429b84d165f2c2e755aa9ed0b250cb23b7a254fbff20a0309525f4e4",
+    "P20_5_7a_provenance_v2.py": "1469f7400c1bfa7c33c00fa9fa3294f8d22c456899ee59021def06282c9dcbc1",
+    "P20_5_7b_kaon.py": "d6b9fa04c46b5b0d9bfc642768c941de8fb79e2002acfd711c2d3fe0a0582b66",
+    "P20_5_7c_charm.py": "f3cb57bf197c17adea61f1d06fc515ad95277c2194a250087635b85f5d58e491",
+    "P20_5_7d_rare_B.py": "e447a505132ee86ea2d527ab611abc5aa98aeb3899964414973ecd6d5c26bc86",
+    "P20_5_7e_semileptonic.py": "e7892b3d9cbc553adfe87dac8df9625d34f2b6df07d5e41492a78e2cfcee90dd",
+    "P20_5_2_full_v1.py": "17cb3f67bb671a3e077d19c727f24da1c74e48bab0f63e61f7e11eac5ab8dfd9",
+    "P20_5_3b_ckm2026.py": "171e59237748ea192078f6850cc3e5c6066c81250e432cdb43e3af41205ac967",
+    "P20_5_4_hadronic.py": "9556220b48f1f0fd6995aaa0260e24f7a5f1357450e65898ff6c43ee32afde1f",
+    "P20_5_5_joint.py": "b49e536c247c5c0c33369f1cc59426a39d3ceac11597e573902c4f706aabc8f2",
+    "P20_5_7g_toy_calibration.py": "56bc8f563fd91cd9fd2084739df5aa4d0d7b759a842fa5fd83a9895a174f0304",
+    "P20_5_6b_phase_profile.py": "3832b8f3209b0036e7116613572aaa407b59a02daf4504c04623e9bf9beb22d8",
+    "P20_5_3a_matching.py": "5a4f29b9b78aff6ed2592019280f907705a0ec43936ad64ef11de1c87e50fe35",
+    "requirements-lock.txt": "22681b4734a803d7476d6523dd2a3b384b4789977e4c34c2a076f6d23f57866a",
+    "P20_5_7h_20261202T120628321365Z.json": "05e669524174ae85b35aae9889d3e6835811f02afbb44f8c5940e7a1f49eb766",
+    "P20_6a_20261202T122443053917Z.json": "47f1ca8766604ddd3338801d44a0ec4b3f6288ced701e84c873985173d5aa587",
+    "P20_6a_200TeV_v2.py": "33aa1e1d4c444cc4774cffe0e8d7942de5b745eb3308ce64bd27b8d056b09a44",
+    "P20_6b_20261202T123013632352Z.json": "3598b2f45cb8571fef056f231f1d2460a2b8bf595cdab430fa7b82ed4842549a",
+    "P20_6b_sign_branches.py": "900472fc52ab0d191c4e7900410b051e2fd7a505c63ea8bf77012ac2b4fc01db",
+    "P20_6c_20261202T123520990607Z.json": "d2909432b636130444b62eb1e88c30f57a81fd8185edf8ec499b231357ad73a7",
+    "P20_6c_wet_audit_20261202T123721132384Z.json": "07c3bd1f80a6498c3f37acc4f2adefd897bb9d8cc4a52b4ea5b1c89f54613f21",
+    "P20_6c_factorial.py": "2ad75a02e7a39a457fb2d08668fd8b0c6968da5c936ee8446880801045e3cb63",
+    "P20_6c_wet_audit.py": "16546a5c8ac58e9f8c4ce4f8e893914bd05651c9957f65fa4fb3d251d3ad188b",
+    "P20_6d_20261202T124449970595Z.json": "908664b82f215e519f1c2f042ba280797f15076f6f11e33754da2bcc798759d6",
+    "P20_6d_joint_cov.py": "02c1b087d19d9324c7fb19a5c805f117a4722db15e24b4d847e231612275d5a9",
+    "P20_6e_20261202T124802844324Z.json": "1fe510ccc9375e1f69b00d5f3046b53754d8d473ef0c8437e2ead0ce1cf55382",
+    "P20_6e_toy_grid.py": "def8aca58cf80860fc3bfaf709584a1f615aa0787a757b6c3eeb594cee71ba80",
+    "P20_5_7h_final_audit.py": "ec0f4c52aa27d61df64cb8cfbe14080ac6e548c76004db2cd877e00a31d771c8",
+    "P20_6f_20261202T125309871000Z.json": "bd7901a9cbe22908a1f8cc2aa8ef95c845e819ee9f5704507906e225eef88e31",
+    "P20_6f_final_audit.py": "22228408e02dfb1e14de1bf450f2a8bca4d4d358a8e56819c3d2b86fea136054",
+    "P21_1_20261202T125731129091Z.json": "9f337c9a060df0659ea42f42823b4f2f4c1180cbaa121deff5fa6ecb830f1e90",
+    "P21_1_muon_reference.py": "d2b87e8cc89f2727558f9c7c0f19e824a8d652512cf829099d9d87dcd324f634",
+    "P21_2_20261202T130132434337Z.json": "b8b10eb0cd08ec45f4a54c0451a341e5aa05a93eaac0fe3fc2bcb5e07566c430",
+    "P21_2_clock_hypothesis.py": "1fbe8e08cf687350691bd79c93401c45af2078acedf0a731cd57797031f994e6",
+    "P21_3_20261202T130552097534Z.json": "9aeade0a8f4a7a1a9414e824e293c119d532e66af60a41b9fa8f42d355bfc97c",
+    "P21_3_dispersion.py": "ad7357a3caf939335d3e6845f0b1ad8fdf3d8cb65895f19ac4e9177344b0d5ba",
+    "P21_4_20261202T131017059097Z.json": "90513300c7e04688bf0f1a73213eadb44e3bb510e7af8f0515fc0f864ba1bf3b",
+    "P21_4_gravity_clocks.py": "d34bae9654c539705ceb2751a3ef86597771fe6b8e57e37abceb44e5c77beca7",
+    "P21_5_20261202T131541758508Z.json": "e4fc22cd0bae38c3f4c0aa3cbd253dee37644dbb731f9279b4c49395f22b334a",
+    "P21_5_decay_channels.py": "0e584f37dc48e4e85a683a7d9853e3b6eefafe2a654c93610c78ed1bf802d479",
+    "P21_6_20261202T132253145905Z.json": "4582118ae4e314bb0b1f4e6db3e2a686a069d55d41d39aea31831a97eba5ebc4",
+    "P21_6_falsification_audit.py": "c5e10a795ee231e72d300d9b60c0fa5ec2e8010fa21e4c396e5f31e57e815229",
+    "P22_1_20261202T132636864912Z.json": "7d9e6786e2f95be5e4511cff6c8748dd89b90cc94878b70e21b2690821863d83",
+    "P22_1_scalar_matching.py": "8369018dd73b4edf430cbc2ed685b7d0fbca67fb89139e9fa1ded55b5b101272",
+    "P22_2_20261202T133019733542Z.json": "7d957f7c406dfa1ec7f6cd68b3c4b28201dd8ffc86a949120afa71fb3fe2b423",
+    "P22_2_vector_symmetry.py": "18e5ef07ff71c05b0507c2bf2d20c126b6f1c3c7e65f75e60225d4dee09642df",
+    "P22_2a_20261202T133632884528Z.json": "b57533ef759a3c8dc26f6924ba3b90298d481f01ea5a80236825760761927e89",
+    "P22_2a_kerr_newman.py": "e09d7494d7fd0f781cd516e3d0a9f554428ac848ce203f64cc9d4452bcb2041f",
+    "P22_2b_20261202T134022303870Z.json": "c273b983d527aeec3edbd16900514b5c37951d2ffaf3b914f20c88b37239adc8",
+    "P22_2b_dynamics.py": "08ddf6392341961d8f04edd22b5b52e65c4b60aa2f26aa84ea812271c5dcaf85",
+    "P22_3_20261202T134405535833Z.json": "1728be36cf89ff87bd60962d03ca9a8dd29e081ab472a645e2202460daa84f23",
+    "P22_3_rge.py": "f1bf160510c727a47c0524fd0a0d87f504ffd1b18395966156c40299657e5e6c",
+    "P22_4_20261202T134737312324Z.json": "63fb290c8981f0014372e7db6661b2cdbeb6ef987caa99a39197812ee38938c5",
+    "P22_4_clfv.py": "7962dbd54fc320baa884e25547eee2864f884af5a2ba5bb2eb508c6bc59bf74e",
+    "P22_5_20261202T135047692501Z.json": "4815d0b572c47d038840d2ad6db846971c8992185f06ac788f9072ccc32d732e",
+    "P22_5_curvature_state.py": "39d029cb11747fbeab016a1a49aab5ecab14e6b68eaa55429b4e925cca8a145a",
+    "P22_6_20261202T135415616002Z.json": "9a070ad6d461f52044ab3389a16c070d1ec6e6f310a3ff0708d4ac7c3ae97962",
+    "P22_6_final_audit.py": "f16bd73f28ea1f6e6b6138fc7ee81e2dda832d2dc8db37843210a886ad7cf88d"
+  },
+  "script_sha256": "0d6ec844c3bd24d434c5ccbfe2cbca883261231eb6812b0fc53a8f2677ca293d",
+  "reference": {
+    "mass_kg": 664296.8011338154,
+    "rho_kg_m3": 13100.0,
+    "vp_m_s": 11300.0,
+    "vs_m_s": 3700.0,
+    "bulk_sound_m_s": 10461.198146802624,
+    "iron_atom_mass_kg": 9.2732804174277e-26
+  },
+  "scales": {
+    "rs_m": 9.866349022965126e-22,
+    "bondi_radius_m": 4.0513991104207224e-13,
+    "spacing_m": 1.9200860795196034e-10,
+    "number_density_m3": 1.4126608287807809e+29,
+    "bondi_over_spacing": 0.0021100091051305175,
+    "mean_atoms_in_bondi_sphere": 3.934971556179466e-08,
+    "continuum_gate": false,
+    "spacing_mass_kg": 314831248.60388905
+  },
+  "bondi_extrapolation": {
+    "lambda": 1.0,
+    "rate_kg_s": 2.82665395623059e-16,
+    "ratio_to_Hplus_loss": 3.1476796757486374e-20,
+    "mass_over_rate_s": 2.350117175360478e+21,
+    "physical_applicability": "FAIL_CONTINUUM"
+  },
+  "capture_benchmarks": [
+    {
+      "v_m_s": 1000.0,
+      "ballistic": {
+        "bcrit_m": 5.915714050161227e-16,
+        "sigma_m2": 1.0994214833487331e-30,
+        "rate_kg_s": 1.44024214318684e-23
+      },
+      "scalar_benchmarks": {
+        "electron_mass_scalar": {
+          "beta": 3.3356409519815205e-06,
+          "Momega": 1.27749737673649e-09,
+          "critical_beta": 8.026752747426523e-09,
+          "coulomb_factor": 1.0012036625152732,
+          "reduced_deBroglie_m": 1.1576763596324519e-07,
+          "sigma_m2": 3.671689485186201e-36,
+          "rate_kg_s": 4.809913225593923e-29
+        },
+        "nucleon_mass_scalar": {
+          "beta": 3.3356409519815205e-06,
+          "Momega": 2.3287352560558163e-06,
+          "critical_beta": 1.4631875145079596e-05,
+          "coulomb_factor": 4.441799058632389,
+          "reduced_deBroglie_m": 6.350779929553568e-11,
+          "sigma_m2": 1.62893000789854e-35,
+          "rate_kg_s": 2.1338983103470875e-28
+        },
+        "iron_mass_scalar": {
+          "beta": 3.3356409519815205e-06,
+          "Momega": 0.00013004822037443705,
+          "critical_beta": 0.00081711706747697,
+          "coulomb_factor": 244.9655341367611,
+          "reduced_deBroglie_m": 1.1372154945928137e-12,
+          "sigma_m2": 8.983560584100903e-34,
+          "rate_kg_s": 1.1768464365172183e-26
+        }
+      }
+    },
+    {
+      "v_m_s": 10000.0,
+      "ballistic": {
+        "bcrit_m": 5.915714050161227e-17,
+        "sigma_m2": 1.0994214833487331e-32,
+        "rate_kg_s": 1.4402421431868403e-24
+      },
+      "scalar_benchmarks": {
+        "electron_mass_scalar": {
+          "beta": 3.3356409519815205e-05,
+          "Momega": 1.2774973774400868e-09,
+          "critical_beta": 8.026752747426523e-09,
+          "coulomb_factor": 1.0001203228224698,
+          "reduced_deBroglie_m": 1.1576763589948479e-08,
+          "sigma_m2": 3.667716580263981e-37,
+          "rate_kg_s": 4.804708720145815e-29
+        },
+        "nucleon_mass_scalar": {
+          "beta": 3.3356409519815205e-05,
+          "Momega": 2.328735257338395e-06,
+          "critical_beta": 1.4631875145079596e-05,
+          "coulomb_factor": 1.235309777401837,
+          "reduced_deBroglie_m": 6.350779926055801e-12,
+          "sigma_m2": 4.53022106335417e-37,
+          "rate_kg_s": 5.934589592993963e-29
+        },
+        "iron_mass_scalar": {
+          "beta": 3.3356409519815205e-05,
+          "Momega": 0.00013004822044606265,
+          "critical_beta": 0.00081711706747697,
+          "coulomb_factor": 24.49655345471425,
+          "reduced_deBroglie_m": 1.1372154939664788e-13,
+          "sigma_m2": 8.983560599150717e-36,
+          "rate_kg_s": 1.1768464384887439e-27
+        }
+      }
+    },
+    {
+      "v_m_s": 100000.0,
+      "ballistic": {
+        "bcrit_m": 5.915714050161228e-18,
+        "sigma_m2": 1.099421483348733e-34,
+        "rate_kg_s": 1.4402421431868404e-25
+      },
+      "scalar_benchmarks": {
+        "electron_mass_scalar": {
+          "beta": 0.00033356409519815205,
+          "Momega": 1.2774974477997653e-09,
+          "critical_beta": 8.026752747426523e-09,
+          "coulomb_factor": 1.0000120318499424,
+          "reduced_deBroglie_m": 1.1576762952344571e-09,
+          "sigma_m2": 3.66731944745269e-38,
+          "rate_kg_s": 4.804188476163024e-29
+        },
+        "nucleon_mass_scalar": {
+          "beta": 0.00033356409519815205,
+          "Momega": 2.3287353855962423e-06,
+          "critical_beta": 1.4631875145079596e-05,
+          "coulomb_factor": 1.0220929743858764,
+          "reduced_deBroglie_m": 6.350779576279107e-13,
+          "sigma_m2": 3.748296343130949e-38,
+          "rate_kg_s": 4.910268209501543e-29
+        },
+        "iron_mass_scalar": {
+          "beta": 0.00033356409519815205,
+          "Momega": 0.00013004822760862215,
+          "critical_beta": 0.00081711706747697,
+          "coulomb_factor": 2.6810968751316127,
+          "reduced_deBroglie_m": 1.1372154313329943e-14,
+          "sigma_m2": 9.832320409671047e-38,
+          "rate_kg_s": 1.2880339736669072e-28
+        }
+      }
+    }
+  ],
+  "H0_Hplus": {
+    "H0_thermal_loss_kg_s": 0.0,
+    "Hplus_initial_toy_loss_kg_s": 8980.119476605589,
+    "actual_accretion": "NOT_DERIVED"
+  },
+  "limitations": [
+    "PREM isotropic central values; pure iron number density is illustrative, no composition fit. Bulk sound used rather than P-wave speed. Inner core is solid; even continuum gate passing would not establish Bondi applicability.",
+    "Bondi radius GM/cs^2, lambda=1 benchmark, atom spacing gate arbitrary necessary diagnostic, not measured Knudsen number or mean free path. Bondi extrapolation is not an upper bound.",
+    "Ballistic bcrit=4GM/(cv) leading nonrelativistic timelike Schwarzschild capture, not valid for long-wavelength composite matter. No EM or nuclear scattering.",
+    "Scalar formula from Benone et al. addendum eqs 2-4, low-frequency neutral scalar absorption. Hypothetical free scalar gas at specified density and speed; mass labels do NOT model electrons, nucleons or iron atoms as actual scalar particles. No condensed matter response or particle distribution.",
+    "Neutral nonrotating initial geometry only. H0 toggles thermal term but not absorption; Hplus previous toy coefficient, no full emission spectrum. No inferred actual Earth-core survival or existence."
+  ],
+  "sources": {
+    "PREM_secondary": "https://academic.oup.com/gji/article/222/2/1135/5834549",
+    "Bondi": "https://doi.org/10.1093/mnras/112.2.195",
+    "scalar_absorption": "https://doi.org/10.1103/PhysRevD.95.044035",
+    "micro_accretion": "https://doi.org/10.1103/PhysRevD.78.035009"
+  },
+  "tests": {
+    "previous": 225,
+    "new": 14,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "cumulative_bookkeeping": 788
+  },
+  "runtime_s": 10.899618999988888
+}

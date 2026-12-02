@@ -1,0 +1,326 @@
+{
+  "status": "TECHNICAL_PASS",
+  "scientific_status": "PARTIAL",
+  "inputs": {
+    "P20_5_6c_20261202T103237687502Z.json": "cd566a9330e5f5323ca54f4c13aad4a68e45c48295fb189a24df7976d9f025d5",
+    "P20_5_7a_20261202T110238903961Z.json": "3ded07a25f0461582e76c41382bbb8257d2586c966d1907257e41a2e28db91cb",
+    "P20_5_7b_20261202T110708229483Z.json": "da9847ba0d8abdb4fce6f6a3965dc1571e4b6b9214f55d601171083c32aa4207",
+    "P20_5_7c_20261202T113912324679Z.json": "238dab29adb2cdb52c638b5db154164809caef01d56521b61f9c7a9a955db4b4",
+    "P20_5_7d_20261202T114356259307Z.json": "11a986f2ed2bf7291eb020d3b5aac45fd6cc1325fd23bee8540c2ab48b00252c",
+    "P20_5_7e_20261202T114756888833Z.json": "a3bf882e6ba3f52ecb5e820e2a307b0263b57164909952dfb787c1b076ffeea5",
+    "P20_5_2_full_20261202T100232305236Z.json": "e5c6c518f578a1907257e9920dfc82254112acff5928c628005c3e5ff2af2c82",
+    "P20_5_3b_20261202T100825174533Z.json": "6f8bdbb2b10fb1eebcc1841350546818df321032a8c8cb2056e2639a45b3c5ab",
+    "P20_5_4_20261202T101206960499Z.json": "a2fbbdeca7072328de1d9db894552714951ce843c525278ca70fa48c916e1507",
+    "P20_5_5_20261202T101524673297Z.json": "0422a1ff94d66cb86b50638bd6ab8fa92450741d237644dd08756e151e868f3e",
+    "P20_5_7f_20261202T115826746050Z.json": "0dba844c740ff7a801ff610cf985c79510f4a0f476aff4cacb4627c0004cc9a0",
+    "P20_5_7f_joint_cov.py": "4c853d6709fb69f50fa7fa8eda6dd63443488e0f89e79d6f190ed7cd96ceb593",
+    "P20_5_7f_corrected_20261202T115852087433Z.json": "e1b627757bf0f5814ab50b11fb6d0fc1b74db486e3666312ce2d0b191e954e57",
+    "P20_5_7f_belle_signal_correction.py": "7b63c938ee4094e509793091962ab710eca38bfa1427c9f1e01ae454f32c32be",
+    "P20_5_7g_20261202T120211756393Z.json": "de0c1acaff78297b9b2773ecc394c648594a03cdbff1a8e88dbcb71b82f78fa5",
+    "P20_5_6b_20261202T102822167188Z.json": "42e2f1f5c6c356779aab6457a0f141eb83e4d4546798d6ff9b0e71530eaf7873",
+    "P20_5_3a_20261202T100614334639Z.json": "bb44a89b47d42e2279f021b42b2b2a2e1d2eacf4dba30e8381e52c2b6c3c2d55",
+    "HFLAV_charm_24532668_verified.json": "4f7bac295b929df8f92c3465f3b48b324139151474de3f6910db33976fd203a5",
+    "P20_5_6c_positive_branch.py": "89fd6c51429b84d165f2c2e755aa9ed0b250cb23b7a254fbff20a0309525f4e4",
+    "P20_5_7a_provenance_v2.py": "1469f7400c1bfa7c33c00fa9fa3294f8d22c456899ee59021def06282c9dcbc1",
+    "P20_5_7b_kaon.py": "d6b9fa04c46b5b0d9bfc642768c941de8fb79e2002acfd711c2d3fe0a0582b66",
+    "P20_5_7c_charm.py": "f3cb57bf197c17adea61f1d06fc515ad95277c2194a250087635b85f5d58e491",
+    "P20_5_7d_rare_B.py": "e447a505132ee86ea2d527ab611abc5aa98aeb3899964414973ecd6d5c26bc86",
+    "P20_5_7e_semileptonic.py": "e7892b3d9cbc553adfe87dac8df9625d34f2b6df07d5e41492a78e2cfcee90dd",
+    "P20_5_2_full_v1.py": "17cb3f67bb671a3e077d19c727f24da1c74e48bab0f63e61f7e11eac5ab8dfd9",
+    "P20_5_3b_ckm2026.py": "171e59237748ea192078f6850cc3e5c6066c81250e432cdb43e3af41205ac967",
+    "P20_5_4_hadronic.py": "9556220b48f1f0fd6995aaa0260e24f7a5f1357450e65898ff6c43ee32afde1f",
+    "P20_5_5_joint.py": "b49e536c247c5c0c33369f1cc59426a39d3ceac11597e573902c4f706aabc8f2",
+    "P20_5_7g_toy_calibration.py": "56bc8f563fd91cd9fd2084739df5aa4d0d7b759a842fa5fd83a9895a174f0304",
+    "P20_5_6b_phase_profile.py": "3832b8f3209b0036e7116613572aaa407b59a02daf4504c04623e9bf9beb22d8",
+    "P20_5_3a_matching.py": "5a4f29b9b78aff6ed2592019280f907705a0ec43936ad64ef11de1c87e50fe35",
+    "requirements-lock.txt": "22681b4734a803d7476d6523dd2a3b384b4789977e4c34c2a076f6d23f57866a",
+    "P20_5_7h_20261202T120628321365Z.json": "05e669524174ae85b35aae9889d3e6835811f02afbb44f8c5940e7a1f49eb766",
+    "P20_6a_20261202T122443053917Z.json": "47f1ca8766604ddd3338801d44a0ec4b3f6288ced701e84c873985173d5aa587",
+    "P20_6a_200TeV_v2.py": "33aa1e1d4c444cc4774cffe0e8d7942de5b745eb3308ce64bd27b8d056b09a44",
+    "P20_6b_20261202T123013632352Z.json": "3598b2f45cb8571fef056f231f1d2460a2b8bf595cdab430fa7b82ed4842549a",
+    "P20_6b_sign_branches.py": "900472fc52ab0d191c4e7900410b051e2fd7a505c63ea8bf77012ac2b4fc01db",
+    "P20_6c_20261202T123520990607Z.json": "d2909432b636130444b62eb1e88c30f57a81fd8185edf8ec499b231357ad73a7",
+    "P20_6c_wet_audit_20261202T123721132384Z.json": "07c3bd1f80a6498c3f37acc4f2adefd897bb9d8cc4a52b4ea5b1c89f54613f21",
+    "P20_6c_factorial.py": "2ad75a02e7a39a457fb2d08668fd8b0c6968da5c936ee8446880801045e3cb63",
+    "P20_6c_wet_audit.py": "16546a5c8ac58e9f8c4ce4f8e893914bd05651c9957f65fa4fb3d251d3ad188b",
+    "P20_6d_20261202T124449970595Z.json": "908664b82f215e519f1c2f042ba280797f15076f6f11e33754da2bcc798759d6",
+    "P20_6d_joint_cov.py": "02c1b087d19d9324c7fb19a5c805f117a4722db15e24b4d847e231612275d5a9",
+    "P20_6e_20261202T124802844324Z.json": "1fe510ccc9375e1f69b00d5f3046b53754d8d473ef0c8437e2ead0ce1cf55382",
+    "P20_6e_toy_grid.py": "def8aca58cf80860fc3bfaf709584a1f615aa0787a757b6c3eeb594cee71ba80",
+    "P20_5_7h_final_audit.py": "ec0f4c52aa27d61df64cb8cfbe14080ac6e548c76004db2cd877e00a31d771c8",
+    "P20_6f_20261202T125309871000Z.json": "bd7901a9cbe22908a1f8cc2aa8ef95c845e819ee9f5704507906e225eef88e31",
+    "P20_6f_final_audit.py": "22228408e02dfb1e14de1bf450f2a8bca4d4d358a8e56819c3d2b86fea136054",
+    "P21_1_20261202T125731129091Z.json": "9f337c9a060df0659ea42f42823b4f2f4c1180cbaa121deff5fa6ecb830f1e90",
+    "P21_1_muon_reference.py": "d2b87e8cc89f2727558f9c7c0f19e824a8d652512cf829099d9d87dcd324f634",
+    "P21_2_20261202T130132434337Z.json": "b8b10eb0cd08ec45f4a54c0451a341e5aa05a93eaac0fe3fc2bcb5e07566c430",
+    "P21_2_clock_hypothesis.py": "1fbe8e08cf687350691bd79c93401c45af2078acedf0a731cd57797031f994e6"
+  },
+  "script_sha256": "ad7357a3caf939335d3e6845f0b1ad8fdf3d8cb65895f19ac4e9177344b0d5ba",
+  "source": {
+    "MDR": "https://arxiv.org/abs/2406.05150v3",
+    "PDG": "https://pdgprod.lbl.gov/pdgprod/pdgLiveJson/Particle.action?home=&node=S004",
+    "CERN": "https://doi.org/10.1038/268301a0"
+  },
+  "reference": {
+    "mass_GeV": 0.1056583755,
+    "momentum_inferred_SR_GeV": 3.096841270398042,
+    "gamma_SR": 29.327,
+    "conditional_positive_epsilon_95": [
+      -0.0019686167182512496,
+      0.0016003236726242276
+    ],
+    "lambda_benchmark_GeV": 200000.0,
+    "planck_GeV": 1.22089e+19
+  },
+  "formula": "E^2=p^2+m^2+eta*p^(n+2); first Eq.(3) expanded at fixed p gives K=p^(n+2)/(2*m^2)*(n+m^2/(p^2+m^2)); delta_tau/tau=eta*K. eta=xi/Lambda^n.",
+  "orders": {
+    "1": {
+      "K_GeV_power_n": 1331.7528707032225,
+      "eta_95": [
+        -1.4782147360506426e-06,
+        1.2016671469828995e-06
+      ],
+      "xi_at_200TeV_95": [
+        -0.2956429472101285,
+        0.2403334293965799
+      ],
+      "unit_xi_scale_lower_bounds": {
+        "positive_unit_GeV": 832177.1985784601,
+        "negative_unit_GeV": 676491.7001650975
+      },
+      "unit_xi_200TeV_fractional_shift": 0.006658764353516112,
+      "formal_clock_positive_shift": null,
+      "paper_input_reproduction": {
+        "SR_prediction_us": 64.37260213883508,
+        "quoted_one_sd_endpoints_residual": [
+          -0.0003200451457693321,
+          0.00048775193361305647
+        ],
+        "recomputed_Planck_xi_interval": [
+          -2942090586338.0596,
+          4483774840270.262
+        ],
+        "published_interval": [
+          -2940000000000.0,
+          4481000000000.0
+        ]
+      }
+    },
+    "2": {
+      "K_GeV_power_n": 8243.664866358782,
+      "eta_95": [
+        -2.3880358434813295e-07,
+        1.9412769666982943e-07
+      ],
+      "xi_at_200TeV_95": [
+        -9552.143373925317,
+        7765.107866793177
+      ],
+      "unit_xi_scale_lower_bounds": {
+        "positive_unit_GeV": 2269.6361972033656,
+        "negative_unit_GeV": 2046.3484150587349
+      },
+      "unit_xi_200TeV_fractional_shift": 2.0609162165896955e-07,
+      "formal_clock_positive_shift": 2.0609166410805008e-07,
+      "paper_input_reproduction": {
+        "SR_prediction_us": 64.37260213883508,
+        "quoted_one_sd_endpoints_residual": [
+          -0.0003200451457693321,
+          0.00048775193361305647
+        ],
+        "recomputed_Planck_xi_interval": [
+          -5.808112076431894e+30,
+          8.851619633571277e+30
+        ],
+        "published_interval": [
+          -5.78e+30,
+          8.839e+30
+        ]
+      }
+    }
+  },
+  "grid": [
+    {
+      "momentum_GeV": 0.1,
+      "gamma_SR": 1.376866363507322,
+      "n1": {
+        "leading_shift": 3.420670812174651e-07,
+        "valid_small_correction": true,
+        "validity_parameter": 4.4788049147893825e-07
+      },
+      "n2": {
+        "leading_shift": 2.8300366347846707e-13,
+        "valid_small_correction": true,
+        "validity_parameter": 2.239402457394691e-13
+      }
+    },
+    {
+      "momentum_GeV": 1.0,
+      "gamma_SR": 9.517147592413792,
+      "n1": {
+        "leading_shift": 0.00022641264463888028,
+        "valid_small_correction": true,
+        "validity_parameter": 0.0004478804914789381
+      },
+      "n2": {
+        "leading_shift": 2.2517644518917466e-09,
+        "valid_small_correction": true,
+        "validity_parameter": 2.2394024573946906e-09
+      }
+    },
+    {
+      "momentum_GeV": 3.096841270398042,
+      "gamma_SR": 29.327000000000005,
+      "n1": {
+        "leading_shift": 0.006658764353516112,
+        "valid_small_correction": true,
+        "validity_parameter": 0.013302062504044638
+      },
+      "n2": {
+        "leading_shift": 2.0609162165896955e-07,
+        "valid_small_correction": true,
+        "validity_parameter": 2.0597188071969878e-07
+      }
+    },
+    {
+      "momentum_GeV": 10.0,
+      "gamma_SR": 94.64993306695342,
+      "n1": {
+        "leading_shift": 0.22396524294885756,
+        "valid_small_correction": false,
+        "validity_parameter": 0.44788049147893816
+      },
+      "n2": {
+        "leading_shift": 2.2395274434416325e-05,
+        "valid_small_correction": true,
+        "validity_parameter": 2.2394024573946908e-05
+      }
+    },
+    {
+      "momentum_GeV": 30.0,
+      "gamma_SR": 283.9357118543014,
+      "n1": {
+        "leading_shift": 6.046461634035368,
+        "valid_small_correction": false,
+        "validity_parameter": 12.09277326993133
+      },
+      "n2": {
+        "leading_shift": 0.0018139272403501548,
+        "valid_small_correction": true,
+        "validity_parameter": 0.0018139159904896995
+      }
+    },
+    {
+      "momentum_GeV": 100.0,
+      "gamma_SR": 946.4470312478539,
+      "n1": {
+        "leading_shift": 223.94049573918994,
+        "valid_small_correction": false,
+        "validity_parameter": 447.88049147893815
+      },
+      "n2": {
+        "leading_shift": 0.22394037073932954,
+        "valid_small_correction": false,
+        "validity_parameter": 0.22394024573946908
+      }
+    },
+    {
+      "momentum_GeV": 1000.0,
+      "gamma_SR": 9464.465082390427,
+      "n1": {
+        "leading_shift": 223940.24823946905,
+        "valid_small_correction": false,
+        "validity_parameter": 447880.49147893814
+      },
+      "n2": {
+        "leading_shift": 2239.4024698946905,
+        "valid_small_correction": false,
+        "validity_parameter": 2239.402457394691
+      }
+    }
+  ],
+  "redei_shift_at_EFT_length": 2.0930916057171313e-11,
+  "design": {
+    "settings": [
+      [
+        12,
+        7
+      ],
+      [
+        29.327,
+        7
+      ],
+      [
+        50,
+        7
+      ],
+      [
+        29.327,
+        14
+      ]
+    ],
+    "features_order": [
+      "normalized Redei rest-subtracted",
+      "MDR1",
+      "MDR2",
+      "acceleration squared"
+    ],
+    "X": [
+      [
+        0.16645851029953707,
+        0.06830615796972653,
+        0.027788490767808215,
+        0.02770843565114109
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      [
+        2.908949770898903,
+        4.9576214144731905,
+        8.458763698502558,
+        8.46198876961278
+      ],
+      [
+        1.0,
+        1.0,
+        1.0,
+        0.25
+      ]
+    ],
+    "rank": 4,
+    "singular_values": [
+      13.478275857980078,
+      1.2352903191684204,
+      0.318001310759017,
+      0.03692042012627548
+    ],
+    "condition": 365.0629058900626,
+    "hypothetical_equal_sigma": 0.001,
+    "parameter_sd": [
+      0.01353944184812905,
+      0.02190006491912077,
+      0.008813468978179235,
+      0.0018856180831639396
+    ],
+    "historic_rank": 1
+  },
+  "limitations": [
+    "MDR ansatz plus Finsler clock postulate, not dispersion alone. Use first expression of Eq.(3) and independently expand, no full interacting decay dynamics or magnetic momentum calibration.",
+    "Reference momentum inferred from SR gamma, not independently measured here; no full apparatus likelihood. Conditional positive-muon bound inherited from P21.2; published combined benchmark reproduced separately, not independent evidence.",
+    "200 TeV is merely a hypothetical suppression scale for MDR, no matching from P13 mediator. Unit xi bounds are conditional and not mass exclusions. Linearized predictions outside small correction gate flagged invalid.",
+    "Paper text extraction of second expression Eq.(3) appears to contain extra overall n; page image unavailable. First expression and algebra used; reported paper interval preserved, no forced agreement.",
+    "Design rank assumes independent idealized settings, equal errors, fixed rest lifetime and normalized phenomenological features; no experimental feasibility proof or Hawking-dependent prediction."
+  ],
+  "H0_Hplus": "NOT_IDENTIFIABLE",
+  "tests": {
+    "run": 16,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "runtime_s": 0.02107129999785684
+}

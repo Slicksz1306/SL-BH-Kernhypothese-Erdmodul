@@ -1,0 +1,236 @@
+{
+  "status": "TECHNICAL_PASS",
+  "scientific_status": "PARTIAL",
+  "inputs": {
+    "P20_5_6c_20261202T103237687502Z.json": "cd566a9330e5f5323ca54f4c13aad4a68e45c48295fb189a24df7976d9f025d5",
+    "P20_5_7a_20261202T110238903961Z.json": "3ded07a25f0461582e76c41382bbb8257d2586c966d1907257e41a2e28db91cb",
+    "P20_5_7b_20261202T110708229483Z.json": "da9847ba0d8abdb4fce6f6a3965dc1571e4b6b9214f55d601171083c32aa4207",
+    "P20_5_7c_20261202T113912324679Z.json": "238dab29adb2cdb52c638b5db154164809caef01d56521b61f9c7a9a955db4b4",
+    "P20_5_7d_20261202T114356259307Z.json": "11a986f2ed2bf7291eb020d3b5aac45fd6cc1325fd23bee8540c2ab48b00252c",
+    "P20_5_7e_20261202T114756888833Z.json": "a3bf882e6ba3f52ecb5e820e2a307b0263b57164909952dfb787c1b076ffeea5",
+    "P20_5_2_full_20261202T100232305236Z.json": "e5c6c518f578a1907257e9920dfc82254112acff5928c628005c3e5ff2af2c82",
+    "P20_5_3b_20261202T100825174533Z.json": "6f8bdbb2b10fb1eebcc1841350546818df321032a8c8cb2056e2639a45b3c5ab",
+    "P20_5_4_20261202T101206960499Z.json": "a2fbbdeca7072328de1d9db894552714951ce843c525278ca70fa48c916e1507",
+    "P20_5_5_20261202T101524673297Z.json": "0422a1ff94d66cb86b50638bd6ab8fa92450741d237644dd08756e151e868f3e",
+    "P20_5_7f_20261202T115826746050Z.json": "0dba844c740ff7a801ff610cf985c79510f4a0f476aff4cacb4627c0004cc9a0",
+    "P20_5_7f_joint_cov.py": "4c853d6709fb69f50fa7fa8eda6dd63443488e0f89e79d6f190ed7cd96ceb593",
+    "P20_5_7f_corrected_20261202T115852087433Z.json": "e1b627757bf0f5814ab50b11fb6d0fc1b74db486e3666312ce2d0b191e954e57",
+    "P20_5_7f_belle_signal_correction.py": "7b63c938ee4094e509793091962ab710eca38bfa1427c9f1e01ae454f32c32be",
+    "P20_5_7g_20261202T120211756393Z.json": "de0c1acaff78297b9b2773ecc394c648594a03cdbff1a8e88dbcb71b82f78fa5",
+    "P20_5_6b_20261202T102822167188Z.json": "42e2f1f5c6c356779aab6457a0f141eb83e4d4546798d6ff9b0e71530eaf7873",
+    "P20_5_3a_20261202T100614334639Z.json": "bb44a89b47d42e2279f021b42b2b2a2e1d2eacf4dba30e8381e52c2b6c3c2d55",
+    "HFLAV_charm_24532668_verified.json": "4f7bac295b929df8f92c3465f3b48b324139151474de3f6910db33976fd203a5",
+    "P20_5_6c_positive_branch.py": "89fd6c51429b84d165f2c2e755aa9ed0b250cb23b7a254fbff20a0309525f4e4",
+    "P20_5_7a_provenance_v2.py": "1469f7400c1bfa7c33c00fa9fa3294f8d22c456899ee59021def06282c9dcbc1",
+    "P20_5_7b_kaon.py": "d6b9fa04c46b5b0d9bfc642768c941de8fb79e2002acfd711c2d3fe0a0582b66",
+    "P20_5_7c_charm.py": "f3cb57bf197c17adea61f1d06fc515ad95277c2194a250087635b85f5d58e491",
+    "P20_5_7d_rare_B.py": "e447a505132ee86ea2d527ab611abc5aa98aeb3899964414973ecd6d5c26bc86",
+    "P20_5_7e_semileptonic.py": "e7892b3d9cbc553adfe87dac8df9625d34f2b6df07d5e41492a78e2cfcee90dd",
+    "P20_5_2_full_v1.py": "17cb3f67bb671a3e077d19c727f24da1c74e48bab0f63e61f7e11eac5ab8dfd9",
+    "P20_5_3b_ckm2026.py": "171e59237748ea192078f6850cc3e5c6066c81250e432cdb43e3af41205ac967",
+    "P20_5_4_hadronic.py": "9556220b48f1f0fd6995aaa0260e24f7a5f1357450e65898ff6c43ee32afde1f",
+    "P20_5_5_joint.py": "b49e536c247c5c0c33369f1cc59426a39d3ceac11597e573902c4f706aabc8f2",
+    "P20_5_7g_toy_calibration.py": "56bc8f563fd91cd9fd2084739df5aa4d0d7b759a842fa5fd83a9895a174f0304",
+    "P20_5_6b_phase_profile.py": "3832b8f3209b0036e7116613572aaa407b59a02daf4504c04623e9bf9beb22d8",
+    "P20_5_3a_matching.py": "5a4f29b9b78aff6ed2592019280f907705a0ec43936ad64ef11de1c87e50fe35",
+    "requirements-lock.txt": "22681b4734a803d7476d6523dd2a3b384b4789977e4c34c2a076f6d23f57866a",
+    "P20_5_7h_20261202T120628321365Z.json": "05e669524174ae85b35aae9889d3e6835811f02afbb44f8c5940e7a1f49eb766",
+    "P20_6a_20261202T122443053917Z.json": "47f1ca8766604ddd3338801d44a0ec4b3f6288ced701e84c873985173d5aa587",
+    "P20_6a_200TeV_v2.py": "33aa1e1d4c444cc4774cffe0e8d7942de5b745eb3308ce64bd27b8d056b09a44",
+    "P20_6b_20261202T123013632352Z.json": "3598b2f45cb8571fef056f231f1d2460a2b8bf595cdab430fa7b82ed4842549a",
+    "P20_6b_sign_branches.py": "900472fc52ab0d191c4e7900410b051e2fd7a505c63ea8bf77012ac2b4fc01db",
+    "P20_6c_20261202T123520990607Z.json": "d2909432b636130444b62eb1e88c30f57a81fd8185edf8ec499b231357ad73a7",
+    "P20_6c_wet_audit_20261202T123721132384Z.json": "07c3bd1f80a6498c3f37acc4f2adefd897bb9d8cc4a52b4ea5b1c89f54613f21",
+    "P20_6c_factorial.py": "2ad75a02e7a39a457fb2d08668fd8b0c6968da5c936ee8446880801045e3cb63",
+    "P20_6c_wet_audit.py": "16546a5c8ac58e9f8c4ce4f8e893914bd05651c9957f65fa4fb3d251d3ad188b",
+    "P20_6d_20261202T124449970595Z.json": "908664b82f215e519f1c2f042ba280797f15076f6f11e33754da2bcc798759d6",
+    "P20_6d_joint_cov.py": "02c1b087d19d9324c7fb19a5c805f117a4722db15e24b4d847e231612275d5a9",
+    "P20_6e_20261202T124802844324Z.json": "1fe510ccc9375e1f69b00d5f3046b53754d8d473ef0c8437e2ead0ce1cf55382",
+    "P20_6e_toy_grid.py": "def8aca58cf80860fc3bfaf709584a1f615aa0787a757b6c3eeb594cee71ba80",
+    "P20_5_7h_final_audit.py": "ec0f4c52aa27d61df64cb8cfbe14080ac6e548c76004db2cd877e00a31d771c8",
+    "P20_6f_20261202T125309871000Z.json": "bd7901a9cbe22908a1f8cc2aa8ef95c845e819ee9f5704507906e225eef88e31",
+    "P20_6f_final_audit.py": "22228408e02dfb1e14de1bf450f2a8bca4d4d358a8e56819c3d2b86fea136054"
+  },
+  "script_sha256": "d2b87e8cc89f2727558f9c7c0f19e824a8d652512cf829099d9d87dcd324f634",
+  "sources": {
+    "PDG": "https://pdgprod.lbl.gov/pdgprod/pdgLiveJson/Particle.action?home=&node=S004",
+    "Bailey_1977": "https://doi.org/10.1038/268301a0",
+    "Bailey_1979": "https://doi.org/10.1016/0550-3213(79)90292-X",
+    "MuLan": "https://doi.org/10.1103/PhysRevD.87.052003"
+  },
+  "reference": {
+    "tau0_us": 2.1969811,
+    "tau0_sd_us": 2.2e-06,
+    "gamma": 29.33,
+    "beta": 0.9994186038583713,
+    "mean_lab_us": 64.437455663,
+    "half_rest_us": 1.522831255208487,
+    "half_lab_us": 44.66464071526492,
+    "mean_path_km": 19.306631889335893,
+    "measurement_us": {
+      "positive": [
+        64.419,
+        0.058
+      ],
+      "negative": [
+        64.368,
+        0.029
+      ]
+    },
+    "published_positive_95_fractional_accuracy": 0.002
+  },
+  "diagnostics": {
+    "positive": {
+      "tau_lab_prediction_us": 64.437455663,
+      "residual_us": -0.018455662999997458,
+      "combined_sd_us": 0.058000035893132657,
+      "pull": -0.31820088928915047,
+      "fractional_residual": -0.0002864120380003943,
+      "fractional_sd": 0.0009000981692372872,
+      "conditional_normal_95_interval": [
+        -0.0020505720322559155,
+        0.001477747956255127
+      ],
+      "conditional_p_two_sided": 0.7503325582419738,
+      "rounding_sensitivity_only": [
+        -0.00045680808162773534,
+        -0.00011595788830531806
+      ]
+    },
+    "negative": {
+      "tau_lab_prediction_us": 64.437455663,
+      "residual_us": -0.06945566299999939,
+      "combined_sd_us": 0.02900007178619867,
+      "pull": -2.395016933477172,
+      "fractional_residual": -0.0010778771800556974,
+      "fractional_sd": 0.0004500499179110311,
+      "conditional_normal_95_interval": [
+        -0.001959958810406526,
+        -0.00019579554970486867
+      ],
+      "conditional_p_two_sided": 0.016619597707851895,
+      "rounding_sensitivity_only": [
+        -0.0012481383225169118,
+        -0.00090755797752895
+      ]
+    }
+  },
+  "gamma_table": [
+    {
+      "gamma": 1,
+      "beta": 0.0,
+      "mean_us": 2.1969811,
+      "half_us": 1.522831255208487,
+      "mean_path_km": 0.0
+    },
+    {
+      "gamma": 2,
+      "beta": 0.8660254037844386,
+      "mean_us": 4.3939622,
+      "half_us": 3.045662510416974,
+      "mean_path_km": 1.1407951105193297
+    },
+    {
+      "gamma": 5,
+      "beta": 0.9797958971132712,
+      "mean_us": 10.9849055,
+      "half_us": 7.614156276042436,
+      "mean_path_km": 3.2266558343706992
+    },
+    {
+      "gamma": 10,
+      "beta": 0.99498743710662,
+      "mean_us": 21.969811,
+      "half_us": 15.228312552084873,
+      "mean_path_km": 6.553368979242563
+    },
+    {
+      "gamma": 29.33,
+      "beta": 0.9994186038583713,
+      "mean_us": 64.437455663,
+      "half_us": 44.66464071526492,
+      "mean_path_km": 19.306631889335893
+    },
+    {
+      "gamma": 50,
+      "beta": 0.999799979995999,
+      "mean_us": 109.84905499999999,
+      "half_us": 76.14156276042435,
+      "mean_path_km": 32.92533116501558
+    },
+    {
+      "gamma": 100,
+      "beta": 0.9999499987499375,
+      "mean_us": 219.69810999999999,
+      "half_us": 152.2831255208487,
+      "mean_path_km": 65.86054314069972
+    }
+  ],
+  "toy": {
+    "seed": 2101,
+    "N": 262144,
+    "mean_lab_us": 64.68384456534818,
+    "mean_se_us": 0.12585440559179686,
+    "mean_z": 1.9577296574530594,
+    "survival": [
+      {
+        "t_over_tau_lab": 0.5,
+        "time_us": 32.2187278315,
+        "analytic": 0.6065306597126334,
+        "simulated": 0.6075592041015625,
+        "binomial_sd": 0.0009541394818406562
+      },
+      {
+        "t_over_tau_lab": 1,
+        "time_us": 64.437455663,
+        "analytic": 0.36787944117144233,
+        "simulated": 0.3681793212890625,
+        "binomial_sd": 0.0009418521982832884
+      },
+      {
+        "t_over_tau_lab": 2,
+        "time_us": 128.874911326,
+        "analytic": 0.1353352832366127,
+        "simulated": 0.13649749755859375,
+        "binomial_sd": 0.0006681276205323817
+      },
+      {
+        "t_over_tau_lab": 3,
+        "time_us": 193.312366989,
+        "analytic": 0.049787068367863944,
+        "simulated": 0.050655364990234375,
+        "binomial_sd": 0.0004248139644784342
+      },
+      {
+        "t_over_tau_lab": 5,
+        "time_us": 322.18727831499996,
+        "analytic": 0.006737946999085467,
+        "simulated": 0.0069732666015625,
+        "binomial_sd": 0.0001597812285764914
+      }
+    ]
+  },
+  "phenomenological_only": {
+    "formula": "tau_lab=gamma*tau0*[1+epsilon*(gamma^2-1)/(29.33^2-1)]",
+    "epsilon_at_reference_gamma": -0.0002864120380003943,
+    "conditional_epsilon_sd": 0.0009000981692372872,
+    "validity": "single-gamma diagnostic, no microscopic derivation or extrapolation justified"
+  },
+  "H0_Hplus": {
+    "status": "NOT_IDENTIFIABLE",
+    "reason": "neither Hawking-dependent decay amplitude nor metric correction has been specified; both use SR reference; a Lorentz-invariant extra proper decay rate is degenerate with measured total lifetime unless independent partial-rate inputs are supplied"
+  },
+  "limitations": [
+    "abstract-level CERN numbers; exact gamma uncertainty and historical nuisance covariance not available; conditional fixed rounded gamma, Gaussian errors; rounding sensitivity is not a measured uncertainty",
+    "positive muon is main time-dilation diagnostic; negative comparison assumes same free rest lifetime and fixed gamma; no CPT claim or combined significance",
+    "1979 report overlaps 1977; PDG average includes MuLan so no double counting; weak G_F inferred from muon lifetime not an independent constraint",
+    "toy vectors simulate SR, not CERN event data or independent physical evidence; no new microscopic SL calculation or Hawking bound"
+  ],
+  "tests": {
+    "run": 12,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "runtime_s": 0.0511082000011811
+}
