@@ -1,0 +1,216 @@
+{
+  "status": "PARTIAL",
+  "scope": "fixed endpoint profile likelihood ratio versus LHC statistic; independent diagnostic",
+  "points": {
+    "13000_restored": {
+      "workspace_sha256": "bb4755a7b48ff5fa1316cc6b9fe97adb0c12339adf66151ac28a8b0535942654",
+      "grid": {
+        "rows": [
+          {
+            "x": 0.3368805944919586,
+            "deltaNLL": 0.0,
+            "quantile": -1.0
+          },
+          {
+            "x": 0.0,
+            "deltaNLL": 0.8793690800666809,
+            "quantile": 0.1847819834947586
+          },
+          {
+            "x": 1.0,
+            "deltaNLL": 2.973461627960205,
+            "quantile": 0.014742996543645859
+          }
+        ],
+        "q_fixed": 4.188185095787048,
+        "q_lhc": 5.94692325592041,
+        "sha256": "b6fd5039417293d247bbaa361d26b7eb2b5d5714c97e930ae69ada215eba63db",
+        "valid_output": true
+      },
+      "TEV": {
+        "reported_statistic": 1.4698431595201384,
+        "sha256": "9c0f581efb5caf805051c36fc4fad13355ff28d513a6a675f9baa55f03b38533",
+        "valid_output": true
+      },
+      "LHC": {
+        "reported_statistic": 5.946917970767393,
+        "sha256": "f2be09420d91ff03231fbc814d1864b4b279f4e61efea5da04e9507e607507c4",
+        "valid_output": true
+      },
+      "comparison": {
+        "fixed_minus_lhc": -1.7587381601333618,
+        "tev_minus_fixed": -2.71834193626691,
+        "lhc_minus_grid": -5.285153017453581e-06,
+        "consistent": false
+      }
+    },
+    "14000_restored": {
+      "workspace_sha256": "6727389ee9fc987c54e5e0e50cecc21ddb922a0f726eccfeaf94f608af8f5abf",
+      "grid": {
+        "rows": [
+          {
+            "x": 0.41086071729660034,
+            "deltaNLL": 0.0,
+            "quantile": -1.0
+          },
+          {
+            "x": 0.0,
+            "deltaNLL": 0.7631974816322327,
+            "quantile": 0.21665430068969727
+          },
+          {
+            "x": 1.0,
+            "deltaNLL": 1.4511604309082031,
+            "quantile": 0.08845211565494537
+          }
+        ],
+        "q_fixed": 1.375925898551941,
+        "q_lhc": 2.9023208618164062,
+        "sha256": "89ebef510e93f2b4ee45ec50dd1cab91065de584d51a30ef82fb0760cc301117",
+        "valid_output": true
+      },
+      "TEV": {
+        "reported_statistic": -0.3029334108874622,
+        "sha256": "5f22afb8f7946f332d3b952282503c952c6c6da6ed2b2e88f1ee06d8a5bdd089",
+        "valid_output": true
+      },
+      "LHC": {
+        "reported_statistic": 2.9023169774409006,
+        "sha256": "8bba0898bb6057d5001929702db6f90d7690a39b9db1cabe0bec8766cddb449e",
+        "valid_output": true
+      },
+      "comparison": {
+        "fixed_minus_lhc": -1.5263949632644653,
+        "tev_minus_fixed": -1.678859309439403,
+        "lhc_minus_grid": -3.884375505691651e-06,
+        "consistent": false
+      }
+    },
+    "15000_restored": {
+      "workspace_sha256": "698eb8e10384c485dc0e548eebe1f990f6b974b69897e1b3b415b688fdcb3df8",
+      "grid": {
+        "rows": [
+          {
+            "x": 0.37652069330215454,
+            "deltaNLL": 0.0,
+            "quantile": -1.0
+          },
+          {
+            "x": 0.0,
+            "deltaNLL": 0.48423585295677185,
+            "quantile": 0.3250616192817688
+          },
+          {
+            "x": 1.0,
+            "deltaNLL": 1.256484031677246,
+            "quantile": 0.1129130870103836
+          }
+        ],
+        "q_fixed": 1.5444963574409485,
+        "q_lhc": 2.512968063354492,
+        "sha256": "49d09c4e0df75c078697b8ac7b820b4598d58d4b82ddb6276b07d319dfdd214c",
+        "valid_output": true
+      },
+      "TEV": {
+        "reported_statistic": -0.34385446465345737,
+        "sha256": "afb029c079957fb4288b4434f1d46155d4fe3c3b291bb7fc821ef0a188c3c11f",
+        "valid_output": true
+      },
+      "LHC": {
+        "reported_statistic": 2.512957342060451,
+        "sha256": "e0bdfe2497523008df032d36369d0ed6b64068b02d5c584ad48e4485bd578294",
+        "valid_output": true
+      },
+      "comparison": {
+        "fixed_minus_lhc": -0.9684717059135437,
+        "tev_minus_fixed": -1.8883508220944059,
+        "lhc_minus_grid": -1.072129404100508e-05,
+        "consistent": false
+      }
+    },
+    "14000_selected": {
+      "workspace_sha256": "b07bdb2d00f45f8f460f79defce1f8a2d89f356ae6b765167c16a80f35cc8b84",
+      "grid": {
+        "rows": [
+          {
+            "x": 0.2980716824531555,
+            "deltaNLL": 0.0,
+            "quantile": -1.0
+          },
+          {
+            "x": 0.0,
+            "deltaNLL": 0.3184274435043335,
+            "quantile": 0.4248519837856293
+          },
+          {
+            "x": 1.0,
+            "deltaNLL": 1.6220703125,
+            "quantile": 0.07167927175760269
+          }
+        ],
+        "q_fixed": 2.607285737991333,
+        "q_lhc": 3.244140625,
+        "sha256": "80c1c3e2a456064ac5ea3a8cd6496d548dff28c7fef7296c95a27b7769a6c70d",
+        "valid_output": true
+      },
+      "TEV": {
+        "reported_statistic": 0.7508388315938408,
+        "sha256": "a2c49297a2a0e3462b9568e9ed062aa691a55166053826e4320c433481f61f6b",
+        "valid_output": true
+      },
+      "LHC": {
+        "reported_statistic": 3.244126968469544,
+        "sha256": "9c6ee472f8d25b28ce1c0b6d5ed0f807eefaf90959f4e8eff26b6f38182fd2dd",
+        "valid_output": true
+      },
+      "comparison": {
+        "fixed_minus_lhc": -0.636854887008667,
+        "tev_minus_fixed": -1.8564469063974922,
+        "lhc_minus_grid": -1.3656530455818938e-05,
+        "consistent": false
+      }
+    },
+    "14000_baseline": {
+      "workspace_sha256": "602554a2a009c71da791c42a9effc313f4cc09debd92c7dc3d330ac47209f6dd",
+      "grid": {
+        "rows": [
+          {
+            "x": 0.25774362683296204,
+            "deltaNLL": 0.0,
+            "quantile": -1.0
+          },
+          {
+            "x": 0.0,
+            "deltaNLL": 0.28394410014152527,
+            "quantile": 0.45109930634498596
+          },
+          {
+            "x": 1.0,
+            "deltaNLL": 2.156785249710083,
+            "quantile": 0.037809524685144424
+          }
+        ],
+        "q_fixed": 3.7456822991371155,
+        "q_lhc": 4.313570499420166,
+        "sha256": "a62a868c7552009d0aa3b8e228ad2a25eed3875551371ec8adfafe3e15c66004",
+        "valid_output": true
+      },
+      "TEV": {
+        "reported_statistic": 1.2589602989154915,
+        "sha256": "7c6fceb0a5177a4885b65d7d396a4575099e0cfb74051958b25f7021d6448930",
+        "valid_output": true
+      },
+      "LHC": {
+        "reported_statistic": 4.313563764181604,
+        "sha256": "df49e09c8055dd9b54d1fb10d0ce74cb0aaa2d2ab70d1db177be2e8f2c1896d2",
+        "valid_output": true
+      },
+      "comparison": {
+        "fixed_minus_lhc": -0.5678882002830505,
+        "tev_minus_fixed": -2.486722000221624,
+        "lhc_minus_grid": -6.735238562427526e-06,
+        "consistent": false
+      }
+    }
+  }
+}

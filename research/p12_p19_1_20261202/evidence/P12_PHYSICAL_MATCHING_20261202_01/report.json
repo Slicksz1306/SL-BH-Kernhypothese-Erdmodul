@@ -1,0 +1,288 @@
+{
+  "status": "TECHNICAL_PASS",
+  "scientific_status": "PARTIAL",
+  "base_commit": "aa20a213e8ab41f7f1e4d2b2c3fa264f5321a9bd",
+  "tests": 30,
+  "kinematic_4D_reference": [
+    {
+      "target_mass_kg": 673295.4607500545,
+      "target_rest_energy_TeV": 3.776910543616773e+29,
+      "beam_energy_TeV": 13.0,
+      "rest_energy_over_beam": 2.9053158027821334e+28,
+      "beam_mass_equivalent_kg": 2.317460498116267e-23,
+      "beam_formal_4D_rs_m": 3.441966615272594e-50,
+      "beam_over_planck_energy": 1.064796880213835e-15,
+      "alpha_G_4D_dimensionless": 1.133792396113116e-30,
+      "direct_formation_kinematically_allowed": false,
+      "physical_production_cross_section_fb": null
+    },
+    {
+      "target_mass_kg": 673295.4607500545,
+      "target_rest_energy_TeV": 3.776910543616773e+29,
+      "beam_energy_TeV": 14.0,
+      "rest_energy_over_beam": 2.6977932454405526e+28,
+      "beam_mass_equivalent_kg": 2.4957266902790566e-23,
+      "beam_formal_4D_rs_m": 3.7067332779858704e-50,
+      "beam_over_planck_energy": 1.146704332537976e-15,
+      "alpha_G_4D_dimensionless": 1.3149308262613651e-30,
+      "direct_formation_kinematically_allowed": false,
+      "physical_production_cross_section_fb": null
+    }
+  ],
+  "synthetic_amplitude_fixture": [
+    {
+      "g": -1.0,
+      "truth_fb": [
+        15.0,
+        22.0,
+        29.0
+      ],
+      "reco_expected_counts": [
+        1959.6000000000001,
+        3132.6,
+        2704.7999999999997
+      ],
+      "normalized_reco_bin_fractions": [
+        0.2513274336283186,
+        0.40176991150442476,
+        0.3469026548672566
+      ],
+      "experimental_CLs": null,
+      "purpose": "TEST_FIXTURE"
+    },
+    {
+      "g": -0.5,
+      "truth_fb": [
+        12.25,
+        20.5,
+        28.75
+      ],
+      "reco_expected_counts": [
+        1635.3000000000002,
+        2942.85,
+        2663.4
+      ],
+      "normalized_reco_bin_fractions": [
+        0.22582181991424494,
+        0.4063839923773226,
+        0.36779418770843264
+      ],
+      "experimental_CLs": null,
+      "purpose": "TEST_FIXTURE"
+    },
+    {
+      "g": 0.0,
+      "truth_fb": [
+        10.0,
+        20.0,
+        30.0
+      ],
+      "reco_expected_counts": [
+        1380.0,
+        2898.0,
+        2760.0
+      ],
+      "normalized_reco_bin_fractions": [
+        0.19607843137254902,
+        0.4117647058823529,
+        0.39215686274509803
+      ],
+      "experimental_CLs": null,
+      "purpose": "TEST_FIXTURE"
+    },
+    {
+      "g": 0.5,
+      "truth_fb": [
+        8.25,
+        20.5,
+        32.75
+      ],
+      "reco_expected_counts": [
+        1193.7,
+        2998.0499999999997,
+        2994.6
+      ],
+      "normalized_reco_bin_fractions": [
+        0.16610657705232837,
+        0.4171867498799807,
+        0.41670667306769077
+      ],
+      "experimental_CLs": null,
+      "purpose": "TEST_FIXTURE"
+    },
+    {
+      "g": 1.0,
+      "truth_fb": [
+        7.0,
+        22.0,
+        37.0
+      ],
+      "reco_expected_counts": [
+        1076.4,
+        3243.0,
+        3367.2
+      ],
+      "normalized_reco_bin_fractions": [
+        0.1400359066427289,
+        0.42190305206463197,
+        0.4380610412926391
+      ],
+      "experimental_CLs": null,
+      "purpose": "TEST_FIXTURE"
+    }
+  ],
+  "LHCb_conditional_amplitude_geometry": {
+    "Bd": {
+      "rate_ratio": 1.1067961165048543,
+      "real_delta_C10_over_SM_branches": [
+        -2.0520437806977685,
+        0.052043780697768494
+      ],
+      "complex_circle_center": [
+        -1,
+        0
+      ],
+      "complex_circle_radius": 1.0520437806977685,
+      "example_degenerate_complex_points": [
+        [
+          0.052043780697768494,
+          0.0
+        ],
+        [
+          -0.9999999999999999,
+          1.0520437806977685
+        ],
+        [
+          -2.0520437806977685,
+          1.2883820485944021e-16
+        ],
+        [
+          -1.0000000000000002,
+          -1.0520437806977685
+        ]
+      ],
+      "prior_illustrative_interval": [
+        0.35858597334715525,
+        1.932975824433808
+      ],
+      "official_SL_limit": null
+    },
+    "Bs": {
+      "rate_ratio": 0.8879781420765027,
+      "real_delta_C10_over_SM_branches": [
+        -1.9423259213650566,
+        -0.05767407863494345
+      ],
+      "complex_circle_center": [
+        -1,
+        0
+      ],
+      "complex_circle_radius": 0.9423259213650566,
+      "example_degenerate_complex_points": [
+        [
+          -0.05767407863494345,
+          0.0
+        ],
+        [
+          -0.9999999999999999,
+          0.9423259213650566
+        ],
+        [
+          -1.9423259213650566,
+          1.1540164233532969e-16
+        ],
+        [
+          -1.0000000000000002,
+          -0.9423259213650566
+        ]
+      ],
+      "prior_illustrative_interval": [
+        0.7297505905066637,
+        1.0581687826276425
+      ],
+      "official_SL_limit": null
+    }
+  },
+  "readiness": {
+    "CMS_QBH": {
+      "channel": "CMS_QBH",
+      "missing": [
+        "SL_production_amplitude",
+        "gravity_scale_convention",
+        "parton_cross_section",
+        "PDF_convolution",
+        "decay_and_lifetime_model",
+        "selection_and_response",
+        "model_likelihood_validation"
+      ],
+      "status": "BLOCKED_MATCHING",
+      "sigma_SL_project_fb": null,
+      "SL_exclusion": null,
+      "physical_validation": false
+    },
+    "CMS_ADD": {
+      "channel": "CMS_ADD",
+      "missing": [
+        "SL_effective_operator",
+        "matching_coefficient_and_convention",
+        "interference_and_validity",
+        "PDF_convolution",
+        "selection_and_response",
+        "model_likelihood_validation"
+      ],
+      "status": "BLOCKED_MATCHING",
+      "sigma_SL_project_fb": null,
+      "SL_exclusion": null,
+      "physical_validation": false
+    },
+    "LHCB": {
+      "channel": "LHCB",
+      "missing": [
+        "SL_flavor_operator",
+        "gauge_consistent_matching",
+        "scale_running",
+        "complex_Wilson_coefficients",
+        "lifetime_and_hadronic_inputs",
+        "correlated_likelihood"
+      ],
+      "status": "BLOCKED_MATCHING",
+      "sigma_SL_project_fb": null,
+      "SL_exclusion": null,
+      "physical_validation": false
+    }
+  },
+  "CMS_ARCHIVED_BENCHMARK": {
+    "nominal_bracket_GeV": [
+      14000,
+      15000
+    ],
+    "robust_bracket_GeV": null,
+    "meaning": "ADD benchmark only; x is hypothesis interpolation, not a physical SL coupling"
+  },
+  "H0_Hplus": {
+    "shared_production_model": null,
+    "H0": "phenomenological Hawking switch; decay/lifetime not derived",
+    "Hplus": "semiclassical emission reference, not a collider decay model"
+  },
+  "source_sha256": {
+    "THEORIE.md": "a457b7cdb997ece3fe861cccaf868986c6fa9b6ddf3f1502bdfbe68ce4a1ecdb",
+    "outputs/a35_cern_layer/sl_constraints/collider/contracts.py": "733e1df865eb072511a69e737587c5531d44738075c59e15f507711ea08f87c0",
+    "outputs/a35_cern_layer/sl_constraints/collider/benchmark.py": "59958ba09c16b6c430929abe72469359309e43382559b3fa8b5fa67d4859fc96",
+    "outputs/a35_cern_layer/schemas/observable.schema.json": "21fd3e01fdf882f5688488d787d66ddbf6dad7f423031312346e658cf646a5ba",
+    "outputs/a35_cern_layer/schemas/constraint.schema.json": "a3497f8f0d4e77017107685789c5612b7e51fc4053bc3e0e74cb8daf3f3f7b71",
+    "research/p8_p10_gw150914_20261202/evidence/P8_P9_FALSIFICATION_20261202_01/p9_report.json": "062268fc08a9ab4a4ed1fd9a0c6ec773ea36b7f3558a266b4da5b4e32b6f27dc",
+    "research/cms_exo_24_011_p4_1000_20261202/evidence/add-tev-p5-1000-20261202-01/p5_report.json": "e4065ded80d9c966598cbefd95110b315fc9dd23d07f86f7a389e580be1c417e",
+    "research/p8_p10_gw150914_20261202/manifest.json": "337a200496fd7a27a72e5e9fae6ff7cdb3168331b934b2cb44066298ceb0b70b"
+  },
+  "sigma_SL_project": "UNDEFINED",
+  "SL_exclusion": "UNDEFINED",
+  "repo_unchanged": true,
+  "scope": "Kinematics is a necessary energy condition in isolated 4D GR; alpha_G is dimensionless power-counting, not a cross section. Test fixtures are not measurements. No official recast, no Wilson coefficient matching or coupled UV theory.",
+  "artifact_sha256": {
+    "matching.py": "2911a0e36aa62ffa8c69d92b69542a1793e7c6d8ad7db90dd7c58e4d71a2f785",
+    "run_study.py": "35b53e5d8653a177ee62723b03d8471e9144a21dcbe1c60a2f7905f6f45e559a",
+    "SOURCES.md": "bb93329c87a3dfd9807093716fc1f1bb942cc6dc9824b4a92405b55685e9989d",
+    "test_matching.py": "2e3ce0eb6b45c6061a355af21f4679b5881208ce208022c10e8df1a7f4f7a848",
+    "tests.log": "2e740e78b2c9b7e523ae518e2169445768df95ef81bb59f9728b82eca7266e4a"
+  }
+}

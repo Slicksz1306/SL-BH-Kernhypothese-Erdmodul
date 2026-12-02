@@ -1,0 +1,145 @@
+{
+  "exact_payload": {
+    ".json": {
+      "files": 44,
+      "bytes": 8757912,
+      "lines": 347875,
+      "numeric_json_leaves": 204600
+    },
+    ".py": {
+      "files": 43,
+      "bytes": 330485,
+      "lines": 4684,
+      "numeric_json_leaves": 0
+    },
+    ".txt": {
+      "files": 1,
+      "bytes": 332,
+      "lines": 20,
+      "numeric_json_leaves": 0
+    }
+  },
+  "by_phase": {
+    "P20": {
+      ".json": {
+        "files": 23,
+        "bytes": 7070116,
+        "lines": 296302,
+        "numeric_json_leaves": 180862
+      },
+      ".py": {
+        "files": 23,
+        "bytes": 166095,
+        "lines": 2450,
+        "numeric_json_leaves": 0
+      }
+    },
+    "P21": {
+      ".json": {
+        "files": 6,
+        "bytes": 84662,
+        "lines": 1659,
+        "numeric_json_leaves": 812
+      },
+      ".py": {
+        "files": 6,
+        "bytes": 51783,
+        "lines": 703,
+        "numeric_json_leaves": 0
+      }
+    },
+    "P22": {
+      ".json": {
+        "files": 8,
+        "bytes": 1135590,
+        "lines": 38168,
+        "numeric_json_leaves": 20077
+      },
+      ".py": {
+        "files": 8,
+        "bytes": 66979,
+        "lines": 903,
+        "numeric_json_leaves": 0
+      }
+    },
+    "P23": {
+      ".json": {
+        "files": 6,
+        "bytes": 85569,
+        "lines": 1372,
+        "numeric_json_leaves": 465
+      },
+      ".py": {
+        "files": 6,
+        "bytes": 45628,
+        "lines": 628,
+        "numeric_json_leaves": 0
+      }
+    },
+    "external_and_lock": {
+      ".json": {
+        "files": 1,
+        "bytes": 381975,
+        "lines": 10374,
+        "numeric_json_leaves": 2384
+      },
+      ".txt": {
+        "files": 1,
+        "bytes": 332,
+        "lines": 20,
+        "numeric_json_leaves": 0
+      }
+    }
+  },
+  "previous_archive_identical_files": 34,
+  "new_unique_path_payload_files": 54,
+  "local_EFT_top_level": {
+    ".json": {
+      "files": 46,
+      "bytes": 8980278,
+      "lines": 354228,
+      "numeric_json_leaves": 208040
+    },
+    ".py": {
+      "files": 54,
+      "bytes": 395691,
+      "lines": 5611,
+      "numeric_json_leaves": 0
+    },
+    ".txt": {
+      "files": 1,
+      "bytes": 332,
+      "lines": 20,
+      "numeric_json_leaves": 0
+    }
+  },
+  "monte_carlo_reported": {
+    "global_p_range": [
+      0.1616367672646547,
+      0.9566208675826483
+    ],
+    "max_power": 0.09842,
+    "max_200_power": 0.05362,
+    "counts": {
+      "runs": 14,
+      "generated_vectors": 15400000,
+      "independent_SM_validation_vectors": 700000,
+      "model_scores": 354200000,
+      "fixed_point_comparisons": 294
+    },
+    "old_counts": {
+      "runs": 14,
+      "generated_vectors": 7000000,
+      "model_scores": 70000000,
+      "fixed_point_comparisons": 126
+    }
+  },
+  "test_ledger": {
+    "pre_P21_historical_not_rerun": 549,
+    "P21": 93,
+    "P22": 132,
+    "P23": 87,
+    "fresh_regression": 312,
+    "historical_sum": 861
+  }
+}

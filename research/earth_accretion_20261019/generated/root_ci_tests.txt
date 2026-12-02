@@ -1,0 +1,89 @@
+test_bulk_velocity_suppresses_q (test_stage3_80_f8_substructure_scan.F8Tests.test_bulk_velocity_suppresses_q) ... ok
+test_compatibility_grid_shape (test_stage3_80_f8_substructure_scan.F8Tests.test_compatibility_grid_shape) ... ERROR
+test_epicycle_requirement (test_stage3_80_f8_substructure_scan.F8Tests.test_epicycle_requirement) ... ok
+test_f6_embryo_hill_volume_not_finished_earth (test_stage3_80_f8_substructure_scan.F8Tests.test_f6_embryo_hill_volume_not_finished_earth) ... ok
+test_f6_q_requirement_regression_1e11 (test_stage3_80_f8_substructure_scan.F8Tests.test_f6_q_requirement_regression_1e11) ... ok
+test_plummer_density_scales_with_mass (test_stage3_80_f8_substructure_scan.F8Tests.test_plummer_density_scales_with_mass) ... ok
+test_required_mu_roundtrip (test_stage3_80_f8_substructure_scan.F8Tests.test_required_mu_roundtrip) ... ok
+test_stream_expands_and_dilutes (test_stage3_80_f8_substructure_scan.F8Tests.test_stream_expands_and_dilutes) ... ok
+test_torus_bulk_velocity_reduces_eligible_fraction (test_stage3_80_f8_substructure_scan.F8Tests.test_torus_bulk_velocity_reduces_eligible_fraction) ... ok
+test_torus_thin_limit (test_stage3_80_f8_substructure_scan.F8Tests.test_torus_thin_limit) ... ok
+test_virial_q_decreases_as_m_minus_half (test_stage3_80_f8_substructure_scan.F8Tests.test_virial_q_decreases_as_m_minus_half) ... ok
+test_virial_sigma_squared_scales_with_mass (test_stage3_80_f8_substructure_scan.F8Tests.test_virial_sigma_squared_scales_with_mass) ... ok
+test_01_f12_poisson (test_stage3_94_multi_gate_closure.TestStage394.test_01_f12_poisson) ... ok
+test_02_f12_amp_proxy (test_stage3_94_multi_gate_closure.TestStage394.test_02_f12_amp_proxy) ... ok
+test_03_f12_power_proxy (test_stage3_94_multi_gate_closure.TestStage394.test_03_f12_power_proxy) ... ok
+test_04_f12_ng_proxy (test_stage3_94_multi_gate_closure.TestStage394.test_04_f12_ng_proxy) ... ok
+test_05_a34_alpha (test_stage3_94_multi_gate_closure.TestStage394.test_05_a34_alpha) ... ok
+test_06_a34_dimensionless_depth (test_stage3_94_multi_gate_closure.TestStage394.test_06_a34_dimensionless_depth) ... ok
+test_07_a34_boundaries (test_stage3_94_multi_gate_closure.TestStage394.test_07_a34_boundaries) ... ok
+test_08_a34_rate_scaling (test_stage3_94_multi_gate_closure.TestStage394.test_08_a34_rate_scaling) ... ok
+test_09_a34_ode_residual (test_stage3_94_multi_gate_closure.TestStage394.test_09_a34_ode_residual) ... ok
+test_10_a34_flux_is_conserved (test_stage3_94_multi_gate_closure.TestStage394.test_10_a34_flux_is_conserved) ... ok
+test_11_a34_inner_profile_has_no_exponential_overshoot (test_stage3_94_multi_gate_closure.TestStage394.test_11_a34_inner_profile_has_no_exponential_overshoot) ... ok
+test_12_h0_shell_density (test_stage3_94_multi_gate_closure.TestStage394.test_12_h0_shell_density) ... ok
+test_13_h0_mass_compensation (test_stage3_94_multi_gate_closure.TestStage394.test_13_h0_mass_compensation) ... ok
+test_14_full_50_point_sweep (test_stage3_94_multi_gate_closure.TestStage394.test_14_full_50_point_sweep) ... ok
+
+======================================================================
+ERROR: test_compatibility_grid_shape (test_stage3_80_f8_substructure_scan.F8Tests.test_compatibility_grid_shape)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\xfire\Documents\Codex\bh-hpair-20261019\test_stage3_80_f8_substructure_scan.py", line 68, in test_compatibility_grid_shape
+    df=f8.rungrid(d+'/x.csv',gp,[1e10])
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\xfire\Documents\Codex\bh-hpair-20261019\stage3_80_f8_substructure_scan.py", line 359, in rungrid
+    df=pd.DataFrame(rows); Path(outcsv).parent.mkdir(parents=True,exist_ok=True); df.to_csv(outcsv,index=False); return df
+                                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\xfire\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\core\generic.py", line 3976, in to_csv
+    return DataFrameRenderer(formatter).to_csv(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\xfire\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\io\formats\format.py", line 1025, in to_csv
+    csv_formatter.save()
+  File "C:\Users\xfire\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\io\formats\csvs.py", line 251, in save
+    with get_handle(
+         ^^^^^^^^^^^
+  File "C:\Users\xfire\AppData\Local\Programs\Python\Python312\Lib\site-packages\pandas\io\common.py", line 930, in get_handle
+    handle = open(
+             ^^^^^
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\xfire\\AppData\\Local\\Temp\\tmp2mtcsdkx/x.csv'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen os>", line 366, in walk
+PermissionError: [WinError 5] Zugriff verweigert: 'C:\\Users\\xfire\\AppData\\Local\\Temp\\tmp2mtcsdkx'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\xfire\Documents\Codex\bh-hpair-20261019\test_stage3_80_f8_substructure_scan.py", line 67, in test_compatibility_grid_shape
+    with tempfile.TemporaryDirectory() as d:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\xfire\AppData\Local\Programs\Python\Python312\Lib\tempfile.py", line 950, in __exit__
+    self.cleanup()
+  File "C:\Users\xfire\AppData\Local\Programs\Python\Python312\Lib\tempfile.py", line 954, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+  File "C:\Users\xfire\AppData\Local\Programs\Python\Python312\Lib\tempfile.py", line 934, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+  File "C:\Users\xfire\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 781, in rmtree
+    return _rmtree_unsafe(path, onexc)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\xfire\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 623, in _rmtree_unsafe
+    for dirpath, dirnames, filenames in results:
+                                        ^^^^^^^
+  File "<frozen os>", line 369, in walk
+  File "C:\Users\xfire\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 621, in onerror
+    onexc(os.scandir, err.filename, err)
+  File "C:\Users\xfire\AppData\Local\Programs\Python\Python312\Lib\tempfile.py", line 906, in onexc
+    _resetperms(path)
+  File "C:\Users\xfire\AppData\Local\Programs\Python\Python312\Lib\tempfile.py", line 286, in _resetperms
+    _dont_follow_symlinks(_os.chmod, path, 0o700)
+  File "C:\Users\xfire\AppData\Local\Programs\Python\Python312\Lib\tempfile.py", line 277, in _dont_follow_symlinks
+    func(path, *args)
+PermissionError: [WinError 5] Zugriff verweigert: 'C:\\Users\\xfire\\AppData\\Local\\Temp\\tmp2mtcsdkx'
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.072s
+
+FAILED (errors=1)

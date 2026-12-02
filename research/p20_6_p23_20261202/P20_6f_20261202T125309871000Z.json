@@ -1,0 +1,594 @@
+{
+  "status": "TECHNICAL_PASS",
+  "scientific_status": "PARTIAL",
+  "inputs": {
+    "P20_5_6c_20261202T103237687502Z.json": "cd566a9330e5f5323ca54f4c13aad4a68e45c48295fb189a24df7976d9f025d5",
+    "P20_5_7a_20261202T110238903961Z.json": "3ded07a25f0461582e76c41382bbb8257d2586c966d1907257e41a2e28db91cb",
+    "P20_5_7b_20261202T110708229483Z.json": "da9847ba0d8abdb4fce6f6a3965dc1571e4b6b9214f55d601171083c32aa4207",
+    "P20_5_7c_20261202T113912324679Z.json": "238dab29adb2cdb52c638b5db154164809caef01d56521b61f9c7a9a955db4b4",
+    "P20_5_7d_20261202T114356259307Z.json": "11a986f2ed2bf7291eb020d3b5aac45fd6cc1325fd23bee8540c2ab48b00252c",
+    "P20_5_7e_20261202T114756888833Z.json": "a3bf882e6ba3f52ecb5e820e2a307b0263b57164909952dfb787c1b076ffeea5",
+    "P20_5_2_full_20261202T100232305236Z.json": "e5c6c518f578a1907257e9920dfc82254112acff5928c628005c3e5ff2af2c82",
+    "P20_5_3b_20261202T100825174533Z.json": "6f8bdbb2b10fb1eebcc1841350546818df321032a8c8cb2056e2639a45b3c5ab",
+    "P20_5_4_20261202T101206960499Z.json": "a2fbbdeca7072328de1d9db894552714951ce843c525278ca70fa48c916e1507",
+    "P20_5_5_20261202T101524673297Z.json": "0422a1ff94d66cb86b50638bd6ab8fa92450741d237644dd08756e151e868f3e",
+    "P20_5_7f_20261202T115826746050Z.json": "0dba844c740ff7a801ff610cf985c79510f4a0f476aff4cacb4627c0004cc9a0",
+    "P20_5_7f_joint_cov.py": "4c853d6709fb69f50fa7fa8eda6dd63443488e0f89e79d6f190ed7cd96ceb593",
+    "P20_5_7f_corrected_20261202T115852087433Z.json": "e1b627757bf0f5814ab50b11fb6d0fc1b74db486e3666312ce2d0b191e954e57",
+    "P20_5_7f_belle_signal_correction.py": "7b63c938ee4094e509793091962ab710eca38bfa1427c9f1e01ae454f32c32be",
+    "P20_5_7g_20261202T120211756393Z.json": "de0c1acaff78297b9b2773ecc394c648594a03cdbff1a8e88dbcb71b82f78fa5",
+    "P20_5_6b_20261202T102822167188Z.json": "42e2f1f5c6c356779aab6457a0f141eb83e4d4546798d6ff9b0e71530eaf7873",
+    "P20_5_3a_20261202T100614334639Z.json": "bb44a89b47d42e2279f021b42b2b2a2e1d2eacf4dba30e8381e52c2b6c3c2d55",
+    "HFLAV_charm_24532668_verified.json": "4f7bac295b929df8f92c3465f3b48b324139151474de3f6910db33976fd203a5",
+    "P20_5_6c_positive_branch.py": "89fd6c51429b84d165f2c2e755aa9ed0b250cb23b7a254fbff20a0309525f4e4",
+    "P20_5_7a_provenance_v2.py": "1469f7400c1bfa7c33c00fa9fa3294f8d22c456899ee59021def06282c9dcbc1",
+    "P20_5_7b_kaon.py": "d6b9fa04c46b5b0d9bfc642768c941de8fb79e2002acfd711c2d3fe0a0582b66",
+    "P20_5_7c_charm.py": "f3cb57bf197c17adea61f1d06fc515ad95277c2194a250087635b85f5d58e491",
+    "P20_5_7d_rare_B.py": "e447a505132ee86ea2d527ab611abc5aa98aeb3899964414973ecd6d5c26bc86",
+    "P20_5_7e_semileptonic.py": "e7892b3d9cbc553adfe87dac8df9625d34f2b6df07d5e41492a78e2cfcee90dd",
+    "P20_5_2_full_v1.py": "17cb3f67bb671a3e077d19c727f24da1c74e48bab0f63e61f7e11eac5ab8dfd9",
+    "P20_5_3b_ckm2026.py": "171e59237748ea192078f6850cc3e5c6066c81250e432cdb43e3af41205ac967",
+    "P20_5_4_hadronic.py": "9556220b48f1f0fd6995aaa0260e24f7a5f1357450e65898ff6c43ee32afde1f",
+    "P20_5_5_joint.py": "b49e536c247c5c0c33369f1cc59426a39d3ceac11597e573902c4f706aabc8f2",
+    "P20_5_7g_toy_calibration.py": "56bc8f563fd91cd9fd2084739df5aa4d0d7b759a842fa5fd83a9895a174f0304",
+    "P20_5_6b_phase_profile.py": "3832b8f3209b0036e7116613572aaa407b59a02daf4504c04623e9bf9beb22d8",
+    "P20_5_3a_matching.py": "5a4f29b9b78aff6ed2592019280f907705a0ec43936ad64ef11de1c87e50fe35",
+    "requirements-lock.txt": "22681b4734a803d7476d6523dd2a3b384b4789977e4c34c2a076f6d23f57866a",
+    "P20_5_7h_20261202T120628321365Z.json": "05e669524174ae85b35aae9889d3e6835811f02afbb44f8c5940e7a1f49eb766",
+    "P20_6a_20261202T122443053917Z.json": "47f1ca8766604ddd3338801d44a0ec4b3f6288ced701e84c873985173d5aa587",
+    "P20_6a_200TeV_v2.py": "33aa1e1d4c444cc4774cffe0e8d7942de5b745eb3308ce64bd27b8d056b09a44",
+    "P20_6b_20261202T123013632352Z.json": "3598b2f45cb8571fef056f231f1d2460a2b8bf595cdab430fa7b82ed4842549a",
+    "P20_6b_sign_branches.py": "900472fc52ab0d191c4e7900410b051e2fd7a505c63ea8bf77012ac2b4fc01db",
+    "P20_6c_20261202T123520990607Z.json": "d2909432b636130444b62eb1e88c30f57a81fd8185edf8ec499b231357ad73a7",
+    "P20_6c_wet_audit_20261202T123721132384Z.json": "07c3bd1f80a6498c3f37acc4f2adefd897bb9d8cc4a52b4ea5b1c89f54613f21",
+    "P20_6c_factorial.py": "2ad75a02e7a39a457fb2d08668fd8b0c6968da5c936ee8446880801045e3cb63",
+    "P20_6c_wet_audit.py": "16546a5c8ac58e9f8c4ce4f8e893914bd05651c9957f65fa4fb3d251d3ad188b",
+    "P20_6d_20261202T124449970595Z.json": "908664b82f215e519f1c2f042ba280797f15076f6f11e33754da2bcc798759d6",
+    "P20_6d_joint_cov.py": "02c1b087d19d9324c7fb19a5c805f117a4722db15e24b4d847e231612275d5a9",
+    "P20_6e_20261202T124802844324Z.json": "1fe510ccc9375e1f69b00d5f3046b53754d8d473ef0c8437e2ead0ce1cf55382",
+    "P20_6e_toy_grid.py": "def8aca58cf80860fc3bfaf709584a1f615aa0787a757b6c3eeb594cee71ba80",
+    "P20_5_7h_final_audit.py": "ec0f4c52aa27d61df64cb8cfbe14080ac6e548c76004db2cd877e00a31d771c8"
+  },
+  "script_sha256": "22228408e02dfb1e14de1bf450f2a8bca4d4d358a8e56819c3d2b86fea136054",
+  "points": {
+    "native:30": {
+      "mass_TeV": 30,
+      "abs_g_bd": 0.023331903158937045,
+      "abs_g_bs": 0.13018952847847085,
+      "GQ_eigenvalues": [
+        -0.13226371774022003,
+        -8.364646882721176e-19,
+        0.13226371774022005
+      ],
+      "GQ_norm": 0.13226371774022,
+      "max_g2_over_4pi": 0.019894367886486918,
+      "fermionic_width_over_mass": 0.01989336378279954,
+      "fermionic_width_TeV": 0.5968009134839862,
+      "s_channel_contact_J1_norm_13p6": 0.00408830729474067,
+      "disjoint_q_lepton_J1_block_norm_13p6": 0.0019624091671685846,
+      "s_channel_tree_propagator_J1_norm_13p6": 0.005145833191522995,
+      "relative_contact_propagator_deviation_to_contact": 0.2586708435891698,
+      "contact_formal_half_crossing_E_over_M": 5.013383067982607,
+      "g_bs_domain_linear_extrapolation_TeV": 230.43327947040711,
+      "H0_coefficient_hash": "c7608c1718c2bf0dbcfb6bf31ea18ff9e586edf251d0a98e6a4cc7eda6fab843",
+      "Hplus_coefficient_hash": "c7608c1718c2bf0dbcfb6bf31ea18ff9e586edf251d0a98e6a4cc7eda6fab843"
+    },
+    "FLAG_2plus1:30": {
+      "mass_TeV": 30,
+      "abs_g_bd": 0.02664279193207059,
+      "abs_g_bs": 0.08830764411284332,
+      "GQ_eigenvalues": [
+        -0.09223924528472793,
+        -3.561108287422359e-18,
+        0.09223924528472789
+      ],
+      "GQ_norm": 0.0922392452847279,
+      "max_g2_over_4pi": 0.019894367886486918,
+      "fermionic_width_over_mass": 0.018463259111288287,
+      "fermionic_width_TeV": 0.5538977733386486,
+      "s_channel_contact_J1_norm_13p6": 0.0037944048946932014,
+      "disjoint_q_lepton_J1_block_norm_13p6": 0.0018489091672391966,
+      "s_channel_tree_propagator_J1_norm_13p6": 0.004775906809722367,
+      "relative_contact_propagator_deviation_to_contact": 0.2586708435891698,
+      "contact_formal_half_crossing_E_over_M": 5.2039224966838455,
+      "g_bs_domain_linear_extrapolation_TeV": 339.7214397619384,
+      "H0_coefficient_hash": "e7e3019adda2030685e7785428981f8717bdd5fd42af299b93f688d9ab8b3edf",
+      "Hplus_coefficient_hash": "e7e3019adda2030685e7785428981f8717bdd5fd42af299b93f688d9ab8b3edf"
+    },
+    "FLAG_2plus1plus1:30": {
+      "mass_TeV": 30,
+      "abs_g_bd": 0.028006457215834554,
+      "abs_g_bs": 0.14093750293915383,
+      "GQ_eigenvalues": [
+        -0.143693219674786,
+        5.317807731558381e-18,
+        0.1436932196747862
+      ],
+      "GQ_norm": 0.14369321967478618,
+      "max_g2_over_4pi": 0.019894367886486918,
+      "fermionic_width_over_mass": 0.020395346486769408,
+      "fermionic_width_TeV": 0.6118603946030823,
+      "s_channel_contact_J1_norm_13p6": 0.004191470317992077,
+      "disjoint_q_lepton_J1_block_norm_13p6": 0.0020007228128113325,
+      "s_channel_tree_propagator_J1_norm_13p6": 0.005275681481026054,
+      "relative_contact_propagator_deviation_to_contact": 0.2586708435891698,
+      "contact_formal_half_crossing_E_over_M": 4.951302476298063,
+      "g_bs_domain_linear_extrapolation_TeV": 212.86030598223195,
+      "H0_coefficient_hash": "d21b95adc4d96977874ec5557d35fa0135b782ad3a6e0ae32db7a1d43f37b9f3",
+      "Hplus_coefficient_hash": "d21b95adc4d96977874ec5557d35fa0135b782ad3a6e0ae32db7a1d43f37b9f3"
+    },
+    "native:50": {
+      "mass_TeV": 50,
+      "abs_g_bd": 0.03920810183386964,
+      "abs_g_bs": 0.21877360657725767,
+      "GQ_eigenvalues": [
+        -0.2222592319437728,
+        -4.440940311069551e-18,
+        0.22225923194377273
+      ],
+      "GQ_norm": 0.22225923194377284,
+      "max_g2_over_4pi": 0.019894367886486918,
+      "fermionic_width_over_mass": 0.024971277865217873,
+      "fermionic_width_TeV": 1.2485638932608936,
+      "s_channel_contact_J1_norm_13p6": 0.0018474750215802793,
+      "disjoint_q_lepton_J1_block_norm_13p6": 0.0008355599626253487,
+      "s_channel_tree_propagator_J1_norm_13p6": 0.0019950789420272214,
+      "relative_contact_propagator_deviation_to_contact": 0.07989494781947613,
+      "contact_formal_half_crossing_E_over_M": 4.474707156557016,
+      "g_bs_domain_linear_extrapolation_TeV": 228.54676476864228,
+      "H0_coefficient_hash": "a400871c96473d83a63749026cc92f15f82804ed712d14275d8be2436c0c10fa",
+      "Hplus_coefficient_hash": "a400871c96473d83a63749026cc92f15f82804ed712d14275d8be2436c0c10fa"
+    },
+    "FLAG_2plus1:50": {
+      "mass_TeV": 50,
+      "abs_g_bd": 0.04476730241189616,
+      "abs_g_bs": 0.1483953844827646,
+      "GQ_eigenvalues": [
+        -0.15500097258090256,
+        -1.2661892693529348e-17,
+        0.15500097258090248
+      ],
+      "GQ_norm": 0.15500097258090256,
+      "max_g2_over_4pi": 0.019894367886486918,
+      "fermionic_width_over_mass": 0.02093290187554012,
+      "fermionic_width_TeV": 1.046645093777006,
+      "s_channel_contact_J1_norm_13p6": 0.0015486998123599605,
+      "disjoint_q_lepton_J1_block_norm_13p6": 0.0007347435076463551,
+      "s_channel_tree_propagator_J1_norm_13p6": 0.001672433103056492,
+      "relative_contact_propagator_deviation_to_contact": 0.07989494781947613,
+      "contact_formal_half_crossing_E_over_M": 4.887314459962133,
+      "g_bs_domain_linear_extrapolation_TeV": 336.9377031116979,
+      "H0_coefficient_hash": "19242286ad77a43d4e80da094c71700c9ae225687781d68852d2e0734d2a7689",
+      "Hplus_coefficient_hash": "19242286ad77a43d4e80da094c71700c9ae225687781d68852d2e0734d2a7689"
+    },
+    "FLAG_2plus1plus1:50": {
+      "mass_TeV": 50,
+      "abs_g_bd": 0.04706401753420453,
+      "abs_g_bs": 0.2368346696173582,
+      "GQ_eigenvalues": [
+        -0.24146569627842202,
+        -2.1584223655008086e-18,
+        0.2414656962784218
+      ],
+      "GQ_norm": 0.241465696278422,
+      "max_g2_over_4pi": 0.019894367886486918,
+      "fermionic_width_over_mass": 0.026388793959293617,
+      "fermionic_width_TeV": 1.319439697964681,
+      "s_channel_contact_J1_norm_13p6": 0.0019523485322843791,
+      "disjoint_q_lepton_J1_block_norm_13p6": 0.0008681762043643463,
+      "s_channel_tree_propagator_J1_norm_13p6": 0.0021083313163966703,
+      "relative_contact_propagator_deviation_to_contact": 0.07989494781947613,
+      "contact_formal_half_crossing_E_over_M": 4.352865330018051,
+      "g_bs_domain_linear_extrapolation_TeV": 211.11773914175012,
+      "H0_coefficient_hash": "2c9af9d13be4b4d8e032c502eebc583b3258cc450be73749e77aded393fadf56",
+      "Hplus_coefficient_hash": "2c9af9d13be4b4d8e032c502eebc583b3258cc450be73749e77aded393fadf56"
+    },
+    "native:100": {
+      "mass_TeV": 100,
+      "abs_g_bd": 0.07926674966623484,
+      "abs_g_bs": 0.44228849511572993,
+      "GQ_eigenvalues": [
+        -0.44933543207094917,
+        1.6887753449287628e-17,
+        0.44933543207094917
+      ],
+      "GQ_norm": 0.4493354320709492,
+      "max_g2_over_4pi": 0.019894367886486918,
+      "fermionic_width_over_mass": 0.04924291030551699,
+      "fermionic_width_TeV": 4.924291030551699,
+      "s_channel_contact_J1_norm_13p6": 0.0009107968690108423,
+      "disjoint_q_lepton_J1_block_norm_13p6": 0.00032109744116915124,
+      "s_channel_tree_propagator_J1_norm_13p6": 0.0009279604250322386,
+      "relative_contact_propagator_deviation_to_contact": 0.01884454877412624,
+      "contact_formal_half_crossing_E_over_M": 3.186494300646169,
+      "g_bs_domain_linear_extrapolation_TeV": 226.0967696522014,
+      "H0_coefficient_hash": "451308488bab6554fe4784de2aaf2b4b402279c05e0dca8f423d857c8380c681",
+      "Hplus_coefficient_hash": "451308488bab6554fe4784de2aaf2b4b402279c05e0dca8f423d857c8380c681"
+    },
+    "FLAG_2plus1:100": {
+      "mass_TeV": 100,
+      "abs_g_bd": 0.09050332711529804,
+      "abs_g_bs": 0.3000071065801036,
+      "GQ_eigenvalues": [
+        -0.31336099983486176,
+        -2.399510630548887e-17,
+        0.3133609998348615
+      ],
+      "GQ_norm": 0.3133609998348619,
+      "max_g2_over_4pi": 0.019894367886486918,
+      "fermionic_width_over_mass": 0.03273739451587767,
+      "fermionic_width_TeV": 3.273739451587767,
+      "s_channel_contact_J1_norm_13p6": 0.0006055108489656734,
+      "disjoint_q_lepton_J1_block_norm_13p6": 0.0002503257605315765,
+      "s_channel_tree_propagator_J1_norm_13p6": 0.0006169214276922696,
+      "relative_contact_propagator_deviation_to_contact": 0.01884454877412624,
+      "contact_formal_half_crossing_E_over_M": 3.9080755078843334,
+      "g_bs_domain_linear_extrapolation_TeV": 333.32543732026375,
+      "H0_coefficient_hash": "4c1e4525695e2dd9e4d5a0f3050019e6f7197b39849f5ba009d9834dd05b04c0",
+      "Hplus_coefficient_hash": "4c1e4525695e2dd9e4d5a0f3050019e6f7197b39849f5ba009d9834dd05b04c0"
+    },
+    "FLAG_2plus1plus1:100": {
+      "mass_TeV": 100,
+      "abs_g_bd": 0.09513268538634821,
+      "abs_g_bs": 0.4788049454012551,
+      "GQ_eigenvalues": [
+        -0.4881643202544783,
+        -3.0901855981539177e-18,
+        0.4881643202544779
+      ],
+      "GQ_norm": 0.48816432025447826,
+      "max_g2_over_4pi": 0.019894367886486918,
+      "fermionic_width_over_mass": 0.05503648017103323,
+      "fermionic_width_TeV": 5.503648017103322,
+      "s_channel_contact_J1_norm_13p6": 0.0010179547372434308,
+      "disjoint_q_lepton_J1_block_norm_13p6": 0.0003424887418712757,
+      "s_channel_tree_propagator_J1_norm_13p6": 0.0010371376349392674,
+      "relative_contact_propagator_deviation_to_contact": 0.01884454877412624,
+      "contact_formal_half_crossing_E_over_M": 3.014114016975746,
+      "g_bs_domain_linear_extrapolation_TeV": 208.8533148215429,
+      "H0_coefficient_hash": "f337676386265570d533bae9e0ee39050c374c350e0ee653806c1f0657fc58e0",
+      "Hplus_coefficient_hash": "f337676386265570d533bae9e0ee39050c374c350e0ee653806c1f0657fc58e0"
+    },
+    "native:200:++": {
+      "mass_TeV": 200,
+      "abs_g_bd": 0.1601878585574576,
+      "abs_g_bs": 0.8938055123729344,
+      "GQ_eigenvalues": [
+        -0.9080464987969874,
+        -5.7204516147888084e-18,
+        0.9080464987969872
+      ],
+      "GQ_norm": 0.908046498796988,
+      "max_g2_over_4pi": 0.0656154803388724,
+      "fermionic_width_over_mass": 0.14834011706012334,
+      "fermionic_width_TeV": 29.66802341202467,
+      "s_channel_contact_J1_norm_13p6": 0.0006859247012860105,
+      "disjoint_q_lepton_J1_block_norm_13p6": 0.0001470340375627175,
+      "s_channel_tree_propagator_J1_norm_13p6": 0.0006891111512493876,
+      "relative_contact_propagator_deviation_to_contact": 0.004645480702769607,
+      "contact_formal_half_crossing_E_over_M": 1.8359282033235742,
+      "g_bs_domain_linear_extrapolation_TeV": 223.76232550751078,
+      "H0_coefficient_hash": "e50d28c449a8be8dac2b00784cc81954082aff43c1220e2271c149f9d6861c2b",
+      "Hplus_coefficient_hash": "e50d28c449a8be8dac2b00784cc81954082aff43c1220e2271c149f9d6861c2b"
+    },
+    "native:200:-+": {
+      "mass_TeV": 200,
+      "abs_g_bd": 0.16022573337235435,
+      "abs_g_bs": 0.893800226060455,
+      "GQ_eigenvalues": [
+        -0.9080479776644118,
+        6.355977797708953e-18,
+        0.9080479776644121
+      ],
+      "GQ_norm": 0.9080479776644121,
+      "max_g2_over_4pi": 0.06561569406509797,
+      "fermionic_width_over_mass": 0.14834054451257464,
+      "fermionic_width_TeV": 29.668108902514927,
+      "s_channel_contact_J1_norm_13p6": 0.0006859266778261453,
+      "disjoint_q_lepton_J1_block_norm_13p6": 0.00014703426015387133,
+      "s_channel_tree_propagator_J1_norm_13p6": 0.0006891131369715015,
+      "relative_contact_propagator_deviation_to_contact": 0.004645480702769607,
+      "contact_formal_half_crossing_E_over_M": 1.8359255581513496,
+      "g_bs_domain_linear_extrapolation_TeV": 223.7636489325215,
+      "H0_coefficient_hash": "3c005dbafa57f0315aa4007a9b9aed0634edbed99ffe329f944c6f8f7429f10e",
+      "Hplus_coefficient_hash": "3c005dbafa57f0315aa4007a9b9aed0634edbed99ffe329f944c6f8f7429f10e"
+    },
+    "native:200:+-": {
+      "mass_TeV": 200,
+      "abs_g_bd": 0.16022082250555536,
+      "abs_g_bs": 0.8938004286053314,
+      "GQ_eigenvalues": [
+        -0.908047310518252,
+        1.8083328173023147e-17,
+        0.9080473105182518
+      ],
+      "GQ_norm": 0.9080473105182516,
+      "max_g2_over_4pi": 0.06561559764895397,
+      "fermionic_width_over_mass": 0.14834035168028675,
+      "fermionic_width_TeV": 29.66807033605735,
+      "s_channel_contact_J1_norm_13p6": 0.000685925786169646,
+      "disjoint_q_lepton_J1_block_norm_13p6": 0.00014703415973862396,
+      "s_channel_tree_propagator_J1_norm_13p6": 0.0006891122411728291,
+      "relative_contact_propagator_deviation_to_contact": 0.004645480702769607,
+      "contact_formal_half_crossing_E_over_M": 1.8359267514396447,
+      "g_bs_domain_linear_extrapolation_TeV": 223.76359822525043,
+      "H0_coefficient_hash": "03a17e2ca6f009d7368ed515166a11b7e65a92bc042cca64ccc858159d2d38ca",
+      "Hplus_coefficient_hash": "03a17e2ca6f009d7368ed515166a11b7e65a92bc042cca64ccc858159d2d38ca"
+    },
+    "native:200:--": {
+      "mass_TeV": 200,
+      "abs_g_bd": 0.16019277043087243,
+      "abs_g_bs": 0.8938057146850983,
+      "GQ_eigenvalues": [
+        -0.9080475644491633,
+        2.6117425193623615e-17,
+        0.9080475644491631
+      ],
+      "GQ_norm": 0.9080475644491637,
+      "max_g2_over_4pi": 0.06561563434710989,
+      "fermionic_width_over_mass": 0.14834042507659836,
+      "fermionic_width_TeV": 29.668085015319672,
+      "s_channel_contact_J1_norm_13p6": 0.000685926125554191,
+      "disjoint_q_lepton_J1_block_norm_13p6": 0.00014703419795893667,
+      "s_channel_tree_propagator_J1_norm_13p6": 0.0006891125821339785,
+      "relative_contact_propagator_deviation_to_contact": 0.004645480702769607,
+      "contact_formal_half_crossing_E_over_M": 1.835926297246971,
+      "g_bs_domain_linear_extrapolation_TeV": 223.76227485909857,
+      "H0_coefficient_hash": "c58ee8b9bf93775dd5767309e9740581ba59cb34da7e7959d0af21c2f0f84401",
+      "Hplus_coefficient_hash": "c58ee8b9bf93775dd5767309e9740581ba59cb34da7e7959d0af21c2f0f84401"
+    },
+    "FLAG_2plus1:200:++": {
+      "mass_TeV": 200,
+      "abs_g_bd": 0.1828928171184139,
+      "abs_g_bs": 0.6062744202986208,
+      "GQ_eigenvalues": [
+        -0.6332601797538975,
+        -3.0180810024961186e-18,
+        0.6332601797538975
+      ],
+      "GQ_norm": 0.6332601797538974,
+      "max_g2_over_4pi": 0.03191203471300679,
+      "fermionic_width_over_mass": 0.08093322580839235,
+      "fermionic_width_TeV": 16.18664516167847,
+      "s_channel_contact_J1_norm_13p6": 0.0003742352361380063,
+      "disjoint_q_lepton_J1_block_norm_13p6": 0.00010628640777714246,
+      "s_channel_tree_propagator_J1_norm_13p6": 0.0003759737387057818,
+      "relative_contact_propagator_deviation_to_contact": 0.004645480702769607,
+      "contact_formal_half_crossing_E_over_M": 2.4855446938706236,
+      "g_bs_domain_linear_extrapolation_TeV": 329.88361920578785,
+      "H0_coefficient_hash": "4d14b9a04d54e486348d0b77a9a241c35b390c11929f529f40a54c1be698b01e",
+      "Hplus_coefficient_hash": "4d14b9a04d54e486348d0b77a9a241c35b390c11929f529f40a54c1be698b01e"
+    },
+    "FLAG_2plus1:200:-+": {
+      "mass_TeV": 200,
+      "abs_g_bd": 0.1829209820663403,
+      "abs_g_bs": 0.6062692592922652,
+      "GQ_eigenvalues": [
+        -0.6332633736786824,
+        -3.671961960708812e-18,
+        0.6332633736786822
+      ],
+      "GQ_norm": 0.6332633736786825,
+      "max_g2_over_4pi": 0.03191235661828019,
+      "fermionic_width_over_mass": 0.08093386961893907,
+      "fermionic_width_TeV": 16.186773923787815,
+      "s_channel_contact_J1_norm_13p6": 0.0003742382131179743,
+      "disjoint_q_lepton_J1_block_norm_13p6": 0.00010628687156322364,
+      "s_channel_tree_propagator_J1_norm_13p6": 0.0003759767295152528,
+      "relative_contact_propagator_deviation_to_contact": 0.004645480702769607,
+      "contact_formal_half_crossing_E_over_M": 2.485534807879269,
+      "g_bs_domain_linear_extrapolation_TeV": 329.88642741588467,
+      "H0_coefficient_hash": "71682d125dbc61f55e91c0d6e5b1381abcba46389573ef7b905f155b71558e4c",
+      "Hplus_coefficient_hash": "71682d125dbc61f55e91c0d6e5b1381abcba46389573ef7b905f155b71558e4c"
+    },
+    "FLAG_2plus1:200:+-": {
+      "mass_TeV": 200,
+      "abs_g_bd": 0.18292332286979193,
+      "abs_g_bs": 0.6062692130883813,
+      "GQ_eigenvalues": [
+        -0.6332640055999796,
+        4.13103776157556e-18,
+        0.6332640055999796
+      ],
+      "GQ_norm": 0.6332640055999801,
+      "max_g2_over_4pi": 0.03191242030776139,
+      "fermionic_width_over_mass": 0.08093399699790141,
+      "fermionic_width_TeV": 16.18679939958028,
+      "s_channel_contact_J1_norm_13p6": 0.00037423880211829614,
+      "disjoint_q_lepton_J1_block_norm_13p6": 0.00010628696332381326,
+      "s_channel_tree_propagator_J1_norm_13p6": 0.0003759773212517643,
+      "relative_contact_propagator_deviation_to_contact": 0.004645480702769607,
+      "contact_formal_half_crossing_E_over_M": 2.4855328519338014,
+      "g_bs_domain_linear_extrapolation_TeV": 329.8864525565876,
+      "H0_coefficient_hash": "00e83295187d2ef8aba35c421c95e0ab29a5ec01c9350927abbab777510999ec",
+      "Hplus_coefficient_hash": "00e83295187d2ef8aba35c421c95e0ab29a5ec01c9350927abbab777510999ec"
+    },
+    "FLAG_2plus1:200:--": {
+      "mass_TeV": 200,
+      "abs_g_bd": 0.18289047584986304,
+      "abs_g_bs": 0.6062743736671672,
+      "GQ_eigenvalues": [
+        -0.6332594589282541,
+        4.704625341928802e-18,
+        0.6332594589282541
+      ],
+      "GQ_norm": 0.6332594589282543,
+      "max_g2_over_4pi": 0.031911962063563205,
+      "fermionic_width_over_mass": 0.08093308050950512,
+      "fermionic_width_TeV": 16.186616101901024,
+      "s_channel_contact_J1_norm_13p6": 0.00037423456427595174,
+      "disjoint_q_lepton_J1_block_norm_13p6": 0.00010628630310693776,
+      "s_channel_tree_propagator_J1_norm_13p6": 0.00037597306372260503,
+      "relative_contact_propagator_deviation_to_contact": 0.004645480702769607,
+      "contact_formal_half_crossing_E_over_M": 2.4855469250146367,
+      "g_bs_domain_linear_extrapolation_TeV": 329.88364457871035,
+      "H0_coefficient_hash": "e2ad11fe41ae28547ba52b1734631377a6a9aabb7a1ca94fae21cd3ed53611c2",
+      "Hplus_coefficient_hash": "e2ad11fe41ae28547ba52b1734631377a6a9aabb7a1ca94fae21cd3ed53611c2"
+    },
+    "FLAG_2plus1plus1:200:++": {
+      "mass_TeV": 200,
+      "abs_g_bd": 0.19225058520492655,
+      "abs_g_bs": 0.9676004338861718,
+      "GQ_eigenvalues": [
+        -0.986514514423556,
+        -1.760655031383266e-18,
+        0.986514514423556
+      ],
+      "GQ_norm": 0.986514514423556,
+      "max_g2_over_4pi": 0.07744566168184543,
+      "fermionic_width_over_mass": 0.17200047974606955,
+      "fermionic_width_TeV": 34.40009594921391,
+      "s_channel_contact_J1_norm_13p6": 0.0007953302183458257,
+      "disjoint_q_lepton_J1_block_norm_13p6": 0.00015887789775596086,
+      "s_channel_tree_propagator_J1_norm_13p6": 0.0007990249095274807,
+      "relative_contact_propagator_deviation_to_contact": 0.004645480702769607,
+      "contact_formal_half_crossing_E_over_M": 1.7049834708897056,
+      "g_bs_domain_linear_extrapolation_TeV": 206.69688953811274,
+      "H0_coefficient_hash": "22c9ed3616d4a5cb5c0fb80a624bc84239ee089e3c25b4a95299b775efa8432f",
+      "Hplus_coefficient_hash": "22c9ed3616d4a5cb5c0fb80a624bc84239ee089e3c25b4a95299b775efa8432f"
+    },
+    "FLAG_2plus1plus1:200:-+": {
+      "mass_TeV": 200,
+      "abs_g_bd": 0.19229558035516806,
+      "abs_g_bs": 0.9675932747720383,
+      "GQ_eigenvalues": [
+        -0.9865162622117327,
+        -2.76498264358314e-17,
+        0.9865162622117327
+      ],
+      "GQ_norm": 0.9865162622117327,
+      "max_g2_over_4pi": 0.07744593609997055,
+      "fermionic_width_over_mass": 0.17200102858231983,
+      "fermionic_width_TeV": 34.400205716463965,
+      "s_channel_contact_J1_norm_13p6": 0.000795332756164647,
+      "disjoint_q_lepton_J1_block_norm_13p6": 0.00015887816225082467,
+      "s_channel_tree_propagator_J1_norm_13p6": 0.0007990274591356904,
+      "relative_contact_propagator_deviation_to_contact": 0.004645480702769607,
+      "contact_formal_half_crossing_E_over_M": 1.7049807506807362,
+      "g_bs_domain_linear_extrapolation_TeV": 206.6984188652193,
+      "H0_coefficient_hash": "84786eff38198c5db1ace0ddaa5aa5e0258a18d9af7ade8800095b123516ed06",
+      "Hplus_coefficient_hash": "84786eff38198c5db1ace0ddaa5aa5e0258a18d9af7ade8800095b123516ed06"
+    },
+    "FLAG_2plus1plus1:200:+-": {
+      "mass_TeV": 200,
+      "abs_g_bd": 0.19228956151385831,
+      "abs_g_bs": 0.9675934778672269,
+      "GQ_eigenvalues": [
+        -0.9865152882132077,
+        -3.590952266328502e-17,
+        0.9865152882132074
+      ],
+      "GQ_norm": 0.9865152882132076,
+      "max_g2_over_4pi": 0.07744578317357047,
+      "fermionic_width_over_mass": 0.17200072272951963,
+      "fermionic_width_TeV": 34.40014454590393,
+      "s_channel_contact_J1_norm_13p6": 0.0007953313419012989,
+      "disjoint_q_lepton_J1_block_norm_13p6": 0.00015887801485446582,
+      "s_channel_tree_propagator_J1_norm_13p6": 0.0007990260383024092,
+      "relative_contact_propagator_deviation_to_contact": 0.004645480702769607,
+      "contact_formal_half_crossing_E_over_M": 1.7049822665839742,
+      "g_bs_domain_linear_extrapolation_TeV": 206.69837547979418,
+      "H0_coefficient_hash": "8b0c38fc1b188bd701b73d0f6bbd4eae37d81e090b8778e6b09ef031f5762656",
+      "Hplus_coefficient_hash": "8b0c38fc1b188bd701b73d0f6bbd4eae37d81e090b8778e6b09ef031f5762656"
+    },
+    "FLAG_2plus1plus1:200:--": {
+      "mass_TeV": 200,
+      "abs_g_bd": 0.19225660743903522,
+      "abs_g_bs": 0.9676006366199896,
+      "GQ_eigenvalues": [
+        -0.9865158868925408,
+        3.552453757484518e-17,
+        0.9865158868925419
+      ],
+      "GQ_norm": 0.9865158868925412,
+      "max_g2_over_4pi": 0.07744587717151351,
+      "fermionic_width_over_mass": 0.17200091072540577,
+      "fermionic_width_TeV": 34.40018214508115,
+      "s_channel_contact_J1_norm_13p6": 0.0007953322111942764,
+      "disjoint_q_lepton_J1_block_norm_13p6": 0.00015887810545332255,
+      "s_channel_tree_propagator_J1_norm_13p6": 0.0007990269116336705,
+      "relative_contact_propagator_deviation_to_contact": 0.004645480702769607,
+      "contact_formal_half_crossing_E_over_M": 1.704981334816409,
+      "g_bs_domain_linear_extrapolation_TeV": 206.6968462305249,
+      "H0_coefficient_hash": "dbac1b55da5ede748f67dff4ae8cbed5cd53cc773e482814bd046e4ba4ae2462",
+      "Hplus_coefficient_hash": "dbac1b55da5ede748f67dff4ae8cbed5cd53cc773e482814bd046e4ba4ae2462"
+    }
+  },
+  "scope": [
+    "21 fixed points, no new fitting; width is massless fermionic tree-level estimate for specified vector currents; no invisible or additional channels",
+    "massless J=1 s-channel contact diagnostic in normalized color singlets, eigenbasis of hermitian current; rank-one annihilation term only; disjoint quark-lepton block has no same-mediator crossed diagram",
+    "full scattering matrix including t/u channels, SM interactions, vector longitudinal modes and UV gauge/anomaly completion NOT computed; no full unitarity claim",
+    "formal contact half-crossing beyond M is outside EFT validity, NOT a physical cutoff; g_bs=1 linear extrapolation is arbitrary fit domain only",
+    "propagator comparison below pole is tree-level zero-width s-channel only; no collider cross-section limit",
+    "H0/H+ share coefficient map by construction; not physical evidence"
+  ],
+  "source": "https://doi.org/10.1007/JHEP09(2023)134",
+  "recomputed_observed_T": 294,
+  "max_T_error": 0.0,
+  "statistics": {
+    "global_p_range": [
+      0.1616367672646547,
+      0.9566208675826483
+    ],
+    "max_power": 0.09842,
+    "max_200_power": 0.05362,
+    "counts": {
+      "runs": 14,
+      "generated_vectors": 15400000,
+      "independent_SM_validation_vectors": 700000,
+      "model_scores": 354200000,
+      "fixed_point_comparisons": 294
+    },
+    "old_counts": {
+      "runs": 14,
+      "generated_vectors": 7000000,
+      "model_scores": 70000000,
+      "fixed_point_comparisons": 126
+    }
+  },
+  "blockers": [
+    {
+      "id": "B01",
+      "status": "OPEN",
+      "detail": "No SL microphysics to mediator matching; H0/H+ not identifiable in flavor EFT. Distinct Hawking-dependent operators/rates needed."
+    },
+    {
+      "id": "B02",
+      "status": "OPEN",
+      "detail": "Complete combined LHCb likelihood and experimental cross-channel covariance unavailable in local evidence."
+    },
+    {
+      "id": "B03",
+      "status": "OPEN",
+      "detail": "Belle II HEPData 166082 retrieval HTTP 403 in P20.5.7e; official short-distance likelihood not executed."
+    },
+    {
+      "id": "B04",
+      "status": "OPEN",
+      "detail": "Charm LD parameters calibrated toward experiment, phase convention and absorptive NP unresolved; excluded from joint likelihood."
+    },
+    {
+      "id": "B05",
+      "status": "OPEN",
+      "detail": "Tree CKM joint covariance absent; sensitivity assumptions and fixed WET MC approximations remain."
+    },
+    {
+      "id": "B06",
+      "status": "OPEN",
+      "detail": "High-q2 QED and experimental bin definitions; expanded covariance based on only 128 shared draws."
+    },
+    {
+      "id": "B07",
+      "status": "OPEN",
+      "detail": "Fixed positive Bd cosine branch; discrete coupling-sign alternatives and full fit-selection calibration not performed."
+    },
+    {
+      "id": "B08",
+      "status": "OPEN",
+      "detail": "Full repository regression, external scientific peer review and independent event-level analysis not performed."
+    },
+    "Full coupled-channel scattering and consistent UV completion not derived",
+    "200 TeV expanded covariance only 64 draws; unequal mass/sign grid"
+  ],
+  "runtime_s": 0.175845500009018
+}

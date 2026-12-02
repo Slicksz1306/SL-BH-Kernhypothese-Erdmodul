@@ -1,0 +1,22 @@
+test_area_equal_no_loss (test_merger_bounds.MergerTests.test_area_equal_no_loss) ... ok
+test_area_violation (test_merger_bounds.MergerTests.test_area_violation) ... ok
+test_boundary (test_merger_bounds.MergerTests.test_boundary) ... ok
+test_energy_closure (test_merger_bounds.MergerTests.test_energy_closure) ... ok
+test_equal_nonspin_bound (test_merger_bounds.MergerTests.test_equal_nonspin_bound) ... ok
+test_heat_bound (test_merger_bounds.MergerTests.test_heat_bound) ... ok
+test_invalid_inputs (test_merger_bounds.MergerTests.test_invalid_inputs) ... ok
+test_negative_bound (test_merger_bounds.MergerTests.test_negative_bound) ... ok
+test_no_physical_rates (test_merger_bounds.MergerTests.test_no_physical_rates) ... ok
+test_no_radiation (test_merger_bounds.MergerTests.test_no_radiation) ... ok
+test_planck_guard (test_merger_bounds.MergerTests.test_planck_guard) ... ok
+test_radius_inverse (test_merger_bounds.MergerTests.test_radius_inverse) ... ok
+test_reference (test_merger_bounds.MergerTests.test_reference) ... ok
+test_scale_invariance (test_merger_bounds.MergerTests.test_scale_invariance) ... ok
+test_small_secondary_guard (test_merger_bounds.MergerTests.test_small_secondary_guard) ... ok
+test_spin_factor_limits (test_merger_bounds.MergerTests.test_spin_factor_limits) ... ok
+test_spin_symmetry (test_merger_bounds.MergerTests.test_spin_symmetry) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.001s
+
+OK

@@ -1,0 +1,168 @@
+{
+  "original_toy": 89,
+  "workspace": "/run/chi_datacard13TeV10_QBH_ADD6_10000_run2.root",
+  "toy_source": "/run/higgsCombine_chi_datacard13TeV10_QBH_ADD6_10000_run2_qcdnull.GenerateOnly.mH10000.12345.root",
+  "variants": {
+    "minimizer_only": {
+      "command": [
+        "combine",
+        "-M",
+        "FitDiagnostics",
+        "-d",
+        "/run/chi_datacard13TeV10_QBH_ADD6_10000_run2.root",
+        "--redefineSignalPOIs",
+        "x",
+        "--toysFile",
+        "/out/toy89_only.root",
+        "-t",
+        "1",
+        "--setParameters",
+        "x=0",
+        "--rMin",
+        "0",
+        "--rMax",
+        "1",
+        "-m",
+        "10000",
+        "-s",
+        "123456",
+        "--cminDefaultMinimizerStrategy",
+        "2",
+        "--cminFallbackAlgo",
+        "Minuit2,Simplex,1:0.1",
+        "-n",
+        "_toy89_minimizer_only"
+      ],
+      "exitcode": 0,
+      "tree_fit_b": {
+        "fit_status": 0.0,
+        "x": 0.0,
+        "xErr": 0.0,
+        "xLoErr": 0.0,
+        "xHiErr": 0.0,
+        "numbadnll": 0.0,
+        "nll_min": -633.0303884354571
+      },
+      "tree_fit_sb": {
+        "fit_status": 1.0,
+        "x": 2.7668364346335444e-09,
+        "xErr": 0.9772175728789302,
+        "xLoErr": 2.7668364346335444e-09,
+        "xHiErr": 0.9999999972331636,
+        "numbadnll": 0.0,
+        "nll_min": -633.0303884324371
+      },
+      "fit_b": {
+        "status": 0,
+        "covQual": 2,
+        "edm": 2.982332531924233e-06,
+        "history": [
+          [
+            "MINIMIZE",
+            0
+          ],
+          [
+            "HESSE",
+            0
+          ]
+        ]
+      },
+      "fit_s": {
+        "status": 1,
+        "covQual": 3,
+        "edm": 6.297850475501265e-07,
+        "history": [
+          [
+            "MINIMIZE",
+            1
+          ],
+          [
+            "HESSE",
+            1
+          ]
+        ]
+      }
+    },
+    "frequentist_snapshot": {
+      "command": [
+        "combine",
+        "-M",
+        "FitDiagnostics",
+        "-d",
+        "/run/chi_datacard13TeV10_QBH_ADD6_10000_run2.root",
+        "--redefineSignalPOIs",
+        "x",
+        "--toysFile",
+        "/out/toy89_only.root",
+        "-t",
+        "1",
+        "--setParameters",
+        "x=0",
+        "--rMin",
+        "0",
+        "--rMax",
+        "1",
+        "-m",
+        "10000",
+        "-s",
+        "123456",
+        "--cminDefaultMinimizerStrategy",
+        "2",
+        "--cminFallbackAlgo",
+        "Minuit2,Simplex,1:0.1",
+        "--toysFrequentist",
+        "-n",
+        "_toy89_frequentist_snapshot"
+      ],
+      "exitcode": 0,
+      "tree_fit_b": {
+        "fit_status": 1.0,
+        "x": 0.0,
+        "xErr": 0.0,
+        "xLoErr": 0.0,
+        "xHiErr": 0.0,
+        "numbadnll": 0.0,
+        "nll_min": -705.2167369489325
+      },
+      "tree_fit_sb": {
+        "fit_status": 1.0,
+        "x": 1.2169404218218601e-08,
+        "xErr": 0.032886174255845974,
+        "xLoErr": 1.2169404218218601e-08,
+        "xHiErr": 0.9999999878305957,
+        "numbadnll": 0.0,
+        "nll_min": -705.2167369525461
+      },
+      "fit_b": {
+        "status": 1,
+        "covQual": 3,
+        "edm": 7.112293118441076e-07,
+        "history": [
+          [
+            "MINIMIZE",
+            1
+          ],
+          [
+            "HESSE",
+            1
+          ]
+        ]
+      },
+      "fit_s": {
+        "status": 1,
+        "covQual": 2,
+        "edm": 5.13492402380957e-07,
+        "history": [
+          [
+            "MINIMIZE",
+            1
+          ],
+          [
+            "HESSE",
+            1
+          ]
+        ]
+      }
+    }
+  }
+}

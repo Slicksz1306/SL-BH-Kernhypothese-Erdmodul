@@ -1,0 +1,93 @@
+test_bulk_velocity_suppresses_q (test_stage3_80_f8_substructure_scan.F8Tests.test_bulk_velocity_suppresses_q) ... ok
+
+test_compatibility_grid_shape (test_stage3_80_f8_substructure_scan.F8Tests.test_compatibility_grid_shape) ... ok
+
+test_epicycle_requirement (test_stage3_80_f8_substructure_scan.F8Tests.test_epicycle_requirement) ... ok
+
+test_f6_embryo_hill_volume_not_finished_earth (test_stage3_80_f8_substructure_scan.F8Tests.test_f6_embryo_hill_volume_not_finished_earth) ... ok
+
+test_f6_q_requirement_regression_1e11 (test_stage3_80_f8_substructure_scan.F8Tests.test_f6_q_requirement_regression_1e11) ... ok
+
+test_plummer_density_scales_with_mass (test_stage3_80_f8_substructure_scan.F8Tests.test_plummer_density_scales_with_mass) ... ok
+
+test_required_mu_roundtrip (test_stage3_80_f8_substructure_scan.F8Tests.test_required_mu_roundtrip) ... ok
+
+test_stream_expands_and_dilutes (test_stage3_80_f8_substructure_scan.F8Tests.test_stream_expands_and_dilutes) ... ok
+
+test_torus_bulk_velocity_reduces_eligible_fraction (test_stage3_80_f8_substructure_scan.F8Tests.test_torus_bulk_velocity_reduces_eligible_fraction) ... ok
+
+test_torus_thin_limit (test_stage3_80_f8_substructure_scan.F8Tests.test_torus_thin_limit) ... ok
+
+test_virial_q_decreases_as_m_minus_half (test_stage3_80_f8_substructure_scan.F8Tests.test_virial_q_decreases_as_m_minus_half) ... ok
+
+test_virial_sigma_squared_scales_with_mass (test_stage3_80_f8_substructure_scan.F8Tests.test_virial_sigma_squared_scales_with_mass) ... ok
+
+test_01_f12_poisson (test_stage3_94_multi_gate_closure.TestStage394.test_01_f12_poisson) ... ok
+
+test_02_f12_amp_proxy (test_stage3_94_multi_gate_closure.TestStage394.test_02_f12_amp_proxy) ... ok
+
+test_03_f12_power_proxy (test_stage3_94_multi_gate_closure.TestStage394.test_03_f12_power_proxy) ... ok
+
+test_04_f12_ng_proxy (test_stage3_94_multi_gate_closure.TestStage394.test_04_f12_ng_proxy) ... ok
+
+test_05_a34_alpha (test_stage3_94_multi_gate_closure.TestStage394.test_05_a34_alpha) ... ok
+
+test_06_a34_dimensionless_depth (test_stage3_94_multi_gate_closure.TestStage394.test_06_a34_dimensionless_depth) ... ok
+
+test_07_a34_boundaries (test_stage3_94_multi_gate_closure.TestStage394.test_07_a34_boundaries) ... ok
+
+test_08_a34_rate_scaling (test_stage3_94_multi_gate_closure.TestStage394.test_08_a34_rate_scaling) ... ok
+
+test_09_a34_ode_residual (test_stage3_94_multi_gate_closure.TestStage394.test_09_a34_ode_residual) ... ok
+
+test_10_a34_flux_is_conserved (test_stage3_94_multi_gate_closure.TestStage394.test_10_a34_flux_is_conserved) ... ok
+
+test_11_a34_inner_profile_has_no_exponential_overshoot (test_stage3_94_multi_gate_closure.TestStage394.test_11_a34_inner_profile_has_no_exponential_overshoot) ... ok
+
+test_12_h0_shell_density (test_stage3_94_multi_gate_closure.TestStage394.test_12_h0_shell_density) ... ok
+
+test_13_h0_mass_compensation (test_stage3_94_multi_gate_closure.TestStage394.test_13_h0_mass_compensation) ... ok
+
+test_14_full_50_point_sweep (test_stage3_94_multi_gate_closure.TestStage394.test_14_full_50_point_sweep) ... ok
+
+test_01_capture_factor_zero_limit_and_extremes (test_stage3_95a_a35_diagnostic_charge_theorem.TestStage395ADiagnosticChargeTheorem.test_01_capture_factor_zero_limit_and_extremes) ... ok
+
+test_02_analytic_capture_factor_derivative_is_positive (test_stage3_95a_a35_diagnostic_charge_theorem.TestStage395ADiagnosticChargeTheorem.test_02_analytic_capture_factor_derivative_is_positive) ... ok
+
+test_03_analytic_derivative_matches_independent_finite_difference (test_stage3_95a_a35_diagnostic_charge_theorem.TestStage395ADiagnosticChargeTheorem.test_03_analytic_derivative_matches_independent_finite_difference) ... ok
+
+test_04_default_dimensionless_depths_and_charge_response (test_stage3_95a_a35_diagnostic_charge_theorem.TestStage395ADiagnosticChargeTheorem.test_04_default_dimensionless_depths_and_charge_response) ... ok
+
+test_05_gravity_cancellation_and_matching_radius_are_diagnostics (test_stage3_95a_a35_diagnostic_charge_theorem.TestStage395ADiagnosticChargeTheorem.test_05_gravity_cancellation_and_matching_radius_are_diagnostics) ... ok
+
+test_06_charge_drift_is_strictly_decreasing_in_toy_model (test_stage3_95a_a35_diagnostic_charge_theorem.TestStage395ADiagnosticChargeTheorem.test_06_charge_drift_is_strictly_decreasing_in_toy_model) ... ok
+
+test_07_continuous_root_regression_exposes_transport_sensitivity (test_stage3_95a_a35_diagnostic_charge_theorem.TestStage395ADiagnosticChargeTheorem.test_07_continuous_root_regression_exposes_transport_sensitivity) ... ok
+
+test_08_neutral_root_requires_a_specific_toy_diffusion_ratio (test_stage3_95a_a35_diagnostic_charge_theorem.TestStage395ADiagnosticChargeTheorem.test_08_neutral_root_requires_a_specific_toy_diffusion_ratio) ... ok
+
+test_09_three_axis_scan_finds_only_stable_toy_roots (test_stage3_95a_a35_diagnostic_charge_theorem.TestStage395ADiagnosticChargeTheorem.test_09_three_axis_scan_finds_only_stable_toy_roots) ... ok
+
+test_10_discrete_generator_has_expected_jumps_and_conserves_probability (test_stage3_95a_a35_diagnostic_charge_theorem.TestStage395ADiagnosticChargeTheorem.test_10_discrete_generator_has_expected_jumps_and_conserves_probability) ... ok
+
+test_11_stationary_discrete_charge_distribution_closes_master_equation (test_stage3_95a_a35_diagnostic_charge_theorem.TestStage395ADiagnosticChargeTheorem.test_11_stationary_discrete_charge_distribution_closes_master_equation) ... ok
+
+test_12_discrete_charge_requires_integer_consistent_ion_state (test_stage3_95a_a35_diagnostic_charge_theorem.TestStage395ADiagnosticChargeTheorem.test_12_discrete_charge_requires_integer_consistent_ion_state) ... ok
+
+test_13_analytic_critical_diffusion_ratio_matches_rate_balance (test_stage3_95a_a35_diagnostic_charge_theorem.TestStage395ADiagnosticChargeTheorem.test_13_analytic_critical_diffusion_ratio_matches_rate_balance) ... ok
+
+test_14_stationary_first_and_second_jump_moments_close (test_stage3_95a_a35_diagnostic_charge_theorem.TestStage395ADiagnosticChargeTheorem.test_14_stationary_first_and_second_jump_moments_close) ... ok
+
+test_15_discrete_distribution_converges_with_state_truncation (test_stage3_95a_a35_diagnostic_charge_theorem.TestStage395ADiagnosticChargeTheorem.test_15_discrete_distribution_converges_with_state_truncation) ... ok
+
+test_16_kramers_moyal_variance_crosschecks_discrete_solution (test_stage3_95a_a35_diagnostic_charge_theorem.TestStage395ADiagnosticChargeTheorem.test_16_kramers_moyal_variance_crosschecks_discrete_solution) ... ok
+
+
+
+----------------------------------------------------------------------
+
+Ran 42 tests in 1.225s
+
+
+
+OK

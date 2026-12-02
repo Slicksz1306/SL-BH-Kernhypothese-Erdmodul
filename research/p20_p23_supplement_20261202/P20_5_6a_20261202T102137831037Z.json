@@ -1,0 +1,28 @@
+{
+  "status": "RUNNING",
+  "inputs": {
+    "eft": [
+      "P20_5_2_full_20261202T100232305236Z.json",
+      "e5c6c518f578a1907257e9920dfc82254112acff5928c628005c3e5ff2af2c82"
+    ],
+    "ckm": [
+      "P20_5_3b_20261202T100825174533Z.json",
+      "6f8bdbb2b10fb1eebcc1841350546818df321032a8c8cb2056e2639a45b3c5ab"
+    ],
+    "had": [
+      "P20_5_4_20261202T101206960499Z.json",
+      "a2fbbdeca7072328de1d9db894552714951ce843c525278ca70fa48c916e1507"
+    ],
+    "like": [
+      "P20_5_5_20261202T101524673297Z.json",
+      "0422a1ff94d66cb86b50638bd6ab8fa92450741d237644dd08756e151e868f3e"
+    ]
+  },
+  "script_sha256": "15a5bff00e5d5059487d34950492d28229805b61603d036732c465c5a04cee69",
+  "scope": "conditional fixed SM covariance Gaussian objective; full P13 current product with complex g_bd,g_bs varied, other couplings fixed; native hadronic and CKM central, external Fhat scale sensitivity; principal phase branch; no full CKM covariance, no official confidence limits; not SL matching",
+  "domain": "abs(g_bd),abs(g_bs)<=1; full independent disks",
+  "seed": 20506,
+  "profile_threshold_diagnostic": 3.841459,
+  "profile_grid_step": 0.025,
+  "masses": {}
+}

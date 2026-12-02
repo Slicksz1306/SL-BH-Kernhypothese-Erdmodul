@@ -1,0 +1,7 @@
+{
+  "original_P16_report_sha256": "0bf5609a26730eced4522872dc74535fa21f8ac2fa3e08b1d9c78504be2337c3",
+  "original_P16_solver_sha256": "05a2751080854ce6743b61c574fa525d3eaff9bf5740a88b726e6a455123b54b",
+  "audit_report_sha256": "07045331240d960a2fc55d857ed778bef9100671ea867f7b4bcfa17de3156ce7",
+  "waveform_sha256": "b967d040097ee2b72b74ad8b0ece6465f37263b14ad0a0240dad3f6730d6950a",
+  "scope": "Compensated initial sum; shifted state; scaled absolute tolerance. Floating input products still limited by binary64. No physical closure."
+}

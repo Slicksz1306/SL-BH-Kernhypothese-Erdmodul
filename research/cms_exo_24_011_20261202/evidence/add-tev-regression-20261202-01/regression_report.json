@@ -1,0 +1,65 @@
+{
+  "status": "TECHNICAL_PASS",
+  "scope": "corrected observed TEV statistic regression, no toy CLs or official reproduction",
+  "tolerance_absolute": 0.05,
+  "points": {
+    "13000_restored": {
+      "workspace_sha256": "bb4755a7b48ff5fa1316cc6b9fe97adb0c12339adf66151ac28a8b0535942654",
+      "reference_q": 4.188185095787048,
+      "original_tev": 1.4698431595201384,
+      "original_lhc": 5.946917970767393,
+      "corrected_tev": 4.188193569891155,
+      "output_sha256": "1fde22c0cab4154285d80518037f4df50a75e15149b12ce0f09f9c1319389282",
+      "valid_output": true,
+      "residual": 8.474104106426239e-06,
+      "consistent": true
+    },
+    "14000_restored": {
+      "workspace_sha256": "6727389ee9fc987c54e5e0e50cecc21ddb922a0f726eccfeaf94f608af8f5abf",
+      "reference_q": 1.375925898551941,
+      "original_tev": -0.3029334108874622,
+      "original_lhc": 2.9023169774409006,
+      "corrected_tev": 1.375930866226554,
+      "output_sha256": "5af41e0c17fbd4b91a504ffd88edd79c24b4eef6449a61a2e3e7e28f88d98bec",
+      "valid_output": true,
+      "residual": 4.967674612998962e-06,
+      "consistent": true
+    },
+    "15000_restored": {
+      "workspace_sha256": "698eb8e10384c485dc0e548eebe1f990f6b974b69897e1b3b415b688fdcb3df8",
+      "reference_q": 1.5444963574409485,
+      "original_tev": -0.34385446465345737,
+      "original_lhc": 2.512957342060451,
+      "corrected_tev": 1.5445030834525824,
+      "output_sha256": "67e26f1604f86747f16e87eb233501dfc566fc408f10e994a918d025280985dc",
+      "valid_output": true,
+      "residual": 6.726011633872986e-06,
+      "consistent": true
+    },
+    "14000_selected": {
+      "workspace_sha256": "b07bdb2d00f45f8f460f79defce1f8a2d89f356ae6b765167c16a80f35cc8b84",
+      "reference_q": 2.607285737991333,
+      "original_tev": 0.7508388315938408,
+      "original_lhc": 3.244126968469544,
+      "corrected_tev": 2.6072928067296743,
+      "output_sha256": "5edfe655934f6b519333feaca11430065cb33f47599ea748962a57a6e533731e",
+      "valid_output": true,
+      "residual": 7.068738341331482e-06,
+      "consistent": true
+    },
+    "14000_baseline": {
+      "workspace_sha256": "602554a2a009c71da791c42a9effc313f4cc09debd92c7dc3d330ac47209f6dd",
+      "reference_q": 3.7456822991371155,
+      "original_tev": 1.2589602989154915,
+      "original_lhc": 4.313563764181604,
+      "corrected_tev": 3.745695646852255,
+      "output_sha256": "4899345ebbc9fb02faea7e963fa160e10433ce127ee618266b5a0fc20973b33a",
+      "valid_output": true,
+      "residual": 1.3347715139389038e-05,
+      "consistent": true
+    }
+  },
+  "scientific_status": "PARTIAL",
+  "toy_cl_s": "NOT_RUN",
+  "per_fit_minimizer_gate": "NOT_VALIDATED"
+}

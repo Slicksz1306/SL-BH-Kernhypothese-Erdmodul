@@ -1,0 +1,177 @@
+{
+  "status": "CONDITIONAL_REFERENCE_COMPLETE",
+  "physical_status": "UNDEFINED",
+  "prior_report_sha256": "2b1f80d6539cfe135df8f6fbdc39dc6c19470fee6dec9957f07129168eb2dbd3",
+  "capture_cases": 84,
+  "capture_guard_pass": 72,
+  "capture_examples_1zm": [
+    {
+      "v_m_s": 1,
+      "r_p_max_m": 1.2584980916947437e-16,
+      "r_p_min_guard_m": 1.0000000000000001e-19,
+      "b_max_m": 1.5040489867965374e-10,
+      "focus_parameter": 1.400267972267528e-12,
+      "homogeneous_tidal_ratio": 1.3852497648631295e-31,
+      "weak_field_capture_annulus_m2": 7.101148730960534e-20,
+      "status": "REFERENCE_ONLY",
+      "physical_merger_cross_section_m2": null
+    },
+    {
+      "v_m_s": 100,
+      "r_p_max_m": 9.057230460919972e-18,
+      "r_p_min_guard_m": 1.0000000000000001e-19,
+      "b_max_m": 4.034905893788937e-13,
+      "focus_parameter": 1.0077527980033144e-09,
+      "homogeneous_tidal_ratio": 2.6744985769759167e-39,
+      "weak_field_capture_annulus_m2": 5.0581886503794795e-25,
+      "status": "REFERENCE_ONLY",
+      "physical_merger_cross_section_m2": null
+    },
+    {
+      "v_m_s": 1000.0,
+      "r_p_max_m": 2.4297794074389463e-18,
+      "r_p_min_guard_m": 1.0000000000000001e-19,
+      "b_max_m": 2.089869304594414e-14,
+      "focus_parameter": 2.703494193884871e-08,
+      "homogeneous_tidal_ratio": 3.716203794957159e-43,
+      "weak_field_capture_annulus_m2": 1.3156370116699917e-27,
+      "status": "REFERENCE_ONLY",
+      "physical_merger_cross_section_m2": null
+    },
+    {
+      "v_m_s": 10000.0,
+      "r_p_max_m": 6.518358999793725e-19,
+      "r_p_min_guard_m": 1.0000000000000001e-19,
+      "b_max_m": 1.0824427035534543e-15,
+      "focus_parameter": 7.252652506498096e-07,
+      "homogeneous_tidal_ratio": 5.163651133327404e-47,
+      "weak_field_capture_annulus_m2": 3.1162436474122307e-30,
+      "status": "REFERENCE_ONLY",
+      "physical_merger_cross_section_m2": null
+    },
+    {
+      "v_m_s": 1000000.0,
+      "r_p_max_m": 4.691169583629664e-20,
+      "r_p_min_guard_m": 1.0000000000000001e-19,
+      "b_max_m": 2.9042428656098716e-18,
+      "focus_parameter": 0.0005219630100182576,
+      "homogeneous_tidal_ratio": 9.973347108402881e-55,
+      "weak_field_capture_annulus_m2": null,
+      "status": "NO_CONTROLLED_ANNULUS",
+      "physical_merger_cross_section_m2": null
+    }
+  ],
+  "circular_examples_1zm": [
+    {
+      "duration_s": 2.605708896786189e-19,
+      "a_initial_m": 1e-18,
+      "a_final_m": 1.0000000000000001e-19,
+      "homogeneous_tidal_ratio": 4.0713847051981755e-56,
+      "local_tidal_guard": true,
+      "physical_merger_time_s": null
+    },
+    {
+      "duration_s": 2.605969493735563e-07,
+      "a_initial_m": 1e-15,
+      "a_final_m": 1.0000000000000001e-19,
+      "homogeneous_tidal_ratio": 4.0713847051981755e-47,
+      "local_tidal_guard": true,
+      "physical_merger_time_s": null
+    },
+    {
+      "duration_s": 260596.94937355618,
+      "a_initial_m": 1e-12,
+      "a_final_m": 1.0000000000000001e-19,
+      "homogeneous_tidal_ratio": 4.071384705198174e-38,
+      "local_tidal_guard": true,
+      "physical_merger_time_s": null
+    },
+    {
+      "duration_s": 2.6059694937355632e+17,
+      "a_initial_m": 1e-09,
+      "a_final_m": 1.0000000000000001e-19,
+      "homogeneous_tidal_ratio": 4.0713847051981753e-29,
+      "local_tidal_guard": true,
+      "physical_merger_time_s": null
+    },
+    {
+      "duration_s": 2.6059694937355617e+29,
+      "a_initial_m": 1e-06,
+      "a_final_m": 1.0000000000000001e-19,
+      "homogeneous_tidal_ratio": 4.071384705198174e-20,
+      "local_tidal_guard": true,
+      "physical_merger_time_s": null
+    },
+    {
+      "duration_s": 2.605969493735562e+41,
+      "a_initial_m": 0.001,
+      "a_final_m": 1.0000000000000001e-19,
+      "homogeneous_tidal_ratio": 4.0713847051981754e-11,
+      "local_tidal_guard": true,
+      "physical_merger_time_s": null
+    }
+  ],
+  "Hplus_constant_f_BB_half_mass_time_s": 22.46453434777019,
+  "H0_vacuum_no_other_flux_mass_at_earth_age_kg": 673295.4607500545,
+  "Hplus_vacuum_mass_at_earth_age_kg": null,
+  "circular_initial_separation_equal_initial_Hplus_half_time_m": 9.635672337994983e-14,
+  "crossing_time_caveat": "Fixed-mass inspiral versus separate constant-f BB time is a timescale diagnostic, not coupled evolution.",
+  "recoil_examples": [
+    {
+      "rest_mass_final_kg": 1281954.5572681036,
+      "E_rad_J": 5.80922670882339e+21,
+      "E_final_J": 1.1521632972499723e+23,
+      "recoil_m_s": 0.0,
+      "remnant_momentum_kg_m_s": 0.0,
+      "energy_relative_residual": 0.0,
+      "radiation_momentum_compatible": true,
+      "angular_momentum_closure": null
+    },
+    {
+      "rest_mass_final_kg": 1281954.5508583307,
+      "E_rad_J": 5.80922670882339e+21,
+      "E_final_J": 1.1521632972499723e+23,
+      "recoil_m_s": 29979.2458,
+      "remnant_momentum_kg_m_s": 38432030776.77065,
+      "energy_relative_residual": 0.0,
+      "radiation_momentum_compatible": true,
+      "angular_momentum_closure": null
+    },
+    {
+      "rest_mass_final_kg": 1281953.9162906646,
+      "E_rad_J": 5.80922670882339e+21,
+      "E_final_J": 1.1521632972499723e+23,
+      "recoil_m_s": 299792.458,
+      "remnant_momentum_kg_m_s": 384320307767.70654,
+      "energy_relative_residual": 0.0,
+      "radiation_momentum_compatible": true,
+      "angular_momentum_closure": null
+    },
+    {
+      "rest_mass_final_kg": 1281890.4579377167,
+      "E_rad_J": 5.80922670882339e+21,
+      "E_final_J": 1.1521632972499723e+23,
+      "recoil_m_s": 2997924.58,
+      "remnant_momentum_kg_m_s": 3843203077677.0654,
+      "energy_relative_residual": 0.0,
+      "radiation_momentum_compatible": true,
+      "angular_momentum_closure": null
+    },
+    {
+      "rest_mass_final_kg": 1280351.1112906525,
+      "E_rad_J": 5.80922670882339e+21,
+      "E_final_J": 1.1521632972499723e+23,
+      "recoil_m_s": 14989622.9,
+      "remnant_momentum_kg_m_s": 19216015388385.33,
+      "energy_relative_residual": 0.0,
+      "radiation_momentum_compatible": true,
+      "angular_momentum_closure": null
+    }
+  ],
+  "population_merger_rate": "UNDEFINED",
+  "material_capture": "UNDEFINED",
+  "spin_evolution": "UNDEFINED",
+  "repeated_mergers": "UNDEFINED: missing binary population, spin vectors, orbital angular momentum, remnant map and transport",
+  "long_term_coupled_evolution": "UNDEFINED",
+  "conditional_heat_budget_W": 47000000000000.0
+}

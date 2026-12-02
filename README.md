@@ -487,3 +487,11 @@ python -m unittest -v test_stage3_80_f8_substructure_scan.py
 ## Zitierform
 
 Daniel Marcel Schlicksupp (2026), *SL/BH-Kernhypothese Erdmodul V1.5*, theoretischer Forschungsentwurf; numerischer Rechenstand bis Stage 3.95A, Daten-Gate bis Stage 3.95B und Architektur-Spezifikationsstand bis Stage 3.95C, Rheinland-Pfalz, Deutschland.
+
+
+## Research checkpoint 2026-12-02 (P20.6-P23)
+
+- [Canonical research checkpoint and reproduction instructions](research/p20_6_p23_20261202/README.md)
+- [Supplementary historical files and existing data index](research/p20_p23_supplement_20261202/README.md)
+
+Technical regression PASS; scientific status PARTIAL. No direct detection of a central black hole.

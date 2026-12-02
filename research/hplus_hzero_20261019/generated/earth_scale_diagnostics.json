@@ -1,0 +1,19 @@
+{
+  "status": "PROJECT_PREM_PROXY_AND_IDEAL_FE56_SCALE_ONLY",
+  "rho_kg_m3": 13088.5,
+  "c_eff_m_s": 10435.5,
+  "T_illustrative_K": 6000.0,
+  "interion_spacing_m": 1.9224235702520139e-10,
+  "rB_m": 6.128852913478212e-08,
+  "rs_m": 1.4852320538237332e-16,
+  "ion_reduced_deBroglie_m": 6.937127947492539e-13,
+  "classical_ion_bcrit_m": 5.447355023430551e-11,
+  "mean_free_path_m": null,
+  "Knudsen_number": null,
+  "physical_capture_rate": null,
+  "mass_rB_equals_spacing_kg": 313667760.8993248,
+  "mass_rs_equals_1fm_kg": 673295460750.0546,
+  "mass_temperature_6000K_kg": 2.0448344509900284e+19,
+  "13p6_TeV_mass_kg": 2.4244202134139407e-23,
+  "13p6_TeV_mass_over_planck": 1.1139413516083198e-15
+}

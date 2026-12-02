@@ -1,0 +1,256 @@
+{
+  "status": "TECHNICAL_PASS",
+  "scientific_status": "PARTIAL",
+  "parent": "P20_6c_20261202T123520990607Z.json",
+  "parent_sha256": "d2909432b636130444b62eb1e88c30f57a81fd8185edf8ec499b231357ad73a7",
+  "script_sha256": "16546a5c8ac58e9f8c4ce4f8e893914bd05651c9957f65fa4fb3d251d3ad188b",
+  "source_file_sha256": "faf0e3c1a86788a0846f5bf382c30b137fbacc780705c594901eabc1b5ae19e4",
+  "run_sector_source": "def run_sector(sector, C_in, eta_s, f, p_in, p_out, qed_order=1, qcd_order=1):\n    r\"\"\"Solve the WET RGE for a specific sector.\n\n    Parameters:\n\n    - sector: sector of interest\n    - C_in: dictionary of Wilson coefficients\n    - eta_s: ratio of $\\alpha_s$ at input and output scale\n    - f: number of active quark flavours\n    - p_in: running parameters at the input scale\n    - p_out: running parameters at the output scale\n    \"\"\"\n    Cdictout = OrderedDict()\n    classname = sectors[sector]\n    keylist = coeffs[sector]\n    if sector == 'dF=0':\n        perm_keys = get_permissible_wcs('dF0', f)\n    else:\n        perm_keys = get_permissible_wcs(sector, f)\n    if perm_keys != 'all':\n        # remove disallowed keys if necessary\n        keylist = np.asarray(keylist)[perm_keys]\n    C_input = np.array([C_in.get(key, 0) for key in keylist])\n    if np.count_nonzero(C_input) == 0 or classname == 'inv':\n        # nothing to do for SM-like WCs or RG invariant operators\n        C_result = C_input\n    else:\n        C_scaled = np.asarray([C_input[i] * scale_C(key, p_in) for i, key in enumerate(keylist)])\n        if qcd_order == 0:\n            Us = np.eye(len(C_scaled))\n        elif qcd_order == 1:\n            Us = getUs(classname, eta_s, f, **p_in)\n        if qed_order == 0:\n            Ue = np.zeros(C_scaled.shape)\n        elif qed_order == 1:\n            if qcd_order == 0:\n                Ue = getUe(classname, 1, f, **p_in)\n            else:\n                Ue = getUe(classname, eta_s, f, **p_in)\n        C_out = (Us + Ue) @ C_scaled\n        C_result = [C_out[i] / scale_C(key, p_out) for i, key in enumerate(keylist)]\n    for j in range(len(C_result)):\n        Cdictout[keylist[j]] = C_result[j]\n    return Cdictout\n",
+  "getUe_source": "@lru_cache(maxsize=32)\ndef getUe(classname, eta_s, f, alpha_s, alpha_e, m_u, m_d, m_s, m_c, m_b, m_e, m_mu, m_tau):\n    \"\"\"Get the QCD evolution matrix.\"\"\"\n    args = f, m_u, m_d, m_s, m_c, m_b, m_e, m_mu, m_tau\n    A = getattr(adm, 'adm_e_' + classname)(*args)\n    perm_keys = get_permissible_wcs(classname, f)\n    if perm_keys != 'all':\n        # remove disallowed rows & columns if necessary\n        A = A[perm_keys][:, perm_keys]\n    w, v = admeig(classname, *args)\n    b0s = 11 - 2 * f / 3\n    a = w / (2 * b0s)\n    K = np.linalg.inv(v) @ A.T @ v\n    for i in range(K.shape[0]):\n        for j in range(K.shape[1]):\n            if a[i] - a[j] != 1:\n                K[i, j] *= (eta_s**(a[j] + 1) - eta_s**a[i]) / (a[i] - a[j] - 1)\n            else:\n                K[i, j] *= eta_s**a[i] * log(1 / eta_s)\n    return -alpha_e / (2 * b0s * alpha_s) * v @ K @ np.linalg.inv(v)\n",
+  "observables": [
+    "DeltaM_d_ps",
+    "DeltaM_s_ps",
+    "S_psiK",
+    "phi_s_rad",
+    "eps_K",
+    "x_D",
+    "x12Im_D",
+    "BR(Bs->mumu)",
+    "BR(B0->mumu)",
+    "BR(B+->Knunu)"
+  ],
+  "results": {
+    "native": {
+      "qed_only_max_abs_diffs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ordered_stages": [
+        "0000",
+        "1000",
+        "1100",
+        "1110",
+        "1111"
+      ],
+      "ordered_deltas": {
+        "SMEFT_run": [
+          -0.003985280476830444,
+          -0.5910276277805444,
+          0.0181997535011984,
+          0.007350596660257752,
+          6.985795333760807e-08,
+          1.044870011730585e-05,
+          8.283958717048134e-06,
+          -1.1583660152137378e-12,
+          2.1677964114271238e-14,
+          -4.1539808046493564e-10
+        ],
+        "EW_one_loop": [
+          -0.00010256751710446821,
+          -0.015566500568798602,
+          0.00048052730083025796,
+          0.00020069961882605847,
+          7.912204855187177e-08,
+          2.7787004892561654e-07,
+          2.2009043711283046e-07,
+          -3.2289643488169925e-14,
+          6.192804746395876e-16,
+          -4.903209946960645e-12
+        ],
+        "WET_QCD": [
+          -0.0016852866845181724,
+          -0.264869264310029,
+          0.00811433617395907,
+          0.0034629225395705066,
+          2.2087616703713765e-07,
+          1.2790060994333219e-05,
+          1.0127996323219571e-05,
+          -1.7673826675991565e-16,
+          3.2166382745796583e-18,
+          0.0
+        ],
+        "WET_QED": [
+          -2.4578060933366785e-05,
+          -0.003939778412227923,
+          0.00012045286244355413,
+          5.230991213268227e-05,
+          1.1484493182833955e-09,
+          6.484701638134922e-07,
+          5.13368396240095e-07,
+          -4.835995287960391e-14,
+          9.085380929897536e-16,
+          0.0
+        ]
+      },
+      "full_minus_no_qed": [
+        -2.4578060933366785e-05,
+        -0.003939778412227923,
+        0.00012045286244355413,
+        5.230991213268227e-05,
+        1.1484493182833955e-09,
+        6.484701638134922e-07,
+        5.13368396240095e-07,
+        -4.835995287960391e-14,
+        9.085380929897536e-16,
+        0.0
+      ]
+    },
+    "FLAG_2plus1": {
+      "qed_only_max_abs_diffs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ordered_stages": [
+        "0000",
+        "1000",
+        "1100",
+        "1110",
+        "1111"
+      ],
+      "ordered_deltas": {
+        "SMEFT_run": [
+          0.012425963407301566,
+          0.27149249236124007,
+          0.02104068246925206,
+          0.00912020374862399,
+          -2.882192022242349e-06,
+          -9.97919946766311e-07,
+          7.847237727287672e-06,
+          1.367897020172129e-13,
+          -8.443162825690371e-15,
+          2.206044469905147e-11
+        ],
+        "EW_one_loop": [
+          0.00033405269482211786,
+          0.007205827773397289,
+          0.0005353124810336674,
+          0.00023707057959021505,
+          9.413874590188248e-08,
+          -3.1526621395959464e-08,
+          2.1405270074895176e-07,
+          1.1210643044103612e-14,
+          -6.849730212341264e-16,
+          5.235028997787e-12
+        ],
+        "WET_QCD": [
+          0.005715060527299198,
+          0.12229602681592766,
+          0.008911607014705503,
+          0.0039980768414716455,
+          2.513195476664797e-07,
+          -1.447675192630879e-06,
+          9.850155027824056e-06,
+          3.0264799879667696e-17,
+          -1.808634920066473e-18,
+          0.0
+        ],
+        "WET_QED": [
+          8.564433183044784e-05,
+          0.0018219688245295629,
+          0.00013024931754324065,
+          5.907803610196577e-05,
+          5.422879458634108e-09,
+          -7.321834481939515e-08,
+          4.99285167508039e-07,
+          8.179129564088554e-15,
+          -5.043419424356067e-16,
+          0.0
+        ]
+      },
+      "full_minus_no_qed": [
+        8.564433183044784e-05,
+        0.0018219688245295629,
+        0.00013024931754324065,
+        5.907803610196577e-05,
+        5.422879458634108e-09,
+        -7.321834481939515e-08,
+        4.99285167508039e-07,
+        8.179129564088554e-15,
+        -5.043419424356067e-16,
+        0.0
+      ]
+    },
+    "FLAG_2plus1plus1": {
+      "qed_only_max_abs_diffs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ordered_stages": [
+        "0000",
+        "1000",
+        "1100",
+        "1110",
+        "1111"
+      ],
+      "ordered_deltas": {
+        "SMEFT_run": [
+          -0.014009211056284276,
+          -0.6875923303581502,
+          0.01663482194236887,
+          0.00717065086563573,
+          -3.4955991022383656e-07,
+          1.480141946128043e-05,
+          6.710311915909702e-06,
+          -1.2804000762709567e-12,
+          3.1432712314588707e-14,
+          -4.700676769319844e-10
+        ],
+        "EW_one_loop": [
+          -0.0003689150415366882,
+          -0.01811324972597106,
+          0.00044785581361972415,
+          0.00019682411762769747,
+          1.6864261780254707e-07,
+          3.9433963287946114e-07,
+          1.7716391577831173e-07,
+          -3.2795708532090504e-14,
+          8.235118594180844e-16,
+          -3.5824920317746112e-12
+        ],
+        "WET_QCD": [
+          -0.006200199008504104,
+          -0.3082124201744918,
+          0.007641282521555937,
+          0.0034044783643203957,
+          2.0169865031752394e-07,
+          1.8148546370972286e-05,
+          8.152628186529568e-06,
+          -1.9156785200751578e-16,
+          4.569757781859644e-18,
+          0.0
+        ],
+        "WET_QED": [
+          -9.181743746766724e-05,
+          -0.004584800345615037,
+          0.00011449044487221727,
+          5.1552500108152655e-05,
+          1.4898629307254913e-09,
+          9.200216213875803e-07,
+          4.132408333176144e-07,
+          -5.245617855172874e-14,
+          1.291655072324054e-15,
+          0.0
+        ]
+      },
+      "full_minus_no_qed": [
+        -9.181743746766724e-05,
+        -0.004584800345615037,
+        0.00011449044487221727,
+        5.1552500108152655e-05,
+        1.4898629307254913e-09,
+        9.200216213875803e-07,
+        4.132408333176144e-07,
+        -5.245617855172874e-14,
+        1.291655072324054e-15,
+        0.0
+      ]
+    }
+  },
+  "interpretation": "For this installed implementation qcd_order=0 sends eta_s=1 to getUe, making the QED evolution matrix zero. QED-only switch is not an independent pure-QED evolution. Ordered QED increment with QCD enabled is meaningful as a package diagnostic; Shapley values allocate interactions and are not unique physical contributions. No source modifications."
+}
