@@ -1,0 +1,45 @@
+test_H0 (test_matching_gr.Test.test_H0) ... ok
+
+test_Hplus (test_matching_gr.Test.test_Hplus) ... ok
+
+test_bounds (test_matching_gr.Test.test_bounds) ... ok
+
+test_domain (test_matching_gr.Test.test_domain) ... ok
+
+test_gravity_scaling (test_matching_gr.Test.test_gravity_scaling) ... ok
+
+test_inverse_temp (test_matching_gr.Test.test_inverse_temp) ... ok
+
+test_mass (test_matching_gr.Test.test_mass) ... ok
+
+test_mass_guard (test_matching_gr.Test.test_mass_guard) ... ok
+
+test_massless (test_matching_gr.Test.test_massless) ... ok
+
+test_monotonic (test_matching_gr.Test.test_monotonic) ... ok
+
+test_negative (test_matching_gr.Test.test_negative) ... ok
+
+test_no_SL (test_matching_gr.Test.test_no_SL) ... ok
+
+test_no_emission (test_matching_gr.Test.test_no_emission) ... ok
+
+test_no_matching (test_matching_gr.Test.test_no_matching) ... ok
+
+test_nonfinite (test_matching_gr.Test.test_nonfinite) ... ok
+
+test_polarization (test_matching_gr.Test.test_polarization) ... ok
+
+test_series (test_matching_gr.Test.test_series) ... ok
+
+test_temperature (test_matching_gr.Test.test_temperature) ... ok
+
+
+
+----------------------------------------------------------------------
+
+Ran 18 tests in 0.108s
+
+
+
+OK

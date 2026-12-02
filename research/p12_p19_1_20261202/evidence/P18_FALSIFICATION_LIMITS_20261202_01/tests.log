@@ -1,0 +1,25 @@
+test_age (test_decision.T.test_age) ... ok
+test_age_scale (test_decision.T.test_age_scale) ... ok
+test_bad_eta (test_decision.T.test_bad_eta) ... ok
+test_bad_mass (test_decision.T.test_bad_mass) ... ok
+test_boundary (test_decision.T.test_boundary) ... ok
+test_cls_above (test_decision.T.test_cls_above) ... ok
+test_cls_below (test_decision.T.test_cls_below) ... ok
+test_cls_overlap (test_decision.T.test_cls_overlap) ... ok
+test_cls_touch (test_decision.T.test_cls_touch) ... ok
+test_compensated_guard (test_decision.T.test_compensated_guard) ... ok
+test_eta_zero (test_decision.T.test_eta_zero) ... ok
+test_formation (test_decision.T.test_formation) ... ok
+test_h0 (test_decision.T.test_h0) ... ok
+test_heat (test_decision.T.test_heat) ... ok
+test_heat_boundary (test_decision.T.test_heat_boundary) ... ok
+test_heat_scale (test_decision.T.test_heat_scale) ... ok
+test_max_f (test_decision.T.test_max_f) ... ok
+test_max_f_zero (test_decision.T.test_max_f_zero) ... ok
+test_negative_density (test_decision.T.test_negative_density) ... ok
+test_outside_not_exclusion (test_decision.T.test_outside_not_exclusion) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.001s
+
+OK

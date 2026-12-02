@@ -1,0 +1,794 @@
+[
+  {
+    "a0_m": 1e-18,
+    "f": 1.0,
+    "H0": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 2.636882072131016e-19,
+      "a_m": 1.0000000000000003e-19,
+      "m1_kg": 746502.1647519747,
+      "m2_kg": 600088.7567481343,
+      "H_loss_J": 0.0,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 0.0,
+      "physical_merger": null
+    },
+    "Hplus": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 2.636882072131016e-19,
+      "a_m": 1.0000000000000003e-19,
+      "m1_kg": 746502.1647519747,
+      "m2_kg": 600088.7567481343,
+      "H_loss_J": 429.3296745453611,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 3.889279111383681e-25,
+      "physical_merger": null
+    }
+  },
+  {
+    "a0_m": 1e-18,
+    "f": 10.0,
+    "H0": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 2.636882072131016e-19,
+      "a_m": 1.0000000000000003e-19,
+      "m1_kg": 746502.1647519747,
+      "m2_kg": 600088.7567481343,
+      "H_loss_J": 0.0,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 0.0,
+      "physical_merger": null
+    },
+    "Hplus": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 2.636882072131016e-19,
+      "a_m": 1.0000000000000003e-19,
+      "m1_kg": 746502.1647519747,
+      "m2_kg": 600088.7567481343,
+      "H_loss_J": 4293.296745453611,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 3.88927911138368e-24,
+      "physical_merger": null
+    }
+  },
+  {
+    "a0_m": 1e-18,
+    "f": 100.0,
+    "H0": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 2.636882072131016e-19,
+      "a_m": 1.0000000000000003e-19,
+      "m1_kg": 746502.1647519747,
+      "m2_kg": 600088.7567481343,
+      "H_loss_J": 0.0,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 0.0,
+      "physical_merger": null
+    },
+    "Hplus": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 2.636882072131016e-19,
+      "a_m": 1.0000000000000003e-19,
+      "m1_kg": 746502.1647519747,
+      "m2_kg": 600088.7567481343,
+      "H_loss_J": 42932.96745453611,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 3.889279111383681e-23,
+      "physical_merger": null
+    }
+  },
+  {
+    "a0_m": 1e-15,
+    "f": 1.0,
+    "H0": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 2.637145786709686e-07,
+      "a_m": 1.0000000000000003e-19,
+      "m1_kg": 746502.1647519747,
+      "m2_kg": 600088.7567481343,
+      "H_loss_J": 0.0,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 0.0,
+      "physical_merger": null
+    },
+    "Hplus": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 2.637145819788952e-07,
+      "a_m": 9.999999964522157e-20,
+      "m1_kg": 746502.1628766416,
+      "m2_kg": 600088.7538460528,
+      "H_loss_J": 429372618877207.6,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 1.2298980448088142e-20,
+      "physical_merger": null
+    }
+  },
+  {
+    "a0_m": 1e-15,
+    "f": 10.0,
+    "H0": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 2.637145786709686e-07,
+      "a_m": 1.0000000000000003e-19,
+      "m1_kg": 746502.1647519747,
+      "m2_kg": 600088.7567481343,
+      "H_loss_J": 0.0,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 0.0,
+      "physical_merger": null
+    },
+    "Hplus": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 2.6371461175023886e-07,
+      "a_m": 9.999999645221479e-20,
+      "m1_kg": 746502.1459986403,
+      "m2_kg": 600088.7277273148,
+      "H_loss_J": 4293726825132137.5,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 1.2298980448088142e-19,
+      "physical_merger": null
+    }
+  },
+  {
+    "a0_m": 1e-15,
+    "f": 100.0,
+    "H0": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 2.637145786709686e-07,
+      "a_m": 1.0000000000000003e-19,
+      "m1_kg": 746502.1647519747,
+      "m2_kg": 600088.7567481343,
+      "H_loss_J": 0.0,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 0.0,
+      "physical_merger": null
+    },
+    "Hplus": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 2.6371490946428204e-07,
+      "a_m": 9.999996452209508e-20,
+      "m1_kg": 746501.9772183764,
+      "m2_kg": 600088.4665394854,
+      "H_loss_J": 4.293733188747448e+16,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 1.2298980448088143e-18,
+      "physical_merger": null
+    }
+  },
+  {
+    "a0_m": 1e-14,
+    "f": 1.0,
+    "H0": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 0.002637145786709685,
+      "a_m": 1.0000000000000003e-19,
+      "m1_kg": 746502.1647519747,
+      "m2_kg": 600088.7567481343,
+      "H_loss_J": 0.0,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 0.0,
+      "physical_merger": null
+    },
+    "Hplus": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 0.0026374766474836107,
+      "a_m": 9.999645163098086e-20,
+      "m1_kg": 746483.4085962842,
+      "m2_kg": 600059.7308887512,
+      "H_loss_J": 4.2944333497870167e+18,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 3.8892791113836814e-19,
+      "physical_merger": null
+    }
+  },
+  {
+    "a0_m": 1e-14,
+    "f": 10.0,
+    "H0": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 0.002637145786709685,
+      "a_m": 1.0000000000000003e-19,
+      "m1_kg": 746502.1647519747,
+      "m2_kg": 600088.7567481343,
+      "H_loss_J": 0.0,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 0.0,
+      "physical_merger": null
+    },
+    "Hplus": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 0.0026404605424009252,
+      "a_m": 9.996446359374572e-20,
+      "m1_kg": 746314.3484664724,
+      "m2_kg": 599798.0430131889,
+      "H_loss_J": 4.30081334058474e+19,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 3.8892791113836816e-18,
+      "physical_merger": null
+    }
+  },
+  {
+    "a0_m": 1e-14,
+    "f": 100.0,
+    "H0": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 0.002637145786709685,
+      "a_m": 1.0000000000000003e-19,
+      "m1_kg": 746502.1647519747,
+      "m2_kg": 600088.7567481343,
+      "H_loss_J": 0.0,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 0.0,
+      "physical_merger": null
+    },
+    "Hplus": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 0.0026709235924475966,
+      "a_m": 9.96392390343155e-20,
+      "m1_kg": 744597.9582465653,
+      "m2_kg": 597134.9888413198,
+      "H_loss_J": 4.366129661157206e+20,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 3.889279111383681e-17,
+      "physical_merger": null
+    }
+  },
+  {
+    "a0_m": 3e-14,
+    "f": 1.0,
+    "H0": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 0.2136088087234845,
+      "a_m": 1.0000000000000003e-19,
+      "m1_kg": 746502.1647519747,
+      "m2_kg": 600088.7567481343,
+      "H_loss_J": 0.0,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 0.0,
+      "physical_merger": null
+    },
+    "Hplus": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 0.21581608404817704,
+      "a_m": 9.970872219278912e-20,
+      "m1_kg": 744964.2824213143,
+      "m2_kg": 597704.3185705481,
+      "H_loss_J": 3.525205869452263e+20,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 2.0209287077198608e-18,
+      "physical_merger": null
+    }
+  },
+  {
+    "a0_m": 3e-14,
+    "f": 10.0,
+    "H0": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 0.2136088087234845,
+      "a_m": 1.0000000000000003e-19,
+      "m1_kg": 746502.1647519747,
+      "m2_kg": 600088.7567481343,
+      "H_loss_J": 0.0,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 0.0,
+      "physical_merger": null
+    },
+    "Hplus": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 0.23986543320280806,
+      "a_m": 9.66497987398645e-20,
+      "m1_kg": 729039.4856357103,
+      "m2_kg": 572437.9298434317,
+      "H_loss_J": 4.054599716731882e+21,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 2.0209287077198607e-17,
+      "physical_merger": null
+    }
+  },
+  {
+    "a0_m": 3e-14,
+    "f": 100.0,
+    "H0": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 0.2136088087234845,
+      "a_m": 1.0000000000000003e-19,
+      "m1_kg": 746502.1647519747,
+      "m2_kg": 600088.7567481343,
+      "H_loss_J": 0.0,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 0.0,
+      "physical_merger": null
+    },
+    "Hplus": {
+      "status": "HALF_MASS_STOP",
+      "t_s": 0.15904749411910096,
+      "a_m": 4.022558232863247e-14,
+      "m1_kg": 609941.767355267,
+      "m2_kg": 300044.37837406714,
+      "H_loss_J": 3.924008032852111e+22,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 2.0209287077198606e-16,
+      "physical_merger": null
+    }
+  },
+  {
+    "a0_m": 5e-14,
+    "f": 1.0,
+    "H0": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 1.6482161166935536,
+      "a_m": 1.0000000000000003e-19,
+      "m1_kg": 746502.1647519747,
+      "m2_kg": 600088.7567481343,
+      "H_loss_J": 0.0,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 0.0,
+      "physical_merger": null
+    },
+    "Hplus": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 1.7971637221148913,
+      "a_m": 9.751427451684119e-20,
+      "m1_kg": 733496.8751939428,
+      "m2_kg": 579621.4926165346,
+      "H_loss_J": 3.0083630974102515e+21,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 4.348346238261944e-18,
+      "physical_merger": null
+    }
+  },
+  {
+    "a0_m": 5e-14,
+    "f": 10.0,
+    "H0": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 1.6482161166935536,
+      "a_m": 1.0000000000000003e-19,
+      "m1_kg": 746502.1647519747,
+      "m2_kg": 600088.7567481343,
+      "H_loss_J": 0.0,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 0.0,
+      "physical_merger": null
+    },
+    "Hplus": {
+      "status": "HALF_MASS_STOP",
+      "t_s": 1.5904749411910095,
+      "a_m": 6.450340774657618e-14,
+      "m1_kg": 609941.767355267,
+      "m2_kg": 300044.37837406714,
+      "H_loss_J": 3.924008032852111e+22,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 4.3483462382619444e-17,
+      "physical_merger": null
+    }
+  },
+  {
+    "a0_m": 5e-14,
+    "f": 100.0,
+    "H0": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 1.6482161166935536,
+      "a_m": 1.0000000000000003e-19,
+      "m1_kg": 746502.1647519747,
+      "m2_kg": 600088.7567481343,
+      "H_loss_J": 0.0,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 0.0,
+      "physical_merger": null
+    },
+    "Hplus": {
+      "status": "HALF_MASS_STOP",
+      "t_s": 0.15904749411910096,
+      "a_m": 7.319566804981097e-14,
+      "m1_kg": 609941.767355267,
+      "m2_kg": 300044.37837406714,
+      "H_loss_J": 3.924008032852111e+22,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 4.348346238261944e-16,
+      "physical_merger": null
+    }
+  },
+  {
+    "a0_m": 7e-14,
+    "f": 1.0,
+    "H0": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 6.331787033889958,
+      "a_m": 1.0000000000000003e-19,
+      "m1_kg": 746502.1647519747,
+      "m2_kg": 600088.7567481343,
+      "H_loss_J": 0.0,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 0.0,
+      "physical_merger": null
+    },
+    "Hplus": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 11.203286258453687,
+      "a_m": 8.112599879030201e-20,
+      "m1_kg": 656394.0372330185,
+      "m2_kg": 436041.2974534764,
+      "H_loss_J": 2.284236498536304e+22,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 7.20304571562765e-18,
+      "physical_merger": null
+    }
+  },
+  {
+    "a0_m": 7e-14,
+    "f": 10.0,
+    "H0": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 6.331787033889958,
+      "a_m": 1.0000000000000003e-19,
+      "m1_kg": 746502.1647519747,
+      "m2_kg": 600088.7567481343,
+      "H_loss_J": 0.0,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 0.0,
+      "physical_merger": null
+    },
+    "Hplus": {
+      "status": "HALF_MASS_STOP",
+      "t_s": 1.5904749411910095,
+      "a_m": 1.0061271530267858e-13,
+      "m1_kg": 609941.767355267,
+      "m2_kg": 300044.37837406714,
+      "H_loss_J": 3.924008032852111e+22,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 7.20304571562765e-17,
+      "physical_merger": null
+    }
+  },
+  {
+    "a0_m": 7e-14,
+    "f": 100.0,
+    "H0": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 6.331787033889958,
+      "a_m": 1.0000000000000003e-19,
+      "m1_kg": 746502.1647519747,
+      "m2_kg": 600088.7567481343,
+      "H_loss_J": 0.0,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 0.0,
+      "physical_merger": null
+    },
+    "Hplus": {
+      "status": "HALF_MASS_STOP",
+      "t_s": 0.15904749411910096,
+      "a_m": 1.0329958887414612e-13,
+      "m1_kg": 609941.767355267,
+      "m2_kg": 300044.37837406714,
+      "H_loss_J": 3.924008032852111e+22,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 7.203045715627651e-16,
+      "physical_merger": null
+    }
+  },
+  {
+    "a0_m": 1e-13,
+    "f": 1.0,
+    "H0": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 26.371457867096858,
+      "a_m": 1.0000000000000003e-19,
+      "m1_kg": 746502.1647519747,
+      "m2_kg": 600088.7567481343,
+      "H_loss_J": 0.0,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 0.0,
+      "physical_merger": null
+    },
+    "Hplus": {
+      "status": "HALF_MASS_STOP",
+      "t_s": 15.904749411910096,
+      "a_m": 1.3706380586892747e-13,
+      "m1_kg": 609941.767355267,
+      "m2_kg": 300044.37837406714,
+      "H_loss_J": 3.924008032852111e+22,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 1.229898044808814e-17,
+      "physical_merger": null
+    }
+  },
+  {
+    "a0_m": 1e-13,
+    "f": 10.0,
+    "H0": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 26.371457867096858,
+      "a_m": 1.0000000000000003e-19,
+      "m1_kg": 746502.1647519747,
+      "m2_kg": 600088.7567481343,
+      "H_loss_J": 0.0,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 0.0,
+      "physical_merger": null
+    },
+    "Hplus": {
+      "status": "HALF_MASS_STOP",
+      "t_s": 1.5904749411910095,
+      "a_m": 1.4699285560210465e-13,
+      "m1_kg": 609941.767355267,
+      "m2_kg": 300044.37837406714,
+      "H_loss_J": 3.924008032852111e+22,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 1.229898044808814e-16,
+      "physical_merger": null
+    }
+  },
+  {
+    "a0_m": 1e-13,
+    "f": 100.0,
+    "H0": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 26.371457867096858,
+      "a_m": 1.0000000000000003e-19,
+      "m1_kg": 746502.1647519747,
+      "m2_kg": 600088.7567481343,
+      "H_loss_J": 0.0,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 0.0,
+      "physical_merger": null
+    },
+    "Hplus": {
+      "status": "HALF_MASS_STOP",
+      "t_s": 0.15904749411910096,
+      "a_m": 1.4788152019492183e-13,
+      "m1_kg": 609941.767355267,
+      "m2_kg": 300044.37837406714,
+      "H_loss_J": 3.924008032852111e+22,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 1.229898044808814e-15,
+      "physical_merger": null
+    }
+  },
+  {
+    "a0_m": 1e-12,
+    "f": 1.0,
+    "H0": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 263714.57867096853,
+      "a_m": 1.0000000000000003e-19,
+      "m1_kg": 746502.1647519747,
+      "m2_kg": 600088.7567481343,
+      "H_loss_J": 0.0,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 0.0,
+      "physical_merger": null
+    },
+    "Hplus": {
+      "status": "HALF_MASS_STOP",
+      "t_s": 15.904749411910096,
+      "a_m": 1.4797830063529714e-12,
+      "m1_kg": 609941.767355267,
+      "m2_kg": 300044.37837406714,
+      "H_loss_J": 3.924008032852111e+22,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 3.88927911138368e-16,
+      "physical_merger": null
+    }
+  },
+  {
+    "a0_m": 1e-12,
+    "f": 10.0,
+    "H0": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 263714.57867096853,
+      "a_m": 1.0000000000000003e-19,
+      "m1_kg": 746502.1647519747,
+      "m2_kg": 600088.7567481343,
+      "H_loss_J": 0.0,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 0.0,
+      "physical_merger": null
+    },
+    "Hplus": {
+      "status": "HALF_MASS_STOP",
+      "t_s": 1.5904749411910095,
+      "a_m": 1.4797917958689844e-12,
+      "m1_kg": 609941.767355267,
+      "m2_kg": 300044.37837406714,
+      "H_loss_J": 3.924008032852111e+22,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 3.88927911138368e-15,
+      "physical_merger": null
+    }
+  },
+  {
+    "a0_m": 1e-12,
+    "f": 100.0,
+    "H0": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 263714.57867096853,
+      "a_m": 1.0000000000000003e-19,
+      "m1_kg": 746502.1647519747,
+      "m2_kg": 600088.7567481343,
+      "H_loss_J": 0.0,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 0.0,
+      "physical_merger": null
+    },
+    "Hplus": {
+      "status": "HALF_MASS_STOP",
+      "t_s": 0.15904749411910096,
+      "a_m": 1.4797926748119717e-12,
+      "m1_kg": 609941.767355267,
+      "m2_kg": 300044.37837406714,
+      "H_loss_J": 3.924008032852111e+22,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 3.889279111383681e-14,
+      "physical_merger": null
+    }
+  },
+  {
+    "a0_m": 1e-09,
+    "f": 1.0,
+    "H0": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 2.6371457867096864e+17,
+      "a_m": 1.0000000000000003e-19,
+      "m1_kg": 746502.1647519747,
+      "m2_kg": 600088.7567481343,
+      "H_loss_J": 0.0,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 0.0,
+      "physical_merger": null
+    },
+    "Hplus": {
+      "status": "HALF_MASS_STOP",
+      "t_s": 15.904749411910096,
+      "a_m": 1.4797927724722072e-09,
+      "m1_kg": 609941.767355267,
+      "m2_kg": 300044.37837406714,
+      "H_loss_J": 3.924008032852111e+22,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 1.2298980448088142e-11,
+      "physical_merger": null
+    }
+  },
+  {
+    "a0_m": 1e-09,
+    "f": 10.0,
+    "H0": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 2.6371457867096864e+17,
+      "a_m": 1.0000000000000003e-19,
+      "m1_kg": 746502.1647519747,
+      "m2_kg": 600088.7567481343,
+      "H_loss_J": 0.0,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 0.0,
+      "physical_merger": null
+    },
+    "Hplus": {
+      "status": "HALF_MASS_STOP",
+      "t_s": 1.5904749411910095,
+      "a_m": 1.4797927724722072e-09,
+      "m1_kg": 609941.767355267,
+      "m2_kg": 300044.37837406714,
+      "H_loss_J": 3.924008032852111e+22,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 1.2298980448088142e-10,
+      "physical_merger": null
+    }
+  },
+  {
+    "a0_m": 1e-09,
+    "f": 100.0,
+    "H0": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 2.6371457867096864e+17,
+      "a_m": 1.0000000000000003e-19,
+      "m1_kg": 746502.1647519747,
+      "m2_kg": 600088.7567481343,
+      "H_loss_J": 0.0,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 0.0,
+      "physical_merger": null
+    },
+    "Hplus": {
+      "status": "HALF_MASS_STOP",
+      "t_s": 0.15904749411910096,
+      "a_m": 1.4797927724722072e-09,
+      "m1_kg": 609941.767355267,
+      "m2_kg": 300044.37837406714,
+      "H_loss_J": 3.924008032852111e+22,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 1.229898044808814e-09,
+      "physical_merger": null
+    }
+  },
+  {
+    "a0_m": 1e-06,
+    "f": 1.0,
+    "H0": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 2.637145786709685e+29,
+      "a_m": 1.0000000000000003e-19,
+      "m1_kg": 746502.1647519747,
+      "m2_kg": 600088.7567481343,
+      "H_loss_J": 0.0,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 0.0,
+      "physical_merger": null
+    },
+    "Hplus": {
+      "status": "HALF_MASS_STOP",
+      "t_s": 15.904749411910096,
+      "a_m": 1.479792772472207e-06,
+      "m1_kg": 609941.767355267,
+      "m2_kg": 300044.37837406714,
+      "H_loss_J": 3.924008032852111e+22,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 3.8892791113836804e-07,
+      "physical_merger": null
+    }
+  },
+  {
+    "a0_m": 1e-06,
+    "f": 10.0,
+    "H0": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 2.637145786709685e+29,
+      "a_m": 1.0000000000000003e-19,
+      "m1_kg": 746502.1647519747,
+      "m2_kg": 600088.7567481343,
+      "H_loss_J": 0.0,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 0.0,
+      "physical_merger": null
+    },
+    "Hplus": {
+      "status": "HALF_MASS_STOP",
+      "t_s": 1.5904749411910095,
+      "a_m": 1.479792772472207e-06,
+      "m1_kg": 609941.767355267,
+      "m2_kg": 300044.37837406714,
+      "H_loss_J": 3.924008032852111e+22,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 3.889279111383681e-06,
+      "physical_merger": null
+    }
+  },
+  {
+    "a0_m": 1e-06,
+    "f": 100.0,
+    "H0": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 2.637145786709685e+29,
+      "a_m": 1.0000000000000003e-19,
+      "m1_kg": 746502.1647519747,
+      "m2_kg": 600088.7567481343,
+      "H_loss_J": 0.0,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 0.0,
+      "physical_merger": null
+    },
+    "Hplus": {
+      "status": "HALF_MASS_STOP",
+      "t_s": 0.15904749411910096,
+      "a_m": 1.479792772472207e-06,
+      "m1_kg": 609941.767355267,
+      "m2_kg": 300044.37837406714,
+      "H_loss_J": 3.924008032852111e+22,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 3.889279111383681e-05,
+      "physical_merger": null
+    }
+  },
+  {
+    "a0_m": 0.001,
+    "f": 1.0,
+    "H0": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 2.637145786709686e+41,
+      "a_m": 1.0000000000000003e-19,
+      "m1_kg": 746502.1647519747,
+      "m2_kg": 600088.7567481343,
+      "H_loss_J": 0.0,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 0.0,
+      "physical_merger": null
+    },
+    "Hplus": {
+      "status": "ADIABATIC_GUARD_FAIL",
+      "t_s": null,
+      "a_m": null,
+      "m1_kg": null,
+      "m2_kg": null,
+      "H_loss_J": null,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 0.01229898044808814,
+      "physical_merger": null
+    }
+  },
+  {
+    "a0_m": 0.001,
+    "f": 10.0,
+    "H0": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 2.637145786709686e+41,
+      "a_m": 1.0000000000000003e-19,
+      "m1_kg": 746502.1647519747,
+      "m2_kg": 600088.7567481343,
+      "H_loss_J": 0.0,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 0.0,
+      "physical_merger": null
+    },
+    "Hplus": {
+      "status": "ADIABATIC_GUARD_FAIL",
+      "t_s": null,
+      "a_m": null,
+      "m1_kg": null,
+      "m2_kg": null,
+      "H_loss_J": null,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 0.1229898044808814,
+      "physical_merger": null
+    }
+  },
+  {
+    "a0_m": 0.001,
+    "f": 100.0,
+    "H0": {
+      "status": "WEAK_FIELD_CUTOFF",
+      "t_s": 2.637145786709686e+41,
+      "a_m": 1.0000000000000003e-19,
+      "m1_kg": 746502.1647519747,
+      "m2_kg": 600088.7567481343,
+      "H_loss_J": 0.0,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 0.0,
+      "physical_merger": null
+    },
+    "Hplus": {
+      "status": "ADIABATIC_GUARD_FAIL",
+      "t_s": null,
+      "a_m": null,
+      "m1_kg": null,
+      "m2_kg": null,
+      "H_loss_J": null,
+      "max_adiabatic_mass_fraction_per_orbit_bound": 1.2298980448088142,
+      "physical_merger": null
+    }
+  }
+]

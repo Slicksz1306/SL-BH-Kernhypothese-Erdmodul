@@ -1,0 +1,70 @@
+{
+  "status": "TECHNICAL_PASS",
+  "scope": "P4 final independent corrected TEV run at 14 TeV; 125+125 new toys; pilot excluded",
+  "workspace_sha256": "6727389ee9fc987c54e5e0e50cecc21ddb922a0f726eccfeaf94f608af8f5abf",
+  "reference_q": 1.375930866226554,
+  "planned_null": 125,
+  "planned_alt": 125,
+  "batches": {
+    "456810": {
+      "planned_per_hypothesis": 42,
+      "null_count": 42,
+      "alt_count": 42,
+      "q_data_raw": -0.687865433113277,
+      "right_tail": false,
+      "CLs": 0.04878048780487805,
+      "CLsError": 0.033682253796048445,
+      "CLb": 0.9761904761904762,
+      "CLsb": 0.047619047619047616,
+      "q_data_residual": 0.0,
+      "zero_tail_warning": false,
+      "root_sha256": "a30549c51c8510d09110656e05e171bd5ab96aa3a027e2e431845a5220de8140",
+      "valid_output": true
+    },
+    "456811": {
+      "planned_per_hypothesis": 42,
+      "null_count": 42,
+      "alt_count": 42,
+      "q_data_raw": -0.687865433113277,
+      "right_tail": false,
+      "CLs": 0.0606060606060606,
+      "CLsError": 0.042106340635398996,
+      "CLb": 0.7857142857142857,
+      "CLsb": 0.047619047619047616,
+      "q_data_residual": 0.0,
+      "zero_tail_warning": false,
+      "root_sha256": "8e8b4437dd63df550a0c55eab6cc2a6cadb4d469725af3ceca580e1288eac7cf",
+      "valid_output": true
+    },
+    "456812": {
+      "planned_per_hypothesis": 41,
+      "null_count": 41,
+      "alt_count": 41,
+      "q_data_raw": -0.687865433113277,
+      "right_tail": false,
+      "CLs": 0.05555555555555556,
+      "CLsError": 0.0384497945046163,
+      "CLb": 0.8780487804878049,
+      "CLsb": 0.04878048780487805,
+      "q_data_residual": 0.0,
+      "zero_tail_warning": false,
+      "root_sha256": "583c0a8b4faa7a60be776114bd19ad3ca8d0a5ad6076e2dfb16dfd31743d1810",
+      "valid_output": true
+    }
+  },
+  "scientific_status": "PARTIAL",
+  "per_toy_minimizer_gate": "NOT_VALIDATED",
+  "merged": {
+    "null_count": 125,
+    "alt_count": 125,
+    "q_data_raw": -0.687865433113277,
+    "right_tail": false,
+    "CLs": 0.05454545454545455,
+    "CLsError": 0.021801646626857664,
+    "CLb": 0.88,
+    "CLsb": 0.048,
+    "q_data_residual": 0.0,
+    "zero_tail_warning": false,
+    "root_sha256": "06d71d514f0a0d830002ebf1865e8aff8fd18d16a13e7fb16fb97259b0e0c08a"
+  }
+}

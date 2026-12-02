@@ -1,0 +1,43 @@
+test_bad_variant (test_paired.Test.test_bad_variant) ... ok
+
+test_convergence (test_paired.Test.test_convergence) ... ok
+
+test_critical (test_paired.Test.test_critical) ... ok
+
+test_equal_analytic (test_paired.Test.test_equal_analytic) ... ok
+
+test_guard (test_paired.Test.test_guard) ... ok
+
+test_h0 (test_paired.Test.test_h0) ... ok
+
+test_half (test_paired.Test.test_half) ... ok
+
+test_initial_cutoff (test_paired.Test.test_initial_cutoff) ... ok
+
+test_no_physical_merger (test_paired.Test.test_no_physical_merger) ... ok
+
+test_planck_guard (test_paired.Test.test_planck_guard) ... ok
+
+test_scaling (test_paired.Test.test_scaling) ... ok
+
+test_small_loss (test_paired.Test.test_small_loss) ... ok
+
+test_symmetry (test_paired.Test.test_symmetry) ... ok
+
+test_tight_pair (test_paired.Test.test_tight_pair) ... ok
+
+test_unequal_half (test_paired.Test.test_unequal_half) ... ok
+
+test_wide_pair (test_paired.Test.test_wide_pair) ... ok
+
+test_zero_loss (test_paired.Test.test_zero_loss) ... ok
+
+
+
+----------------------------------------------------------------------
+
+Ran 17 tests in 0.667s
+
+
+
+OK

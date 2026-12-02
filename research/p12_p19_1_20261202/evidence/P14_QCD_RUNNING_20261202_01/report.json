@@ -1,0 +1,266 @@
+{
+  "status": "TECHNICAL_PASS",
+  "scientific_status": "PARTIAL",
+  "base_commit": "aa20a213e8ab41f7f1e4d2b2c3fa264f5321a9bd",
+  "tests": 18,
+  "inputs": {
+    "Bd": {
+      "mB_GeV": 5.2796,
+      "Fhat_GeV": 0.2106,
+      "Fhat_error_GeV": 0.0055,
+      "dm_ps": 0.5069,
+      "dm_error_ps": 0.0019
+    },
+    "Bs": {
+      "mB_GeV": 5.36693,
+      "Fhat_GeV": 0.2561,
+      "Fhat_error_GeV": 0.0057,
+      "dm_ps": 17.766,
+      "dm_error_ps": 0.006
+    }
+  },
+  "alpha_s_MZ": 0.118,
+  "alpha_s_mb_LO": 0.21216936909017636,
+  "alpha_s_50TeV_LO": 0.06423062670908058,
+  "UTfit_reference_hmax": 0.25,
+  "UTfit_reference_year": 2025,
+  "UTfit_2026_full_source": "NOT_ACQUIRED",
+  "cases": [
+    {
+      "flavor": "Bd",
+      "M_X_TeV": 30.0,
+      "abs_fixture_g": 0.03605551275463989,
+      "U_LO": 0.7305233256878652,
+      "C_high_TeV^-2": [
+        -2.7777777777777776e-07,
+        -6.666666666666666e-07
+      ],
+      "C_low_TeV^-2": [
+        -2.0292314602440699e-07,
+        -4.870155504585767e-07
+      ],
+      "M12_NP_abs_GeV": 2.7482322944998647e-14,
+      "M12_observed_abs_GeV": 1.66823820476305e-13,
+      "NP_over_observed": 0.16473860187671535,
+      "necessary_NP_cap_GeV": 5.5607940158768337e-14,
+      "necessary_C_high_abs_cap_TeV^-2": 1.461349908268025e-06,
+      "necessary_abs_g_over_M_TeV^-1": 0.0017095905406079115,
+      "necessary_abs_g_cap": 0.05128771621823734,
+      "passes_necessary_reference": true,
+      "official_model_limit": null,
+      "input_sensitivity_g_cap": [
+        0.04985949932804301,
+        0.05279287240870344
+      ]
+    },
+    {
+      "flavor": "Bs",
+      "M_X_TeV": 30.0,
+      "abs_fixture_g": 0.223606797749979,
+      "U_LO": 0.7305233256878652,
+      "C_high_TeV^-2": [
+        -1.666666666666667e-05,
+        2.2222222222222227e-05
+      ],
+      "C_low_TeV^-2": [
+        -1.2175388761464423e-05,
+        1.623385168195256e-05
+      ],
+      "M12_NP_abs_GeV": 1.5889397313115403e-12,
+      "M12_observed_abs_GeV": 5.846896813142699e-12,
+      "NP_over_observed": 0.2717577857265942,
+      "necessary_NP_cap_GeV": 1.9489656043808998e-12,
+      "necessary_C_high_abs_cap_TeV^-2": 3.407173499924919e-05,
+      "necessary_abs_g_over_M_TeV^-1": 0.00825490581402952,
+      "necessary_abs_g_cap": 0.24764717442088563,
+      "passes_necessary_reference": true,
+      "official_model_limit": null,
+      "input_sensitivity_g_cap": [
+        0.24207301210761337,
+        0.2534771255957195
+      ]
+    },
+    {
+      "flavor": "Bd",
+      "M_X_TeV": 50.0,
+      "abs_fixture_g": 0.03605551275463989,
+      "U_LO": 0.7227920365720087,
+      "C_high_TeV^-2": [
+        -1e-07,
+        -2.4e-07
+      ],
+      "C_low_TeV^-2": [
+        -7.227920365720088e-08,
+        -1.734700887772821e-07
+      ],
+      "M12_NP_abs_GeV": 9.788929730448805e-15,
+      "M12_observed_abs_GeV": 1.66823820476305e-13,
+      "NP_over_observed": 0.05867824932015141,
+      "necessary_NP_cap_GeV": 5.5607940158768337e-14,
+      "necessary_C_high_abs_cap_TeV^-2": 1.4769811245357555e-06,
+      "necessary_abs_g_over_M_TeV^-1": 0.0017187094719793427,
+      "necessary_abs_g_cap": 0.08593547359896714,
+      "passes_necessary_reference": true,
+      "official_model_limit": null,
+      "input_sensitivity_g_cap": [
+        0.08354449625355351,
+        0.08845522803267009
+      ]
+    },
+    {
+      "flavor": "Bs",
+      "M_X_TeV": 50.0,
+      "abs_fixture_g": 0.223606797749979,
+      "U_LO": 0.7227920365720087,
+      "C_high_TeV^-2": [
+        -6.000000000000001e-06,
+        8.000000000000001e-06
+      ],
+      "C_low_TeV^-2": [
+        -4.336752219432053e-06,
+        5.782336292576071e-06
+      ],
+      "M12_NP_abs_GeV": 5.659645076893858e-13,
+      "M12_observed_abs_GeV": 5.846896813142699e-12,
+      "NP_over_observed": 0.09679741677965077,
+      "necessary_NP_cap_GeV": 1.9489656043808998e-12,
+      "necessary_C_high_abs_cap_TeV^-2": 3.443618067743811e-05,
+      "necessary_abs_g_over_M_TeV^-1": 0.0082989373629927,
+      "necessary_abs_g_cap": 0.414946868149635,
+      "passes_necessary_reference": true,
+      "official_model_limit": null,
+      "input_sensitivity_g_cap": [
+        0.4056171466955786,
+        0.42470462247359614
+      ]
+    },
+    {
+      "flavor": "Bd",
+      "M_X_TeV": 100.0,
+      "abs_fixture_g": 0.03605551275463989,
+      "U_LO": 0.712863694694002,
+      "C_high_TeV^-2": [
+        -2.5e-08,
+        -6e-08
+      ],
+      "C_low_TeV^-2": [
+        -1.782159236735005e-08,
+        -4.2771821681640116e-08
+      ],
+      "M12_NP_abs_GeV": 2.413617009341694e-15,
+      "M12_observed_abs_GeV": 1.66823820476305e-13,
+      "NP_over_observed": 0.014468059791764059,
+      "necessary_NP_cap_GeV": 5.5607940158768337e-14,
+      "necessary_C_high_abs_cap_TeV^-2": 1.4975516398543234e-06,
+      "necessary_abs_g_over_M_TeV^-1": 0.0017306366688905695,
+      "necessary_abs_g_cap": 0.17306366688905694,
+      "passes_necessary_reference": true,
+      "official_model_limit": null,
+      "input_sensitivity_g_cap": [
+        0.16825374613120425,
+        0.17813257850432204
+      ]
+    },
+    {
+      "flavor": "Bs",
+      "M_X_TeV": 100.0,
+      "abs_fixture_g": 0.223606797749979,
+      "U_LO": 0.712863694694002,
+      "C_high_TeV^-2": [
+        -1.5000000000000002e-06,
+        2.0000000000000003e-06
+      ],
+      "C_low_TeV^-2": [
+        -1.0692955420410032e-06,
+        1.4257273893880043e-06
+      ],
+      "M12_NP_abs_GeV": 1.3954759100923384e-13,
+      "M12_observed_abs_GeV": 5.846896813142699e-12,
+      "NP_over_observed": 0.023866949506541266,
+      "necessary_NP_cap_GeV": 1.9489656043808998e-12,
+      "necessary_C_high_abs_cap_TeV^-2": 3.491578733616292e-05,
+      "necessary_abs_g_over_M_TeV^-1": 0.008356528865044734,
+      "necessary_abs_g_cap": 0.8356528865044734,
+      "passes_necessary_reference": true,
+      "official_model_limit": null,
+      "input_sensitivity_g_cap": [
+        0.8168892923772758,
+        0.8552770840857972
+      ]
+    }
+  ],
+  "solver_crosschecks": [
+    {
+      "high_GeV": 100,
+      "U": 0.8551362752681771,
+      "ODE_U": 0.8551362752681931,
+      "relative_error": 1.865174681370263e-14
+    },
+    {
+      "high_GeV": 173,
+      "U": 0.8385677455594722,
+      "ODE_U": 0.8385677455594919,
+      "relative_error": 2.353672812205332e-14
+    },
+    {
+      "high_GeV": 1000,
+      "U": 0.7938981767430325,
+      "ODE_U": 0.7938981767430608,
+      "relative_error": 3.574918139293004e-14
+    },
+    {
+      "high_GeV": 30000,
+      "U": 0.7305233256878652,
+      "ODE_U": 0.7305233256879121,
+      "relative_error": 6.439293542825908e-14
+    },
+    {
+      "high_GeV": 50000,
+      "U": 0.7227920365720087,
+      "ODE_U": 0.7227920365720563,
+      "relative_error": 6.572520305780927e-14
+    },
+    {
+      "high_GeV": 100000,
+      "U": 0.712863694694002,
+      "ODE_U": 0.7128636946940545,
+      "relative_error": 7.37188088351104e-14
+    }
+  ],
+  "H0_Hplus": [
+    {
+      "variant": "H0",
+      "Hawking_mass_loss_kg_s": 0.0,
+      "mixing_reference_at_50_TeV": {
+        "Bd": 0.05867824932015141,
+        "Bs": 0.09679741677965077
+      },
+      "mediator_emission": null,
+      "physical_SL_limit": null
+    },
+    {
+      "variant": "H+",
+      "Hawking_mass_loss_kg_s": -8741.683209572433,
+      "mixing_reference_at_50_TeV": {
+        "Bd": 0.05867824932015141,
+        "Bs": 0.09679741677965077
+      },
+      "mediator_emission": null,
+      "physical_SL_limit": null
+    }
+  ],
+  "prior_P13_report_sha256": "2d833ac1c61191990c58114eff5a209b87f0b892de8283955d79a083a8981608",
+  "prior_regression_sha256": "3f343d33b18043128a811ca104a621b6894cd74fdbbb1c525bb19f3c56da498d",
+  "scope": "LO pure QCD only, threshold at 173 GeV with continuous alpha_s; no EW/Yukawa/QED, operator mixing or full SMEFT/WET running. H=-L, VLL matrix element with PL normalization. Necessary triangle-inequality screen of synthetic P13 fixture using rounded 2025 UTfit posterior summary and HFLAV central values plus dated lattice inputs; not a confidence limit or new global fit. Passing does not establish compatibility.",
+  "SL_specific_matching": "UNDEFINED",
+  "sigma_SL_project": "UNDEFINED",
+  "SL_exclusion": "UNDEFINED",
+  "repo_unchanged": true,
+  "artifact_sha256": {
+    "run_study.py": "8c347e4e2b5c39ac3e2903f34a390033e19da551b7941be1908ba5e279608da6",
+    "running.py": "5a628f8f74cfaa402ce317fd0c67e45329fe590a71fc278bf5e1a2200936028f",
+    "SOURCES.md": "2532c1fdca8ef056bee9759d598e065e1d5697d8914bcfc9ebc40bd8de6f0312",
+    "test_running.py": "6387132670fe2f7586bc284e107d8f92c0c6d48478884efeaf562b8c9e44b249",
+    "tests.log": "0d292302d38c40043913d108bdebde65a9c5428594fd5dcc456c81586bd8e991"
+  }
+}

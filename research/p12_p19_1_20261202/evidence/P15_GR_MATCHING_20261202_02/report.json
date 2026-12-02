@@ -1,0 +1,316 @@
+{
+  "status": "TECHNICAL_PASS",
+  "scientific_status": "PARTIAL",
+  "base_commit": "aa20a213e8ab41f7f1e4d2b2c3fa264f5321a9bd",
+  "tests": 18,
+  "gravity_power_counting": [
+    {
+      "E_TeV": 13.0,
+      "E_over_Planck": 1.064796880213835e-15,
+      "alpha_G": 1.133792396113116e-30,
+      "massless_spin2_exchange": true,
+      "heavy_vector_from_minimal_GR_tree": false,
+      "flavor_changing_vector_matching": null,
+      "SL_cross_section_fb": null
+    },
+    {
+      "E_TeV": 14.0,
+      "E_over_Planck": 1.146704332537976e-15,
+      "alpha_G": 1.3149308262613651e-30,
+      "massless_spin2_exchange": true,
+      "heavy_vector_from_minimal_GR_tree": false,
+      "flavor_changing_vector_matching": null,
+      "SL_cross_section_fb": null
+    },
+    {
+      "E_TeV": 30.0,
+      "E_over_Planck": 2.4572235697242346e-15,
+      "alpha_G": 6.0379476716083106e-30,
+      "massless_spin2_exchange": true,
+      "heavy_vector_from_minimal_GR_tree": false,
+      "flavor_changing_vector_matching": null,
+      "SL_cross_section_fb": null
+    },
+    {
+      "E_TeV": 50.0,
+      "E_over_Planck": 4.095372616207057e-15,
+      "alpha_G": 1.6772076865578636e-29,
+      "massless_spin2_exchange": true,
+      "heavy_vector_from_minimal_GR_tree": false,
+      "flavor_changing_vector_matching": null,
+      "SL_cross_section_fb": null
+    },
+    {
+      "E_TeV": 100.0,
+      "E_over_Planck": 8.190745232414114e-15,
+      "alpha_G": 6.708830746231454e-29,
+      "massless_spin2_exchange": true,
+      "heavy_vector_from_minimal_GR_tree": false,
+      "flavor_changing_vector_matching": null,
+      "SL_cross_section_fb": null
+    }
+  ],
+  "thermal_cases": [
+    {
+      "rs_m": 1e-22,
+      "mass_kg": 67329.54607500545,
+      "kT_Hplus_TeV": 157.0278217274792,
+      "Mx_TeV": 30.0,
+      "threshold_over_kT": 0.19104894705897923,
+      "Bose_occupation_at_threshold": 4.750171793205898,
+      "ideal_flux_per_polarization_ratio": 0.9914451801101979,
+      "ideal_vector_to_two_polarization_massless_flux_ratio": 1.4871677701652968,
+      "independent_series_relative_error": 1.1102230246251565e-16,
+      "reduced_Compton_wavelength_m": 6.577566015310083e-21,
+      "H0": {
+        "Hawking_term_kg_s": 0.0,
+        "thermal_spectrum": "DISABLED_BY_ASSUMPTION",
+        "other_emission": null
+      },
+      "Hplus": {
+        "prior_BB_mass_loss_kg_s": -874168.3209572432,
+        "physical_vector_emission_kg_s": null,
+        "total_emission_kg_s": null,
+        "thermal_ratio_only": true
+      },
+      "SL_matching": null
+    },
+    {
+      "rs_m": 1e-22,
+      "mass_kg": 67329.54607500545,
+      "kT_Hplus_TeV": 157.0278217274792,
+      "Mx_TeV": 50.0,
+      "threshold_over_kT": 0.3184149117649654,
+      "Bose_occupation_at_threshold": 2.6670462803444277,
+      "ideal_flux_per_polarization_ratio": 0.9774400489789745,
+      "ideal_vector_to_two_polarization_massless_flux_ratio": 1.4661600734684619,
+      "independent_series_relative_error": 2.220446049250313e-16,
+      "reduced_Compton_wavelength_m": 3.9465396091860504e-21,
+      "H0": {
+        "Hawking_term_kg_s": 0.0,
+        "thermal_spectrum": "DISABLED_BY_ASSUMPTION",
+        "other_emission": null
+      },
+      "Hplus": {
+        "prior_BB_mass_loss_kg_s": -874168.3209572432,
+        "physical_vector_emission_kg_s": null,
+        "total_emission_kg_s": null,
+        "thermal_ratio_only": true
+      },
+      "SL_matching": null
+    },
+    {
+      "rs_m": 1e-22,
+      "mass_kg": 67329.54607500545,
+      "kT_Hplus_TeV": 157.0278217274792,
+      "Mx_TeV": 100.0,
+      "threshold_over_kT": 0.6368298235299308,
+      "Bose_occupation_at_threshold": 1.1229920929234842,
+      "ideal_flux_per_polarization_ratio": 0.9207989517351745,
+      "ideal_vector_to_two_polarization_massless_flux_ratio": 1.3811984276027616,
+      "independent_series_relative_error": 2.220446049250313e-16,
+      "reduced_Compton_wavelength_m": 1.9732698045930252e-21,
+      "H0": {
+        "Hawking_term_kg_s": 0.0,
+        "thermal_spectrum": "DISABLED_BY_ASSUMPTION",
+        "other_emission": null
+      },
+      "Hplus": {
+        "prior_BB_mass_loss_kg_s": -874168.3209572432,
+        "physical_vector_emission_kg_s": null,
+        "total_emission_kg_s": null,
+        "thermal_ratio_only": true
+      },
+      "SL_matching": null
+    },
+    {
+      "rs_m": 1e-21,
+      "mass_kg": 673295.4607500545,
+      "kT_Hplus_TeV": 15.702782172747916,
+      "Mx_TeV": 30.0,
+      "threshold_over_kT": 1.9104894705897926,
+      "Bose_occupation_at_threshold": 0.1737198354200387,
+      "ideal_flux_per_polarization_ratio": 0.5773503513924334,
+      "ideal_vector_to_two_polarization_massless_flux_ratio": 0.8660255270886501,
+      "independent_series_relative_error": 0.0,
+      "reduced_Compton_wavelength_m": 6.577566015310083e-21,
+      "H0": {
+        "Hawking_term_kg_s": 0.0,
+        "thermal_spectrum": "DISABLED_BY_ASSUMPTION",
+        "other_emission": null
+      },
+      "Hplus": {
+        "prior_BB_mass_loss_kg_s": -8741.683209572433,
+        "physical_vector_emission_kg_s": null,
+        "total_emission_kg_s": null,
+        "thermal_ratio_only": true
+      },
+      "SL_matching": null
+    },
+    {
+      "rs_m": 1e-21,
+      "mass_kg": 673295.4607500545,
+      "kT_Hplus_TeV": 15.702782172747916,
+      "Mx_TeV": 50.0,
+      "threshold_over_kT": 3.184149117649654,
+      "Bose_occupation_at_threshold": 0.04320263998649779,
+      "ideal_flux_per_polarization_ratio": 0.29151807156311477,
+      "ideal_vector_to_two_polarization_massless_flux_ratio": 0.4372771073446722,
+      "independent_series_relative_error": 2.220446049250313e-16,
+      "reduced_Compton_wavelength_m": 3.9465396091860504e-21,
+      "H0": {
+        "Hawking_term_kg_s": 0.0,
+        "thermal_spectrum": "DISABLED_BY_ASSUMPTION",
+        "other_emission": null
+      },
+      "Hplus": {
+        "prior_BB_mass_loss_kg_s": -8741.683209572433,
+        "physical_vector_emission_kg_s": null,
+        "total_emission_kg_s": null,
+        "thermal_ratio_only": true
+      },
+      "SL_matching": null
+    },
+    {
+      "rs_m": 1e-21,
+      "mass_kg": 673295.4607500545,
+      "kT_Hplus_TeV": 15.702782172747916,
+      "Mx_TeV": 100.0,
+      "threshold_over_kT": 6.368298235299308,
+      "Bose_occupation_at_threshold": 0.001718021935468992,
+      "ideal_flux_per_polarization_ratio": 0.033109102020409155,
+      "ideal_vector_to_two_polarization_massless_flux_ratio": 0.049663653030613736,
+      "independent_series_relative_error": 4.440892098500626e-16,
+      "reduced_Compton_wavelength_m": 1.9732698045930252e-21,
+      "H0": {
+        "Hawking_term_kg_s": 0.0,
+        "thermal_spectrum": "DISABLED_BY_ASSUMPTION",
+        "other_emission": null
+      },
+      "Hplus": {
+        "prior_BB_mass_loss_kg_s": -8741.683209572433,
+        "physical_vector_emission_kg_s": null,
+        "total_emission_kg_s": null,
+        "thermal_ratio_only": true
+      },
+      "SL_matching": null
+    },
+    {
+      "rs_m": 1e-20,
+      "mass_kg": 6732954.607500544,
+      "kT_Hplus_TeV": 1.5702782172747918,
+      "Mx_TeV": 30.0,
+      "threshold_over_kT": 19.104894705897923,
+      "Bose_occupation_at_threshold": 5.044866219915639e-09,
+      "ideal_flux_per_polarization_ratio": 6.608132338812279e-07,
+      "ideal_vector_to_two_polarization_massless_flux_ratio": 9.91219850821842e-07,
+      "independent_series_relative_error": 4.440892098500626e-16,
+      "reduced_Compton_wavelength_m": 6.577566015310083e-21,
+      "H0": {
+        "Hawking_term_kg_s": 0.0,
+        "thermal_spectrum": "DISABLED_BY_ASSUMPTION",
+        "other_emission": null
+      },
+      "Hplus": {
+        "prior_BB_mass_loss_kg_s": -87.41683209572435,
+        "physical_vector_emission_kg_s": null,
+        "total_emission_kg_s": null,
+        "thermal_ratio_only": true
+      },
+      "SL_matching": null
+    },
+    {
+      "rs_m": 1e-20,
+      "mass_kg": 6732954.607500544,
+      "kT_Hplus_TeV": 1.5702782172747918,
+      "Mx_TeV": 50.0,
+      "threshold_over_kT": 31.84149117649654,
+      "Bose_occupation_at_threshold": 1.4839391285700513e-14,
+      "ideal_flux_per_polarization_ratio": 5.083944442167714e-12,
+      "ideal_vector_to_two_polarization_massless_flux_ratio": 7.625916663251571e-12,
+      "independent_series_relative_error": 9.023004565733572e-12,
+      "reduced_Compton_wavelength_m": 3.9465396091860504e-21,
+      "H0": {
+        "Hawking_term_kg_s": 0.0,
+        "thermal_spectrum": "DISABLED_BY_ASSUMPTION",
+        "other_emission": null
+      },
+      "Hplus": {
+        "prior_BB_mass_loss_kg_s": -87.41683209572435,
+        "physical_vector_emission_kg_s": null,
+        "total_emission_kg_s": null,
+        "thermal_ratio_only": true
+      },
+      "SL_matching": null
+    },
+    {
+      "rs_m": 1e-20,
+      "mass_kg": 6732954.607500544,
+      "kT_Hplus_TeV": 1.5702782172747918,
+      "Mx_TeV": 100.0,
+      "threshold_over_kT": 63.68298235299308,
+      "Bose_occupation_at_threshold": 2.202075337301178e-28,
+      "ideal_flux_per_polarization_ratio": 2.8820352514931625e-25,
+      "ideal_vector_to_two_polarization_massless_flux_ratio": 4.323052877239743e-25,
+      "independent_series_relative_error": 5.58999506905522e-07,
+      "reduced_Compton_wavelength_m": 1.9732698045930252e-21,
+      "H0": {
+        "Hawking_term_kg_s": 0.0,
+        "thermal_spectrum": "DISABLED_BY_ASSUMPTION",
+        "other_emission": null
+      },
+      "Hplus": {
+        "prior_BB_mass_loss_kg_s": -87.41683209572435,
+        "physical_vector_emission_kg_s": null,
+        "total_emission_kg_s": null,
+        "thermal_ratio_only": true
+      },
+      "SL_matching": null
+    }
+  ],
+  "thermal_cases_count": 9,
+  "max_series_relative_error": 5.58999506905522e-07,
+  "matching_audit": [
+    {
+      "id": "GR_TREE",
+      "status": "DERIVED_REFERENCE",
+      "result": "Minimal 4D Einstein gravity gives universal stress-energy coupling to massless spin-2 metric perturbations. Exchange has a massless pole; not the P13 heavy-vector current-current contact term."
+    },
+    {
+      "id": "FLAVOR",
+      "status": "NOT_DERIVED",
+      "result": "Tree-level minimal gravitational vertex for free mass eigenfields is flavor diagonal. SM flavor-changing effects and loops not excluded; no independent P13 flavor-changing spin-1 coupling derived."
+    },
+    {
+      "id": "H0",
+      "status": "ASSUMPTION",
+      "result": "Hawking term zero by stipulation; not a derivation from GR plus QFT or a detailed-balance-consistent completion."
+    },
+    {
+      "id": "HPLUS",
+      "status": "CONDITIONAL_THERMAL_REFERENCE",
+      "result": "If a real massive vector exists and propagates in the BH geometry, semiclassical emission is in principle possible. Actual Proca greybody factors, sector consistency, total mass/spin evolution and deposition remain unresolved."
+    },
+    {
+      "id": "SL_MEDIATOR",
+      "status": "UNDEFINED",
+      "result": "No microscopic matching law relating BH mass, spin, charge or horizon to P13 mediator parameters; no collider prediction or SL exclusion."
+    }
+  ],
+  "prior_P14_report_sha256": "08b1c65d901b1e12c2daaf4f9977ab58608730c17b6c057c0a4c04787c4d3960",
+  "prior_regression_sha256": "30c728699ab3e9ad4c09254bf47d9abd0ee137218dc93ec2a5578939250cd8a5",
+  "theory_sha256": "a457b7cdb997ece3fe861cccaf868986c6fa9b6ddf3f1502bdfbe68ce4a1ecdb",
+  "SL_specific_matching": "UNDEFINED",
+  "sigma_SL_project": "UNDEFINED",
+  "SL_exclusion": "UNDEFINED",
+  "repo_unchanged": true,
+  "scope": "Ideal flat-space isotropic thermal flux per polarization. Same hypothetical surface area for massive vector and massless reference. No BH greybody factors, no actual vector emission or energy deposition. Do not add ideal flux to the previous BB reference as physical power. All mediator masses are P13 fixture values; not detected particles. Gravity coupling is reference power counting, not a production cross section.",
+  "artifact_sha256": {
+    "matching_gr.py": "ff7174d99de0d067011a1194940704dceffa498768691d1548a4e4095672cfd8",
+    "RECOVERY.md": "acdefc79560f192ee3f0821b7228f4f63058b03a880806058c2d9b81416fccbd",
+    "run_study.py": "2c336f326c78612ff2fae7b9eecc7aa43637e9335acfb63b1e70aba9aa5911f2",
+    "SOURCES.md": "3d3259eff62d8446b9dc0c0015ea52a99d88c20bf1c85e65efa0d683a185c7c1",
+    "test_matching_gr.py": "352146eb6ae5206406d23adc075738bf69ac05672e28a9da91e945079936d3d3",
+    "tests.log": "15dd3c5ed2a4e98b0772a05684039a652d3fe9e478c3bec45db05eb1cb715601"
+  }
+}

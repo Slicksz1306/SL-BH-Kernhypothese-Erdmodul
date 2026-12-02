@@ -1,0 +1,25 @@
+{
+  "scientific_status": "PARTIAL",
+  "H0": "UNDEFINED",
+  "H+": "UNDEFINED",
+  "physical_accretion_kg_s": null,
+  "physical_lifetime_s": null,
+  "physical_seismic_signature": null,
+  "missing": [
+    "capture kernels",
+    "energy partition",
+    "charge/current matching",
+    "material EOS and transport",
+    "feedback and boundary history"
+  ],
+  "half_mass_survival_BB_f1_threshold_kg": 124860907253.66496,
+  "heat_gross_budget_BB_eta1_threshold_kg": 2752802110.028166,
+  "heat_deposition_eta": "UNDEFINED; only sensitivity values 0..1",
+  "no_SL_control": "PREM core excerpt; no BH mass/capture/emission; ordinary Earth heat nonzero",
+  "pressure_at_center_above_CMB_Pa": 228237250789.4801,
+  "core_mass_kg": 1.9394736524727348e+24,
+  "paired_supply_a_per_kg_s": 1.2690463682030017e-30,
+  "paired_supply_initial_mass_kg": 500000000000.0,
+  "white_dwarf": "FEASIBILITY_ONLY; no accretion calculation",
+  "HEPData": "SOURCE_MISSING; prior HTTP403 not re-requested"
+}

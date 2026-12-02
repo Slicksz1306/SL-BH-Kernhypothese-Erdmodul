@@ -1,0 +1,143 @@
+{
+  "status": "AUDIT_COMPLETE_FINDINGS_OPEN",
+  "scientific_status": "PARTIAL",
+  "base_commit": "aa20a213e8ab41f7f1e4d2b2c3fa264f5321a9bd",
+  "prior_reports": {
+    "P12_PHYSICAL_MATCHING_20261202_01": "8a4ec5f8727a9327cfa3b10f4979050224d33e144240234ed8bec72995b8d71a",
+    "P13_EFFECTIVE_INTERACTION_20261202_01": "2d833ac1c61191990c58114eff5a209b87f0b892de8283955d79a083a8981608",
+    "P14_QCD_RUNNING_20261202_01": "08b1c65d901b1e12c2daaf4f9977ab58608730c17b6c057c0a4c04787c4d3960",
+    "P15_GR_MATCHING_20261202_03": "69feee796000de89650afee76641d111e78289a55962e0fb07bbc9541004bbcf",
+    "P16_LONG_TERM_BALANCE_20261202_01": "0bf5609a26730eced4522872dc74535fa21f8ac2fa3e08b1d9c78504be2337c3",
+    "P17_GEOPHYSICAL_REFERENCE_20261202_01": "6087983713a470f6b8d77af6bab2a94bbc0e54126ba64452b61be383a5e7a187",
+    "P18_FALSIFICATION_LIMITS_20261202_01": "1f9bd9609cc7833aeee40c470afc9939285e0d5090790a9a65c97c1253f6ab05"
+  },
+  "prior_artifact_hashes_verified": 36,
+  "prior_regression_log_hashes_verified": 13,
+  "prior_full_regression": 457,
+  "new_full_regression_run": false,
+  "waveform": {
+    "status": "CORRECTED_TEMPLATE_TIME_SCALE",
+    "source": "https://dcc.ligo.org/public/0158/P1900004/014/LVC-CQG_submit.pdf#page=43",
+    "source_scope": "section 10.1 indexed text, screenshot retrieval unavailable; crosschecked against published guide indexed page 45",
+    "template": "SXS:BBH:0305",
+    "detector_frame_mass_Msun": 74.6,
+    "q": 0.819,
+    "chi1": 0.33,
+    "chi2": -0.44,
+    "m1_kg": 740291.8754810934,
+    "m2_kg": 606299.0460190155,
+    "samples": 3440,
+    "old_time_scale": 9.514590308674685e-27,
+    "corrected_time_scale": 9.078016010731075e-27,
+    "relative_time_change": -0.04588471849865938,
+    "relative_frequency_change": 0.048091377832726545,
+    "corrected_duration_s": 1.9054746741274517e-27,
+    "corrected_frequency_scale": 1.1015622783853931e+26,
+    "Hplus_BB_loss_diagnostic_smaller_mass": 3.3880433874202744e-29,
+    "source_sha256": "5491333215efa58d2423bf7467fd5b2c4e919b9d0523f81fe0fc2376e30667dd",
+    "corrected_sha256": "b967d040097ee2b72b74ad8b0ece6465f37263b14ad0a0240dad3f6730d6950a",
+    "old_orbits_remain_separate_nonspinning_fixture": true
+  },
+  "near_balance_counterexample": {
+    "status": "DEFECT_REPRODUCED",
+    "input": "dimensionless SI-style unit fixture m=alpha=c=a=1; gross=1e-17; epsilon=0; age=100; reservoir=1000",
+    "prior_status": "AGE_REACHED_EXACT_BALANCE",
+    "prior_initial_net": 0.0,
+    "compensated_initial_net": 1e-17,
+    "independent_double_mass_time": 10.192069235675952,
+    "relative_convergence": 0.0,
+    "impact": "unresolved near-balance initial drift can be classified as exact equilibrium; no claim that previous 24 cases change",
+    "required_fix": "compensated sum and shifted state, guard exact equilibrium and independently revalidate P16"
+  },
+  "equilibrium_efold_a_s": 19.255315155231592,
+  "equilibrium_efold_constant_feed_s": 38.510630310463185,
+  "formal_age_tuning": {
+    "formal_remaining_to_zero_s": 25.673753540308795,
+    "relative_formation_mass_offset": "5.973217009552434925751092961056040875184839328522511204603032409073982E-17",
+    "absolute_formation_mass_offset_kg": "0.000007133524060247780885779167755",
+    "scope": "formal constant-f vacuum law, beyond half-mass window and not a physical final evaporation calculation; no probability assigned"
+  },
+  "finite_frequency_diagnostic": [
+    {
+      "R_m": 10,
+      "P_wavelength_over_R_at_1Hz": 1126.22,
+      "S_wavelength_over_R_at_1Hz": 366.78000000000003
+    },
+    {
+      "R_m": 100,
+      "P_wavelength_over_R_at_1Hz": 112.62200000000001,
+      "S_wavelength_over_R_at_1Hz": 36.678000000000004
+    },
+    {
+      "R_m": 1000,
+      "P_wavelength_over_R_at_1Hz": 11.2622,
+      "S_wavelength_over_R_at_1Hz": 3.6678
+    },
+    {
+      "R_m": 10000,
+      "P_wavelength_over_R_at_1Hz": 1.12622,
+      "S_wavelength_over_R_at_1Hz": 0.36678
+    }
+  ],
+  "findings": [
+    {
+      "id": "P19-01",
+      "severity": "HIGH",
+      "status": "CORRECTED_IN_NEW_ARTIFACT",
+      "scope": "GW scaling provenance",
+      "detail": "74.6 Msun template mass replaces proxy 65.3*(1+.09); do not infer spin-dependent merger energy from marginal masses"
+    },
+    {
+      "id": "P19-02",
+      "severity": "HIGH",
+      "status": "DEFECT_REPRODUCED_OPEN_FIX",
+      "scope": "P16 near-balance precision",
+      "detail": "roundoff counterexample demonstrates false exact balance; shifted solver required"
+    },
+    {
+      "id": "P19-03",
+      "severity": "HIGH",
+      "status": "OPEN_PHYSICAL",
+      "scope": "P17 finite frequency",
+      "detail": "straight chord fixed moduli sensitivity not a seismic observable; finite-frequency kernels and EOS needed"
+    },
+    {
+      "id": "P19-04",
+      "severity": "HIGH",
+      "status": "OPEN_PHYSICAL",
+      "scope": "H0/H+",
+      "detail": "H0 not a theory of emission suppression; H+ BB not full greybody; no self-consistent energy deposition"
+    },
+    {
+      "id": "P19-05",
+      "severity": "HIGH",
+      "status": "OPEN_MATCHING",
+      "scope": "P12-P15",
+      "detail": "P13 vector independent of GR; no derived BH coupling, no full RGE, no collider or flavor SL exclusion"
+    },
+    {
+      "id": "P19-06",
+      "severity": "MEDIUM",
+      "status": "OPEN_INTERPRETATION",
+      "scope": "P18",
+      "detail": "half-mass window is a chosen retention condition, not survival theorem; formal backward mass can be tuned but no formation prior"
+    },
+    {
+      "id": "P19-07",
+      "severity": "HIGH",
+      "status": "OPEN_DATA",
+      "scope": "P1-P7/P9",
+      "detail": "CMS MC intervals cross threshold and per-toy minimizer validation incomplete; LHCb full likelihood missing"
+    },
+    {
+      "id": "P19-08",
+      "severity": "HIGH",
+      "status": "OPEN_EXTERNAL_REVIEW",
+      "scope": "whole hypothesis",
+      "detail": "internal crosschecks are not independent third-party validation; null model not discriminated at present"
+    }
+  ],
+  "SL_exclusion": "UNDEFINED",
+  "external_review": "NOT_PERFORMED",
+  "repo_unchanged": true
+}

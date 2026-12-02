@@ -1,0 +1,10 @@
+.gitattributes text eol=lf
+.gitignore text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+generated/*.csv -text
+generated/*.json -text
+generated/*.txt -text
+generated/*.png binary
+generated/*.svg -text

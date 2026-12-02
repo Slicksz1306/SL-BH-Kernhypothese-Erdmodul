@@ -1,0 +1,238 @@
+{
+  "method": "AsymptoticLimits",
+  "scope": "independent bounded adapter diagnostic, not official model equivalence",
+  "adapter_sha256": "e91bfc3b58b5db1e708d0bbbb90a8c2490929f1050e2de33209079e0d212d4de",
+  "points": {
+    "9000": {
+      "mapping_pass": true,
+      "provenance": {
+        "card_sha256": "030b7aaf4325db82c79ec60e1e662d6053a59869a37dd04bb9a01a81de8ff893",
+        "shape_sha256": "b827a01c93c377a97031f82473c4df235d7dac70c7a10d3d0c67c41e8c22901b",
+        "workspace_sha256": "a1a280ea4f4895110d8815e0ceba043513c57c0b7283b8e1c71329853a6b4000",
+        "checked": 16,
+        "endpoint_yields": {
+          "0.0": {
+            "n_exp_binbin0_proc_QBH_ADD6_9000": 0.0,
+            "n_exp_binbin0_proc_QBH_ADD6_9000_ALT": 1363868.140625,
+            "n_exp_binbin1_proc_QBH_ADD6_9000": 0.0,
+            "n_exp_binbin1_proc_QBH_ADD6_9000_ALT": 283202.837890625,
+            "n_exp_final_binbin2_proc_QBH_ADD6_9000": 0.0,
+            "n_exp_final_binbin2_proc_QBH_ADD6_9000_ALT": 68233.12255859375,
+            "n_exp_final_binbin3_proc_QBH_ADD6_9000": 0.0,
+            "n_exp_final_binbin3_proc_QBH_ADD6_9000_ALT": 17732.21337890625,
+            "n_exp_final_binbin4_proc_QBH_ADD6_9000": 0.0,
+            "n_exp_final_binbin4_proc_QBH_ADD6_9000_ALT": 5040.483612060547,
+            "n_exp_final_binbin5_proc_QBH_ADD6_9000": 0.0,
+            "n_exp_final_binbin5_proc_QBH_ADD6_9000_ALT": 1423.0624771118164,
+            "n_exp_final_binbin6_proc_QBH_ADD6_9000": 0.0,
+            "n_exp_final_binbin6_proc_QBH_ADD6_9000_ALT": 433.00000381469727,
+            "n_exp_final_binbin7_proc_QBH_ADD6_9000": 0.0,
+            "n_exp_final_binbin7_proc_QBH_ADD6_9000_ALT": 49.99999952316284
+          },
+          "1.0": {
+            "n_exp_binbin0_proc_QBH_ADD6_9000": 1363868.140625,
+            "n_exp_binbin0_proc_QBH_ADD6_9000_ALT": 0.0,
+            "n_exp_binbin1_proc_QBH_ADD6_9000": 283202.837890625,
+            "n_exp_binbin1_proc_QBH_ADD6_9000_ALT": 0.0,
+            "n_exp_final_binbin2_proc_QBH_ADD6_9000": 68233.12255859375,
+            "n_exp_final_binbin2_proc_QBH_ADD6_9000_ALT": 0.0,
+            "n_exp_final_binbin3_proc_QBH_ADD6_9000": 17732.21337890625,
+            "n_exp_final_binbin3_proc_QBH_ADD6_9000_ALT": 0.0,
+            "n_exp_final_binbin4_proc_QBH_ADD6_9000": 5040.483612060547,
+            "n_exp_final_binbin4_proc_QBH_ADD6_9000_ALT": 0.0,
+            "n_exp_final_binbin5_proc_QBH_ADD6_9000": 1423.0624542236328,
+            "n_exp_final_binbin5_proc_QBH_ADD6_9000_ALT": 0.0,
+            "n_exp_final_binbin6_proc_QBH_ADD6_9000": 433.00000381469727,
+            "n_exp_final_binbin6_proc_QBH_ADD6_9000_ALT": 0.0,
+            "n_exp_final_binbin7_proc_QBH_ADD6_9000": 49.999999046325684,
+            "n_exp_final_binbin7_proc_QBH_ADD6_9000_ALT": 0.0
+          }
+        }
+      },
+      "rows": [
+        {
+          "quantile": 0.02500000037252903,
+          "limit": 0.422119140625
+        },
+        {
+          "quantile": 0.1599999964237213,
+          "limit": 0.575543224811554
+        },
+        {
+          "quantile": 0.5,
+          "limit": 0.831250011920929
+        },
+        {
+          "quantile": 0.8399999737739563,
+          "limit": 1.208977460861206
+        },
+        {
+          "quantile": 0.9750000238418579,
+          "limit": 1.667443037033081
+        },
+        {
+          "quantile": -1.0,
+          "limit": 1.6842306093679922
+        }
+      ],
+      "complete_quantiles": true,
+      "boundary_or_above": true,
+      "output_sha256": "c1862e4637191ca4072abd8f7d4e449c78eb28a4e21812fcfcc2e9d1a0abfcdc",
+      "exitcode": 0
+    },
+    "8000": {
+      "mapping_pass": true,
+      "provenance": {
+        "card_sha256": "3c6d0d840c4872164302862415e0e213a9ff80470c4b05e794a12b7bf171e3d1",
+        "shape_sha256": "6e3c69fb55173ed732e689da641e9b382a009937358cef46445db848b3ec3e89",
+        "workspace_sha256": "63960a62525318c8c0bcaf2e7df79d88a15759dd5180549413773c2960e85488",
+        "checked": 16,
+        "endpoint_yields": {
+          "0.0": {
+            "n_exp_binbin0_proc_QBH_ADD6_8000": 0.0,
+            "n_exp_binbin0_proc_QBH_ADD6_8000_ALT": 1363868.140625,
+            "n_exp_binbin1_proc_QBH_ADD6_8000": 0.0,
+            "n_exp_binbin1_proc_QBH_ADD6_8000_ALT": 283202.837890625,
+            "n_exp_final_binbin2_proc_QBH_ADD6_8000": 0.0,
+            "n_exp_final_binbin2_proc_QBH_ADD6_8000_ALT": 68233.12255859375,
+            "n_exp_final_binbin3_proc_QBH_ADD6_8000": 0.0,
+            "n_exp_final_binbin3_proc_QBH_ADD6_8000_ALT": 17732.21337890625,
+            "n_exp_final_binbin4_proc_QBH_ADD6_8000": 0.0,
+            "n_exp_final_binbin4_proc_QBH_ADD6_8000_ALT": 5040.483612060547,
+            "n_exp_final_binbin5_proc_QBH_ADD6_8000": 0.0,
+            "n_exp_final_binbin5_proc_QBH_ADD6_8000_ALT": 1423.0624771118164,
+            "n_exp_final_binbin6_proc_QBH_ADD6_8000": 0.0,
+            "n_exp_final_binbin6_proc_QBH_ADD6_8000_ALT": 433.00000381469727,
+            "n_exp_final_binbin7_proc_QBH_ADD6_8000": 0.0,
+            "n_exp_final_binbin7_proc_QBH_ADD6_8000_ALT": 49.99999952316284
+          },
+          "1.0": {
+            "n_exp_binbin0_proc_QBH_ADD6_8000": 1363868.140625,
+            "n_exp_binbin0_proc_QBH_ADD6_8000_ALT": 0.0,
+            "n_exp_binbin1_proc_QBH_ADD6_8000": 283202.837890625,
+            "n_exp_binbin1_proc_QBH_ADD6_8000_ALT": 0.0,
+            "n_exp_final_binbin2_proc_QBH_ADD6_8000": 68233.12255859375,
+            "n_exp_final_binbin2_proc_QBH_ADD6_8000_ALT": 0.0,
+            "n_exp_final_binbin3_proc_QBH_ADD6_8000": 17732.21337890625,
+            "n_exp_final_binbin3_proc_QBH_ADD6_8000_ALT": 0.0,
+            "n_exp_final_binbin4_proc_QBH_ADD6_8000": 5040.483581542969,
+            "n_exp_final_binbin4_proc_QBH_ADD6_8000_ALT": 0.0,
+            "n_exp_final_binbin5_proc_QBH_ADD6_8000": 1423.0624771118164,
+            "n_exp_final_binbin5_proc_QBH_ADD6_8000_ALT": 0.0,
+            "n_exp_final_binbin6_proc_QBH_ADD6_8000": 432.99999809265137,
+            "n_exp_final_binbin6_proc_QBH_ADD6_8000_ALT": 0.0,
+            "n_exp_final_binbin7_proc_QBH_ADD6_8000": 49.999999046325684,
+            "n_exp_final_binbin7_proc_QBH_ADD6_8000_ALT": 0.0
+          }
+        }
+      },
+      "rows": [
+        {
+          "quantile": 0.02500000037252903,
+          "limit": 0.193603515625
+        },
+        {
+          "quantile": 0.1599999964237213,
+          "limit": 0.2639709413051605
+        },
+        {
+          "quantile": 0.5,
+          "limit": 0.3812499940395355
+        },
+        {
+          "quantile": 0.8399999737739563,
+          "limit": 0.5560130476951599
+        },
+        {
+          "quantile": 0.9750000238418579,
+          "limit": 0.7704718112945557
+        },
+        {
+          "quantile": -1.0,
+          "limit": 0.7883223863555694
+        }
+      ],
+      "complete_quantiles": true,
+      "boundary_or_above": false,
+      "output_sha256": "f619f37b6dd83011f91cc96669e9a10d0dc87184cbca8096adb83fd22c672ea6",
+      "exitcode": 0
+    },
+    "8500": {
+      "mapping_pass": true,
+      "provenance": {
+        "card_sha256": "c7eef01f32b3346b454e28cf7074f1c1b7785ce89dadb69e74939516fca6ca43",
+        "shape_sha256": "c778dc26df3b7b430da7ebaa2cb0aed03511af5e3a844d292f8040b7f6423588",
+        "workspace_sha256": "312a9e7bb73fd391cc34cc5bec1091f164b379264719c263da476aa80a64451b",
+        "checked": 16,
+        "endpoint_yields": {
+          "0.0": {
+            "n_exp_binbin0_proc_QBH_ADD6_8500": 0.0,
+            "n_exp_binbin0_proc_QBH_ADD6_8500_ALT": 1363868.140625,
+            "n_exp_binbin1_proc_QBH_ADD6_8500": 0.0,
+            "n_exp_binbin1_proc_QBH_ADD6_8500_ALT": 283202.837890625,
+            "n_exp_final_binbin2_proc_QBH_ADD6_8500": 0.0,
+            "n_exp_final_binbin2_proc_QBH_ADD6_8500_ALT": 68233.12255859375,
+            "n_exp_final_binbin3_proc_QBH_ADD6_8500": 0.0,
+            "n_exp_final_binbin3_proc_QBH_ADD6_8500_ALT": 17732.21337890625,
+            "n_exp_final_binbin4_proc_QBH_ADD6_8500": 0.0,
+            "n_exp_final_binbin4_proc_QBH_ADD6_8500_ALT": 5040.483612060547,
+            "n_exp_final_binbin5_proc_QBH_ADD6_8500": 0.0,
+            "n_exp_final_binbin5_proc_QBH_ADD6_8500_ALT": 1423.0624771118164,
+            "n_exp_final_binbin6_proc_QBH_ADD6_8500": 0.0,
+            "n_exp_final_binbin6_proc_QBH_ADD6_8500_ALT": 433.00000381469727,
+            "n_exp_final_binbin7_proc_QBH_ADD6_8500": 0.0,
+            "n_exp_final_binbin7_proc_QBH_ADD6_8500_ALT": 49.99999952316284
+          },
+          "1.0": {
+            "n_exp_binbin0_proc_QBH_ADD6_8500": 1363868.140625,
+            "n_exp_binbin0_proc_QBH_ADD6_8500_ALT": 0.0,
+            "n_exp_binbin1_proc_QBH_ADD6_8500": 283202.837890625,
+            "n_exp_binbin1_proc_QBH_ADD6_8500_ALT": 0.0,
+            "n_exp_final_binbin2_proc_QBH_ADD6_8500": 68233.12255859375,
+            "n_exp_final_binbin2_proc_QBH_ADD6_8500_ALT": 0.0,
+            "n_exp_final_binbin3_proc_QBH_ADD6_8500": 17732.21337890625,
+            "n_exp_final_binbin3_proc_QBH_ADD6_8500_ALT": 0.0,
+            "n_exp_final_binbin4_proc_QBH_ADD6_8500": 5040.483551025391,
+            "n_exp_final_binbin4_proc_QBH_ADD6_8500_ALT": 0.0,
+            "n_exp_final_binbin5_proc_QBH_ADD6_8500": 1423.0624771118164,
+            "n_exp_final_binbin5_proc_QBH_ADD6_8500_ALT": 0.0,
+            "n_exp_final_binbin6_proc_QBH_ADD6_8500": 433.00000190734863,
+            "n_exp_final_binbin6_proc_QBH_ADD6_8500_ALT": 0.0,
+            "n_exp_final_binbin7_proc_QBH_ADD6_8500": 50.000000953674316,
+            "n_exp_final_binbin7_proc_QBH_ADD6_8500_ALT": 0.0
+          }
+        }
+      },
+      "rows": [
+        {
+          "quantile": 0.02500000037252903,
+          "limit": 0.2459716796875
+        },
+        {
+          "quantile": 0.1599999964237213,
+          "limit": 0.3353729248046875
+        },
+        {
+          "quantile": 0.5,
+          "limit": 0.484375
+        },
+        {
+          "quantile": 0.8399999737739563,
+          "limit": 0.7044792771339417
+        },
+        {
+          "quantile": 0.9750000238418579,
+          "limit": 0.9746319651603699
+        },
+        {
+          "quantile": -1.0,
+          "limit": 0.987036888191434
+        }
+      ],
+      "complete_quantiles": true,
+      "boundary_or_above": false,
+      "output_sha256": "643cc659b49e2a74a6b38c3f831e61e8bc3687655356701c48ee3071c77a579e",
+      "exitcode": 0
+    }
+  }
+}

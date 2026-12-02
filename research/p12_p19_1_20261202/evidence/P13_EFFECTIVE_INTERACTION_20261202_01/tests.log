@@ -1,0 +1,37 @@
+test_H0 (test_eft.P13.test_H0) ... ok
+test_Hplus (test_eft.P13.test_Hplus) ... ok
+test_axial (test_eft.P13.test_axial) ... ok
+test_bad_complex (test_eft.P13.test_bad_complex) ... ok
+test_bad_mass (test_eft.P13.test_bad_mass) ... ok
+test_conjugate (test_eft.P13.test_conjugate) ... ok
+test_coupling_guard (test_eft.P13.test_coupling_guard) ... ok
+test_decouple (test_eft.P13.test_decouple) ... ok
+test_diag_factor (test_eft.P13.test_diag_factor) ... ok
+test_dijet_guard (test_eft.P13.test_dijet_guard) ... ok
+test_dijet_mediator_ratio (test_eft.P13.test_dijet_mediator_ratio) ... ok
+test_dijet_scaling (test_eft.P13.test_dijet_scaling) ... ok
+test_dijet_zero (test_eft.P13.test_dijet_zero) ... ok
+test_flavors (test_eft.P13.test_flavors) ... ok
+test_hermiticity (test_eft.P13.test_hermiticity) ... ok
+test_invalid_ckm (test_eft.P13.test_invalid_ckm) ... ok
+test_left_only (test_eft.P13.test_left_only) ... ok
+test_matrix_symmetric (test_eft.P13.test_matrix_symmetric) ... ok
+test_mixing_complex (test_eft.P13.test_mixing_complex) ... ok
+test_neutrino (test_eft.P13.test_neutrino) ... ok
+test_no_SL_match (test_eft.P13.test_no_SL_match) ... ok
+test_no_running (test_eft.P13.test_no_running) ... ok
+test_no_sigma (test_eft.P13.test_no_sigma) ... ok
+test_no_total_evolution (test_eft.P13.test_no_total_evolution) ... ok
+test_rank_identity (test_eft.P13.test_rank_identity) ... ok
+test_rank_one (test_eft.P13.test_rank_one) ... ok
+test_right_only (test_eft.P13.test_right_only) ... ok
+test_scale_degeneracy (test_eft.P13.test_scale_degeneracy) ... ok
+test_sign (test_eft.P13.test_sign) ... ok
+test_trace (test_eft.P13.test_trace) ... ok
+test_vector (test_eft.P13.test_vector) ... ok
+test_zero_rank (test_eft.P13.test_zero_rank) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 0.209s
+
+OK

@@ -1,0 +1,2259 @@
+{
+  "status": "TECHNICAL_PASS",
+  "scientific_status": "PARTIAL",
+  "base_commit": "aa20a213e8ab41f7f1e4d2b2c3fa264f5321a9bd",
+  "tests": 20,
+  "pair_count": 75,
+  "reference_present_mass_kg": 673295.4607500545,
+  "heat_screen_W": 49000000000000.0,
+  "earth_age_s": 1.43271504e+17,
+  "reference_f_bounds": {
+    "max_f_half_mass_age_window": 1.2543755720060112e-15,
+    "max_f_heat": 6.236768301890218e-08
+  },
+  "reference_Hplus_heat_eta_cap_f1": 6.236768301890218e-08,
+  "reference_point_f1_eta1": {
+    "variant": "H+",
+    "present_mass_kg": 673295.4607500545,
+    "formal_backward_initial_mass_kg": 119425161497.39345,
+    "initial_mass_within_half_window_kg": null,
+    "age_window_status": "OUTSIDE_REFERENCE",
+    "Hawking_W": 7.856633055479911e+20,
+    "conditional_surface_W": 7.856633055479911e+20,
+    "heat_status": "EXCEEDS_ASSUMED_BUDGET",
+    "physical_Earth_exclusion": null
+  },
+  "envelopes": [
+    {
+      "f": 1.0,
+      "eta": 0.0,
+      "minimum_present_mass_age_window_kg": 62430453626.83248,
+      "minimum_present_mass_heat_kg": 0.0,
+      "joint_minimum_present_mass_kg": 62430453626.83248,
+      "formation_mass_at_joint_boundary_kg": 124860907253.66493,
+      "dominant_condition": "AGE_WINDOW"
+    },
+    {
+      "f": 1.0,
+      "eta": 1e-08,
+      "minimum_present_mass_age_window_kg": 62430453626.83248,
+      "minimum_present_mass_heat_kg": 269603.72070868994,
+      "joint_minimum_present_mass_kg": 62430453626.83248,
+      "formation_mass_at_joint_boundary_kg": 124860907253.66493,
+      "dominant_condition": "AGE_WINDOW"
+    },
+    {
+      "f": 1.0,
+      "eta": 1e-06,
+      "minimum_present_mass_age_window_kg": 62430453626.83248,
+      "minimum_present_mass_heat_kg": 2696037.2070868993,
+      "joint_minimum_present_mass_kg": 62430453626.83248,
+      "formation_mass_at_joint_boundary_kg": 124860907253.66493,
+      "dominant_condition": "AGE_WINDOW"
+    },
+    {
+      "f": 1.0,
+      "eta": 0.001,
+      "minimum_present_mass_age_window_kg": 62430453626.83248,
+      "minimum_present_mass_heat_kg": 85256182.30953653,
+      "joint_minimum_present_mass_kg": 62430453626.83248,
+      "formation_mass_at_joint_boundary_kg": 124860907253.66493,
+      "dominant_condition": "AGE_WINDOW"
+    },
+    {
+      "f": 1.0,
+      "eta": 1.0,
+      "minimum_present_mass_age_window_kg": 62430453626.83248,
+      "minimum_present_mass_heat_kg": 2696037207.0868998,
+      "joint_minimum_present_mass_kg": 62430453626.83248,
+      "formation_mass_at_joint_boundary_kg": 124860907253.66493,
+      "dominant_condition": "AGE_WINDOW"
+    },
+    {
+      "f": 10.0,
+      "eta": 0.0,
+      "minimum_present_mass_age_window_kg": 134502335008.07472,
+      "minimum_present_mass_heat_kg": 0.0,
+      "joint_minimum_present_mass_kg": 134502335008.07472,
+      "formation_mass_at_joint_boundary_kg": 269004670016.1494,
+      "dominant_condition": "AGE_WINDOW"
+    },
+    {
+      "f": 10.0,
+      "eta": 1e-08,
+      "minimum_present_mass_age_window_kg": 134502335008.07472,
+      "minimum_present_mass_heat_kg": 852561.8230953653,
+      "joint_minimum_present_mass_kg": 134502335008.07472,
+      "formation_mass_at_joint_boundary_kg": 269004670016.1494,
+      "dominant_condition": "AGE_WINDOW"
+    },
+    {
+      "f": 10.0,
+      "eta": 1e-06,
+      "minimum_present_mass_age_window_kg": 134502335008.07472,
+      "minimum_present_mass_heat_kg": 8525618.230953652,
+      "joint_minimum_present_mass_kg": 134502335008.07472,
+      "formation_mass_at_joint_boundary_kg": 269004670016.1494,
+      "dominant_condition": "AGE_WINDOW"
+    },
+    {
+      "f": 10.0,
+      "eta": 0.001,
+      "minimum_present_mass_age_window_kg": 134502335008.07472,
+      "minimum_present_mass_heat_kg": 269603720.7086899,
+      "joint_minimum_present_mass_kg": 134502335008.07472,
+      "formation_mass_at_joint_boundary_kg": 269004670016.1494,
+      "dominant_condition": "AGE_WINDOW"
+    },
+    {
+      "f": 10.0,
+      "eta": 1.0,
+      "minimum_present_mass_age_window_kg": 134502335008.07472,
+      "minimum_present_mass_heat_kg": 8525618230.953652,
+      "joint_minimum_present_mass_kg": 134502335008.07472,
+      "formation_mass_at_joint_boundary_kg": 269004670016.1494,
+      "dominant_condition": "AGE_WINDOW"
+    },
+    {
+      "f": 100.0,
+      "eta": 0.0,
+      "minimum_present_mass_age_window_kg": 289776496431.68604,
+      "minimum_present_mass_heat_kg": 0.0,
+      "joint_minimum_present_mass_kg": 289776496431.68604,
+      "formation_mass_at_joint_boundary_kg": 579552992863.372,
+      "dominant_condition": "AGE_WINDOW"
+    },
+    {
+      "f": 100.0,
+      "eta": 1e-08,
+      "minimum_present_mass_age_window_kg": 289776496431.68604,
+      "minimum_present_mass_heat_kg": 2696037.2070868993,
+      "joint_minimum_present_mass_kg": 289776496431.68604,
+      "formation_mass_at_joint_boundary_kg": 579552992863.372,
+      "dominant_condition": "AGE_WINDOW"
+    },
+    {
+      "f": 100.0,
+      "eta": 1e-06,
+      "minimum_present_mass_age_window_kg": 289776496431.68604,
+      "minimum_present_mass_heat_kg": 26960372.070868995,
+      "joint_minimum_present_mass_kg": 289776496431.68604,
+      "formation_mass_at_joint_boundary_kg": 579552992863.372,
+      "dominant_condition": "AGE_WINDOW"
+    },
+    {
+      "f": 100.0,
+      "eta": 0.001,
+      "minimum_present_mass_age_window_kg": 289776496431.68604,
+      "minimum_present_mass_heat_kg": 852561823.0953654,
+      "joint_minimum_present_mass_kg": 289776496431.68604,
+      "formation_mass_at_joint_boundary_kg": 579552992863.372,
+      "dominant_condition": "AGE_WINDOW"
+    },
+    {
+      "f": 100.0,
+      "eta": 1.0,
+      "minimum_present_mass_age_window_kg": 289776496431.68604,
+      "minimum_present_mass_heat_kg": 26960372070.868996,
+      "joint_minimum_present_mass_kg": 289776496431.68604,
+      "formation_mass_at_joint_boundary_kg": 579552992863.372,
+      "dominant_condition": "AGE_WINDOW"
+    }
+  ],
+  "pairs": [
+    {
+      "mass_kg": 673295.4607500545,
+      "f": 1.0,
+      "eta": 0.0,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 673295.4607500545,
+        "formal_backward_initial_mass_kg": 673295.460750054,
+        "initial_mass_within_half_window_kg": 673295.460750054,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 673295.4607500545,
+        "formal_backward_initial_mass_kg": 119425161497.39345,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 7.856633055479911e+20,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 673295.4607500545,
+      "f": 1.0,
+      "eta": 1e-08,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 673295.4607500545,
+        "formal_backward_initial_mass_kg": 673295.460750054,
+        "initial_mass_within_half_window_kg": 673295.460750054,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 673295.4607500545,
+        "formal_backward_initial_mass_kg": 119425161497.39345,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 7.856633055479911e+20,
+        "conditional_surface_W": 7856633055479.911,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 673295.4607500545,
+      "f": 1.0,
+      "eta": 1e-06,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 673295.4607500545,
+        "formal_backward_initial_mass_kg": 673295.460750054,
+        "initial_mass_within_half_window_kg": 673295.460750054,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 673295.4607500545,
+        "formal_backward_initial_mass_kg": 119425161497.39345,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 7.856633055479911e+20,
+        "conditional_surface_W": 785663305547991.0,
+        "heat_status": "EXCEEDS_ASSUMED_BUDGET",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 673295.4607500545,
+      "f": 1.0,
+      "eta": 0.001,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 673295.4607500545,
+        "formal_backward_initial_mass_kg": 673295.460750054,
+        "initial_mass_within_half_window_kg": 673295.460750054,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 673295.4607500545,
+        "formal_backward_initial_mass_kg": 119425161497.39345,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 7.856633055479911e+20,
+        "conditional_surface_W": 7.856633055479912e+17,
+        "heat_status": "EXCEEDS_ASSUMED_BUDGET",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 673295.4607500545,
+      "f": 1.0,
+      "eta": 1.0,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 673295.4607500545,
+        "formal_backward_initial_mass_kg": 673295.460750054,
+        "initial_mass_within_half_window_kg": 673295.460750054,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 673295.4607500545,
+        "formal_backward_initial_mass_kg": 119425161497.39345,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 7.856633055479911e+20,
+        "conditional_surface_W": 7.856633055479911e+20,
+        "heat_status": "EXCEEDS_ASSUMED_BUDGET",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 673295.4607500545,
+      "f": 10.0,
+      "eta": 0.0,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 673295.4607500545,
+        "formal_backward_initial_mass_kg": 673295.460750054,
+        "initial_mass_within_half_window_kg": 673295.460750054,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 673295.4607500545,
+        "formal_backward_initial_mass_kg": 257293710792.6445,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 7.856633055479909e+21,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 673295.4607500545,
+      "f": 10.0,
+      "eta": 1e-08,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 673295.4607500545,
+        "formal_backward_initial_mass_kg": 673295.460750054,
+        "initial_mass_within_half_window_kg": 673295.460750054,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 673295.4607500545,
+        "formal_backward_initial_mass_kg": 257293710792.6445,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 7.856633055479909e+21,
+        "conditional_surface_W": 78566330554799.1,
+        "heat_status": "EXCEEDS_ASSUMED_BUDGET",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 673295.4607500545,
+      "f": 10.0,
+      "eta": 1e-06,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 673295.4607500545,
+        "formal_backward_initial_mass_kg": 673295.460750054,
+        "initial_mass_within_half_window_kg": 673295.460750054,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 673295.4607500545,
+        "formal_backward_initial_mass_kg": 257293710792.6445,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 7.856633055479909e+21,
+        "conditional_surface_W": 7856633055479908.0,
+        "heat_status": "EXCEEDS_ASSUMED_BUDGET",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 673295.4607500545,
+      "f": 10.0,
+      "eta": 0.001,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 673295.4607500545,
+        "formal_backward_initial_mass_kg": 673295.460750054,
+        "initial_mass_within_half_window_kg": 673295.460750054,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 673295.4607500545,
+        "formal_backward_initial_mass_kg": 257293710792.6445,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 7.856633055479909e+21,
+        "conditional_surface_W": 7.856633055479908e+18,
+        "heat_status": "EXCEEDS_ASSUMED_BUDGET",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 673295.4607500545,
+      "f": 10.0,
+      "eta": 1.0,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 673295.4607500545,
+        "formal_backward_initial_mass_kg": 673295.460750054,
+        "initial_mass_within_half_window_kg": 673295.460750054,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 673295.4607500545,
+        "formal_backward_initial_mass_kg": 257293710792.6445,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 7.856633055479909e+21,
+        "conditional_surface_W": 7.856633055479909e+21,
+        "heat_status": "EXCEEDS_ASSUMED_BUDGET",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 673295.4607500545,
+      "f": 100.0,
+      "eta": 0.0,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 673295.4607500545,
+        "formal_backward_initial_mass_kg": 673295.460750054,
+        "initial_mass_within_half_window_kg": 673295.460750054,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 673295.4607500545,
+        "formal_backward_initial_mass_kg": 554322496058.7041,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 7.85663305547991e+22,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 673295.4607500545,
+      "f": 100.0,
+      "eta": 1e-08,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 673295.4607500545,
+        "formal_backward_initial_mass_kg": 673295.460750054,
+        "initial_mass_within_half_window_kg": 673295.460750054,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 673295.4607500545,
+        "formal_backward_initial_mass_kg": 554322496058.7041,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 7.85663305547991e+22,
+        "conditional_surface_W": 785663305547991.0,
+        "heat_status": "EXCEEDS_ASSUMED_BUDGET",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 673295.4607500545,
+      "f": 100.0,
+      "eta": 1e-06,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 673295.4607500545,
+        "formal_backward_initial_mass_kg": 673295.460750054,
+        "initial_mass_within_half_window_kg": 673295.460750054,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 673295.4607500545,
+        "formal_backward_initial_mass_kg": 554322496058.7041,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 7.85663305547991e+22,
+        "conditional_surface_W": 7.85663305547991e+16,
+        "heat_status": "EXCEEDS_ASSUMED_BUDGET",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 673295.4607500545,
+      "f": 100.0,
+      "eta": 0.001,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 673295.4607500545,
+        "formal_backward_initial_mass_kg": 673295.460750054,
+        "initial_mass_within_half_window_kg": 673295.460750054,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 673295.4607500545,
+        "formal_backward_initial_mass_kg": 554322496058.7041,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 7.85663305547991e+22,
+        "conditional_surface_W": 7.85663305547991e+19,
+        "heat_status": "EXCEEDS_ASSUMED_BUDGET",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 673295.4607500545,
+      "f": 100.0,
+      "eta": 1.0,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 673295.4607500545,
+        "formal_backward_initial_mass_kg": 673295.460750054,
+        "initial_mass_within_half_window_kg": 673295.460750054,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 673295.4607500545,
+        "formal_backward_initial_mass_kg": 554322496058.7041,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 7.85663305547991e+22,
+        "conditional_surface_W": 7.85663305547991e+22,
+        "heat_status": "EXCEEDS_ASSUMED_BUDGET",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 1000000000.0,
+      "f": 1.0,
+      "eta": 0.0,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 1000000000.0,
+        "formal_backward_initial_mass_kg": 999999999.9999988,
+        "initial_mass_within_half_window_kg": 999999999.9999988,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 1000000000.0,
+        "formal_backward_initial_mass_kg": 119425184868.91493,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 356162214477849.6,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 1000000000.0,
+      "f": 1.0,
+      "eta": 1e-08,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 1000000000.0,
+        "formal_backward_initial_mass_kg": 999999999.9999988,
+        "initial_mass_within_half_window_kg": 999999999.9999988,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 1000000000.0,
+        "formal_backward_initial_mass_kg": 119425184868.91493,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 356162214477849.6,
+        "conditional_surface_W": 3561622.144778496,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 1000000000.0,
+      "f": 1.0,
+      "eta": 1e-06,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 1000000000.0,
+        "formal_backward_initial_mass_kg": 999999999.9999988,
+        "initial_mass_within_half_window_kg": 999999999.9999988,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 1000000000.0,
+        "formal_backward_initial_mass_kg": 119425184868.91493,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 356162214477849.6,
+        "conditional_surface_W": 356162214.4778496,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 1000000000.0,
+      "f": 1.0,
+      "eta": 0.001,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 1000000000.0,
+        "formal_backward_initial_mass_kg": 999999999.9999988,
+        "initial_mass_within_half_window_kg": 999999999.9999988,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 1000000000.0,
+        "formal_backward_initial_mass_kg": 119425184868.91493,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 356162214477849.6,
+        "conditional_surface_W": 356162214477.8496,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 1000000000.0,
+      "f": 1.0,
+      "eta": 1.0,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 1000000000.0,
+        "formal_backward_initial_mass_kg": 999999999.9999988,
+        "initial_mass_within_half_window_kg": 999999999.9999988,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 1000000000.0,
+        "formal_backward_initial_mass_kg": 119425184868.91493,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 356162214477849.6,
+        "conditional_surface_W": 356162214477849.6,
+        "heat_status": "EXCEEDS_ASSUMED_BUDGET",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 1000000000.0,
+      "f": 10.0,
+      "eta": 0.0,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 1000000000.0,
+        "formal_backward_initial_mass_kg": 999999999.9999988,
+        "initial_mass_within_half_window_kg": 999999999.9999988,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 1000000000.0,
+        "formal_backward_initial_mass_kg": 257293715827.88705,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 3561622144778495.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 1000000000.0,
+      "f": 10.0,
+      "eta": 1e-08,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 1000000000.0,
+        "formal_backward_initial_mass_kg": 999999999.9999988,
+        "initial_mass_within_half_window_kg": 999999999.9999988,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 1000000000.0,
+        "formal_backward_initial_mass_kg": 257293715827.88705,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 3561622144778495.0,
+        "conditional_surface_W": 35616221.44778495,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 1000000000.0,
+      "f": 10.0,
+      "eta": 1e-06,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 1000000000.0,
+        "formal_backward_initial_mass_kg": 999999999.9999988,
+        "initial_mass_within_half_window_kg": 999999999.9999988,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 1000000000.0,
+        "formal_backward_initial_mass_kg": 257293715827.88705,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 3561622144778495.0,
+        "conditional_surface_W": 3561622144.778495,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 1000000000.0,
+      "f": 10.0,
+      "eta": 0.001,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 1000000000.0,
+        "formal_backward_initial_mass_kg": 999999999.9999988,
+        "initial_mass_within_half_window_kg": 999999999.9999988,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 1000000000.0,
+        "formal_backward_initial_mass_kg": 257293715827.88705,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 3561622144778495.0,
+        "conditional_surface_W": 3561622144778.495,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 1000000000.0,
+      "f": 10.0,
+      "eta": 1.0,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 1000000000.0,
+        "formal_backward_initial_mass_kg": 999999999.9999988,
+        "initial_mass_within_half_window_kg": 999999999.9999988,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 1000000000.0,
+        "formal_backward_initial_mass_kg": 257293715827.88705,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 3561622144778495.0,
+        "conditional_surface_W": 3561622144778495.0,
+        "heat_status": "EXCEEDS_ASSUMED_BUDGET",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 1000000000.0,
+      "f": 100.0,
+      "eta": 0.0,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 1000000000.0,
+        "formal_backward_initial_mass_kg": 999999999.9999988,
+        "initial_mass_within_half_window_kg": 999999999.9999988,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 1000000000.0,
+        "formal_backward_initial_mass_kg": 554322497143.5143,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 3.561622144778496e+16,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 1000000000.0,
+      "f": 100.0,
+      "eta": 1e-08,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 1000000000.0,
+        "formal_backward_initial_mass_kg": 999999999.9999988,
+        "initial_mass_within_half_window_kg": 999999999.9999988,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 1000000000.0,
+        "formal_backward_initial_mass_kg": 554322497143.5143,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 3.561622144778496e+16,
+        "conditional_surface_W": 356162214.4778496,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 1000000000.0,
+      "f": 100.0,
+      "eta": 1e-06,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 1000000000.0,
+        "formal_backward_initial_mass_kg": 999999999.9999988,
+        "initial_mass_within_half_window_kg": 999999999.9999988,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 1000000000.0,
+        "formal_backward_initial_mass_kg": 554322497143.5143,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 3.561622144778496e+16,
+        "conditional_surface_W": 35616221447.78496,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 1000000000.0,
+      "f": 100.0,
+      "eta": 0.001,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 1000000000.0,
+        "formal_backward_initial_mass_kg": 999999999.9999988,
+        "initial_mass_within_half_window_kg": 999999999.9999988,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 1000000000.0,
+        "formal_backward_initial_mass_kg": 554322497143.5143,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 3.561622144778496e+16,
+        "conditional_surface_W": 35616221447784.96,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 1000000000.0,
+      "f": 100.0,
+      "eta": 1.0,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 1000000000.0,
+        "formal_backward_initial_mass_kg": 999999999.9999988,
+        "initial_mass_within_half_window_kg": 999999999.9999988,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 1000000000.0,
+        "formal_backward_initial_mass_kg": 554322497143.5143,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 3.561622144778496e+16,
+        "conditional_surface_W": 3.561622144778496e+16,
+        "heat_status": "EXCEEDS_ASSUMED_BUDGET",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 10000000000.0,
+      "f": 1.0,
+      "eta": 0.0,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 10000000000.0,
+        "formal_backward_initial_mass_kg": 9999999999.999987,
+        "initial_mass_within_half_window_kg": 9999999999.999987,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 10000000000.0,
+        "formal_backward_initial_mass_kg": 119448528451.12778,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 3561622144778.496,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 10000000000.0,
+      "f": 1.0,
+      "eta": 1e-08,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 10000000000.0,
+        "formal_backward_initial_mass_kg": 9999999999.999987,
+        "initial_mass_within_half_window_kg": 9999999999.999987,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 10000000000.0,
+        "formal_backward_initial_mass_kg": 119448528451.12778,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 3561622144778.496,
+        "conditional_surface_W": 35616.22144778496,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 10000000000.0,
+      "f": 1.0,
+      "eta": 1e-06,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 10000000000.0,
+        "formal_backward_initial_mass_kg": 9999999999.999987,
+        "initial_mass_within_half_window_kg": 9999999999.999987,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 10000000000.0,
+        "formal_backward_initial_mass_kg": 119448528451.12778,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 3561622144778.496,
+        "conditional_surface_W": 3561622.144778496,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 10000000000.0,
+      "f": 1.0,
+      "eta": 0.001,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 10000000000.0,
+        "formal_backward_initial_mass_kg": 9999999999.999987,
+        "initial_mass_within_half_window_kg": 9999999999.999987,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 10000000000.0,
+        "formal_backward_initial_mass_kg": 119448528451.12778,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 3561622144778.496,
+        "conditional_surface_W": 3561622144.7784963,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 10000000000.0,
+      "f": 1.0,
+      "eta": 1.0,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 10000000000.0,
+        "formal_backward_initial_mass_kg": 9999999999.999987,
+        "initial_mass_within_half_window_kg": 9999999999.999987,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 10000000000.0,
+        "formal_backward_initial_mass_kg": 119448528451.12778,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 3561622144778.496,
+        "conditional_surface_W": 3561622144778.496,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 10000000000.0,
+      "f": 10.0,
+      "eta": 0.0,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 10000000000.0,
+        "formal_backward_initial_mass_kg": 9999999999.999987,
+        "initial_mass_within_half_window_kg": 9999999999.999987,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 10000000000.0,
+        "formal_backward_initial_mass_kg": 257298745936.7571,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 35616221447784.95,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 10000000000.0,
+      "f": 10.0,
+      "eta": 1e-08,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 10000000000.0,
+        "formal_backward_initial_mass_kg": 9999999999.999987,
+        "initial_mass_within_half_window_kg": 9999999999.999987,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 10000000000.0,
+        "formal_backward_initial_mass_kg": 257298745936.7571,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 35616221447784.95,
+        "conditional_surface_W": 356162.21447784954,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 10000000000.0,
+      "f": 10.0,
+      "eta": 1e-06,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 10000000000.0,
+        "formal_backward_initial_mass_kg": 9999999999.999987,
+        "initial_mass_within_half_window_kg": 9999999999.999987,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 10000000000.0,
+        "formal_backward_initial_mass_kg": 257298745936.7571,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 35616221447784.95,
+        "conditional_surface_W": 35616221.44778495,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 10000000000.0,
+      "f": 10.0,
+      "eta": 0.001,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 10000000000.0,
+        "formal_backward_initial_mass_kg": 9999999999.999987,
+        "initial_mass_within_half_window_kg": 9999999999.999987,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 10000000000.0,
+        "formal_backward_initial_mass_kg": 257298745936.7571,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 35616221447784.95,
+        "conditional_surface_W": 35616221447.78495,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 10000000000.0,
+      "f": 10.0,
+      "eta": 1.0,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 10000000000.0,
+        "formal_backward_initial_mass_kg": 9999999999.999987,
+        "initial_mass_within_half_window_kg": 9999999999.999987,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 10000000000.0,
+        "formal_backward_initial_mass_kg": 257298745936.7571,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 35616221447784.95,
+        "conditional_surface_W": 35616221447784.95,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 10000000000.0,
+      "f": 100.0,
+      "eta": 0.0,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 10000000000.0,
+        "formal_backward_initial_mass_kg": 9999999999.999987,
+        "initial_mass_within_half_window_kg": 9999999999.999987,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 10000000000.0,
+        "formal_backward_initial_mass_kg": 554323580866.7249,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 356162214477849.56,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 10000000000.0,
+      "f": 100.0,
+      "eta": 1e-08,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 10000000000.0,
+        "formal_backward_initial_mass_kg": 9999999999.999987,
+        "initial_mass_within_half_window_kg": 9999999999.999987,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 10000000000.0,
+        "formal_backward_initial_mass_kg": 554323580866.7249,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 356162214477849.56,
+        "conditional_surface_W": 3561622.1447784957,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 10000000000.0,
+      "f": 100.0,
+      "eta": 1e-06,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 10000000000.0,
+        "formal_backward_initial_mass_kg": 9999999999.999987,
+        "initial_mass_within_half_window_kg": 9999999999.999987,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 10000000000.0,
+        "formal_backward_initial_mass_kg": 554323580866.7249,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 356162214477849.56,
+        "conditional_surface_W": 356162214.47784954,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 10000000000.0,
+      "f": 100.0,
+      "eta": 0.001,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 10000000000.0,
+        "formal_backward_initial_mass_kg": 9999999999.999987,
+        "initial_mass_within_half_window_kg": 9999999999.999987,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 10000000000.0,
+        "formal_backward_initial_mass_kg": 554323580866.7249,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 356162214477849.56,
+        "conditional_surface_W": 356162214477.84955,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 10000000000.0,
+      "f": 100.0,
+      "eta": 1.0,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 10000000000.0,
+        "formal_backward_initial_mass_kg": 9999999999.999987,
+        "initial_mass_within_half_window_kg": 9999999999.999987,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 10000000000.0,
+        "formal_backward_initial_mass_kg": 554323580866.7249,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 356162214477849.56,
+        "conditional_surface_W": 356162214477849.56,
+        "heat_status": "EXCEEDS_ASSUMED_BUDGET",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 100000000000.0,
+      "f": 1.0,
+      "eta": 0.0,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 100000000000.0,
+        "formal_backward_initial_mass_kg": 99999999999.99986,
+        "initial_mass_within_half_window_kg": 99999999999.99986,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 100000000000.0,
+        "formal_backward_initial_mass_kg": 139304127580.2289,
+        "initial_mass_within_half_window_kg": 139304127580.2289,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 35616221447.78496,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 100000000000.0,
+      "f": 1.0,
+      "eta": 1e-08,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 100000000000.0,
+        "formal_backward_initial_mass_kg": 99999999999.99986,
+        "initial_mass_within_half_window_kg": 99999999999.99986,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 100000000000.0,
+        "formal_backward_initial_mass_kg": 139304127580.2289,
+        "initial_mass_within_half_window_kg": 139304127580.2289,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 35616221447.78496,
+        "conditional_surface_W": 356.1622144778496,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 100000000000.0,
+      "f": 1.0,
+      "eta": 1e-06,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 100000000000.0,
+        "formal_backward_initial_mass_kg": 99999999999.99986,
+        "initial_mass_within_half_window_kg": 99999999999.99986,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 100000000000.0,
+        "formal_backward_initial_mass_kg": 139304127580.2289,
+        "initial_mass_within_half_window_kg": 139304127580.2289,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 35616221447.78496,
+        "conditional_surface_W": 35616.221447784956,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 100000000000.0,
+      "f": 1.0,
+      "eta": 0.001,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 100000000000.0,
+        "formal_backward_initial_mass_kg": 99999999999.99986,
+        "initial_mass_within_half_window_kg": 99999999999.99986,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 100000000000.0,
+        "formal_backward_initial_mass_kg": 139304127580.2289,
+        "initial_mass_within_half_window_kg": 139304127580.2289,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 35616221447.78496,
+        "conditional_surface_W": 35616221.44778496,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 100000000000.0,
+      "f": 1.0,
+      "eta": 1.0,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 100000000000.0,
+        "formal_backward_initial_mass_kg": 99999999999.99986,
+        "initial_mass_within_half_window_kg": 99999999999.99986,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 100000000000.0,
+        "formal_backward_initial_mass_kg": 139304127580.2289,
+        "initial_mass_within_half_window_kg": 139304127580.2289,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 35616221447.78496,
+        "conditional_surface_W": 35616221447.78496,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 100000000000.0,
+      "f": 10.0,
+      "eta": 0.0,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 100000000000.0,
+        "formal_backward_initial_mass_kg": 99999999999.99986,
+        "initial_mass_within_half_window_kg": 99999999999.99986,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 100000000000.0,
+        "formal_backward_initial_mass_kg": 262233507075.43527,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 356162214477.8495,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 100000000000.0,
+      "f": 10.0,
+      "eta": 1e-08,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 100000000000.0,
+        "formal_backward_initial_mass_kg": 99999999999.99986,
+        "initial_mass_within_half_window_kg": 99999999999.99986,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 100000000000.0,
+        "formal_backward_initial_mass_kg": 262233507075.43527,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 356162214477.8495,
+        "conditional_surface_W": 3561.622144778495,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 100000000000.0,
+      "f": 10.0,
+      "eta": 1e-06,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 100000000000.0,
+        "formal_backward_initial_mass_kg": 99999999999.99986,
+        "initial_mass_within_half_window_kg": 99999999999.99986,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 100000000000.0,
+        "formal_backward_initial_mass_kg": 262233507075.43527,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 356162214477.8495,
+        "conditional_surface_W": 356162.2144778495,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 100000000000.0,
+      "f": 10.0,
+      "eta": 0.001,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 100000000000.0,
+        "formal_backward_initial_mass_kg": 99999999999.99986,
+        "initial_mass_within_half_window_kg": 99999999999.99986,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 100000000000.0,
+        "formal_backward_initial_mass_kg": 262233507075.43527,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 356162214477.8495,
+        "conditional_surface_W": 356162214.4778495,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 100000000000.0,
+      "f": 10.0,
+      "eta": 1.0,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 100000000000.0,
+        "formal_backward_initial_mass_kg": 99999999999.99986,
+        "initial_mass_within_half_window_kg": 99999999999.99986,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 100000000000.0,
+        "formal_backward_initial_mass_kg": 262233507075.43527,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 356162214477.8495,
+        "conditional_surface_W": 356162214477.8495,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 100000000000.0,
+      "f": 100.0,
+      "eta": 0.0,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 100000000000.0,
+        "formal_backward_initial_mass_kg": 99999999999.99986,
+        "initial_mass_within_half_window_kg": 99999999999.99986,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 100000000000.0,
+        "formal_backward_initial_mass_kg": 555405190124.3329,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 3561622144778.4956,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 100000000000.0,
+      "f": 100.0,
+      "eta": 1e-08,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 100000000000.0,
+        "formal_backward_initial_mass_kg": 99999999999.99986,
+        "initial_mass_within_half_window_kg": 99999999999.99986,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 100000000000.0,
+        "formal_backward_initial_mass_kg": 555405190124.3329,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 3561622144778.4956,
+        "conditional_surface_W": 35616.221447784956,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 100000000000.0,
+      "f": 100.0,
+      "eta": 1e-06,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 100000000000.0,
+        "formal_backward_initial_mass_kg": 99999999999.99986,
+        "initial_mass_within_half_window_kg": 99999999999.99986,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 100000000000.0,
+        "formal_backward_initial_mass_kg": 555405190124.3329,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 3561622144778.4956,
+        "conditional_surface_W": 3561622.1447784957,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 100000000000.0,
+      "f": 100.0,
+      "eta": 0.001,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 100000000000.0,
+        "formal_backward_initial_mass_kg": 99999999999.99986,
+        "initial_mass_within_half_window_kg": 99999999999.99986,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 100000000000.0,
+        "formal_backward_initial_mass_kg": 555405190124.3329,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 3561622144778.4956,
+        "conditional_surface_W": 3561622144.778496,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 100000000000.0,
+      "f": 100.0,
+      "eta": 1.0,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 100000000000.0,
+        "formal_backward_initial_mass_kg": 99999999999.99986,
+        "initial_mass_within_half_window_kg": 99999999999.99986,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 100000000000.0,
+        "formal_backward_initial_mass_kg": 555405190124.3329,
+        "initial_mass_within_half_window_kg": null,
+        "age_window_status": "OUTSIDE_REFERENCE",
+        "Hawking_W": 3561622144778.4956,
+        "conditional_surface_W": 3561622144778.4956,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 1000000000000.0,
+      "f": 1.0,
+      "eta": 0.0,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 1000000000000.0,
+        "formal_backward_initial_mass_kg": 999999999999.9985,
+        "initial_mass_within_half_window_kg": 999999999999.9985,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 1000000000000.0,
+        "formal_backward_initial_mass_kg": 1000567439866.0565,
+        "initial_mass_within_half_window_kg": 1000567439866.0565,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 356162214.4778496,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 1000000000000.0,
+      "f": 1.0,
+      "eta": 1e-08,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 1000000000000.0,
+        "formal_backward_initial_mass_kg": 999999999999.9985,
+        "initial_mass_within_half_window_kg": 999999999999.9985,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 1000000000000.0,
+        "formal_backward_initial_mass_kg": 1000567439866.0565,
+        "initial_mass_within_half_window_kg": 1000567439866.0565,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 356162214.4778496,
+        "conditional_surface_W": 3.561622144778496,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 1000000000000.0,
+      "f": 1.0,
+      "eta": 1e-06,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 1000000000000.0,
+        "formal_backward_initial_mass_kg": 999999999999.9985,
+        "initial_mass_within_half_window_kg": 999999999999.9985,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 1000000000000.0,
+        "formal_backward_initial_mass_kg": 1000567439866.0565,
+        "initial_mass_within_half_window_kg": 1000567439866.0565,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 356162214.4778496,
+        "conditional_surface_W": 356.1622144778496,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 1000000000000.0,
+      "f": 1.0,
+      "eta": 0.001,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 1000000000000.0,
+        "formal_backward_initial_mass_kg": 999999999999.9985,
+        "initial_mass_within_half_window_kg": 999999999999.9985,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 1000000000000.0,
+        "formal_backward_initial_mass_kg": 1000567439866.0565,
+        "initial_mass_within_half_window_kg": 1000567439866.0565,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 356162214.4778496,
+        "conditional_surface_W": 356162.2144778496,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 1000000000000.0,
+      "f": 1.0,
+      "eta": 1.0,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 1000000000000.0,
+        "formal_backward_initial_mass_kg": 999999999999.9985,
+        "initial_mass_within_half_window_kg": 999999999999.9985,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 1000000000000.0,
+        "formal_backward_initial_mass_kg": 1000567439866.0565,
+        "initial_mass_within_half_window_kg": 1000567439866.0565,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 356162214.4778496,
+        "conditional_surface_W": 356162214.4778496,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 1000000000000.0,
+      "f": 10.0,
+      "eta": 0.0,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 1000000000000.0,
+        "formal_backward_initial_mass_kg": 999999999999.9985,
+        "initial_mass_within_half_window_kg": 999999999999.9985,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 1000000000000.0,
+        "formal_backward_initial_mass_kg": 1005645685402.8749,
+        "initial_mass_within_half_window_kg": 1005645685402.8749,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 3561622144.7784953,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 1000000000000.0,
+      "f": 10.0,
+      "eta": 1e-08,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 1000000000000.0,
+        "formal_backward_initial_mass_kg": 999999999999.9985,
+        "initial_mass_within_half_window_kg": 999999999999.9985,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 1000000000000.0,
+        "formal_backward_initial_mass_kg": 1005645685402.8749,
+        "initial_mass_within_half_window_kg": 1005645685402.8749,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 3561622144.7784953,
+        "conditional_surface_W": 35.61622144778495,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 1000000000000.0,
+      "f": 10.0,
+      "eta": 1e-06,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 1000000000000.0,
+        "formal_backward_initial_mass_kg": 999999999999.9985,
+        "initial_mass_within_half_window_kg": 999999999999.9985,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 1000000000000.0,
+        "formal_backward_initial_mass_kg": 1005645685402.8749,
+        "initial_mass_within_half_window_kg": 1005645685402.8749,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 3561622144.7784953,
+        "conditional_surface_W": 3561.622144778495,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 1000000000000.0,
+      "f": 10.0,
+      "eta": 0.001,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 1000000000000.0,
+        "formal_backward_initial_mass_kg": 999999999999.9985,
+        "initial_mass_within_half_window_kg": 999999999999.9985,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 1000000000000.0,
+        "formal_backward_initial_mass_kg": 1005645685402.8749,
+        "initial_mass_within_half_window_kg": 1005645685402.8749,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 3561622144.7784953,
+        "conditional_surface_W": 3561622.144778495,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 1000000000000.0,
+      "f": 10.0,
+      "eta": 1.0,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 1000000000000.0,
+        "formal_backward_initial_mass_kg": 999999999999.9985,
+        "initial_mass_within_half_window_kg": 999999999999.9985,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 1000000000000.0,
+        "formal_backward_initial_mass_kg": 1005645685402.8749,
+        "initial_mass_within_half_window_kg": 1005645685402.8749,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 3561622144.7784953,
+        "conditional_surface_W": 3561622144.7784953,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 1000000000000.0,
+      "f": 100.0,
+      "eta": 0.0,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 1000000000000.0,
+        "formal_backward_initial_mass_kg": 999999999999.9985,
+        "initial_mass_within_half_window_kg": 999999999999.9985,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 1000000000000.0,
+        "formal_backward_initial_mass_kg": 1053826874315.398,
+        "initial_mass_within_half_window_kg": 1053826874315.398,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 35616221447.78496,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 1000000000000.0,
+      "f": 100.0,
+      "eta": 1e-08,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 1000000000000.0,
+        "formal_backward_initial_mass_kg": 999999999999.9985,
+        "initial_mass_within_half_window_kg": 999999999999.9985,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 1000000000000.0,
+        "formal_backward_initial_mass_kg": 1053826874315.398,
+        "initial_mass_within_half_window_kg": 1053826874315.398,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 35616221447.78496,
+        "conditional_surface_W": 356.1622144778496,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 1000000000000.0,
+      "f": 100.0,
+      "eta": 1e-06,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 1000000000000.0,
+        "formal_backward_initial_mass_kg": 999999999999.9985,
+        "initial_mass_within_half_window_kg": 999999999999.9985,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 1000000000000.0,
+        "formal_backward_initial_mass_kg": 1053826874315.398,
+        "initial_mass_within_half_window_kg": 1053826874315.398,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 35616221447.78496,
+        "conditional_surface_W": 35616.221447784956,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 1000000000000.0,
+      "f": 100.0,
+      "eta": 0.001,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 1000000000000.0,
+        "formal_backward_initial_mass_kg": 999999999999.9985,
+        "initial_mass_within_half_window_kg": 999999999999.9985,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 1000000000000.0,
+        "formal_backward_initial_mass_kg": 1053826874315.398,
+        "initial_mass_within_half_window_kg": 1053826874315.398,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 35616221447.78496,
+        "conditional_surface_W": 35616221.44778496,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    },
+    {
+      "mass_kg": 1000000000000.0,
+      "f": 100.0,
+      "eta": 1.0,
+      "H0": {
+        "variant": "H0",
+        "present_mass_kg": 1000000000000.0,
+        "formal_backward_initial_mass_kg": 999999999999.9985,
+        "initial_mass_within_half_window_kg": 999999999999.9985,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 0.0,
+        "conditional_surface_W": 0.0,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      },
+      "H+": {
+        "variant": "H+",
+        "present_mass_kg": 1000000000000.0,
+        "formal_backward_initial_mass_kg": 1053826874315.398,
+        "initial_mass_within_half_window_kg": 1053826874315.398,
+        "age_window_status": "WITHIN_REFERENCE",
+        "Hawking_W": 35616221447.78496,
+        "conditional_surface_W": 35616221447.78496,
+        "heat_status": "NOT_EXCLUDED_BY_HEAT_SCREEN",
+        "physical_Earth_exclusion": null
+      }
+    }
+  ],
+  "compensation": [
+    {
+      "R_m": 1.0,
+      "center_depletion": 53.72864905659962,
+      "upper_depletion": 53.72864914608935,
+      "status": "NEGATIVE_CENTER_DENSITY"
+    },
+    {
+      "R_m": 10.0,
+      "center_depletion": 0.053728649056599624,
+      "upper_depletion": 0.05372864995149694,
+      "status": "POSITIVE_DENSITY_SMALL_PERTURBATION_GUARD"
+    },
+    {
+      "R_m": 100.0,
+      "center_depletion": 5.372864905659962e-05,
+      "upper_depletion": 5.372865800557417e-05,
+      "status": "POSITIVE_DENSITY_SMALL_PERTURBATION_GUARD"
+    },
+    {
+      "R_m": 1000.0,
+      "center_depletion": 5.372864905659962e-08,
+      "upper_depletion": 5.3728738546479294e-08,
+      "status": "POSITIVE_DENSITY_SMALL_PERTURBATION_GUARD"
+    },
+    {
+      "R_m": 10000.0,
+      "center_depletion": 5.372864905659963e-11,
+      "upper_depletion": 5.3729543968811375e-11,
+      "status": "POSITIVE_DENSITY_SMALL_PERTURBATION_GUARD"
+    }
+  ],
+  "Hplus_age_window_pass_count": 20,
+  "Hplus_heat_exceed_count": 15,
+  "CMS": {
+    "nominal_bracket_GeV": [
+      14000,
+      15000
+    ],
+    "robust_bracket_GeV": null,
+    "status": "INCONCLUSIVE_MC",
+    "source_sha256": "e4065ded80d9c966598cbefd95110b315fc9dd23d07f86f7a389e580be1c417e"
+  },
+  "matrix_sha256": "c7c1a05bf1199ada368c02955bbb7d752958a9fb3f77fd14dfb583388013c585",
+  "protocol": {
+    "status": "DRAFT_FOR_REVIEW_NOT_PREREGISTERED",
+    "future_data_not_used": true,
+    "H0": "Hawking term zero by stipulation; must still test formation, supply, material response, independent signatures.",
+    "Hplus": "Separate vacuum half-mass domain screen and conditional steady heat cap; outside window is not a physical exclusion.",
+    "CMS": "Require derived signal model, validated likelihood, independent MC convergence and predeclared pointwise/simultaneous decision. Upper CLs MC envelope below .05 is necessary for robust nominal exclusion at that point; not a model-wide proof.",
+    "LHCb": "Require derived complex coefficients, scale running, lifetime, correlations and likelihood; no physical SL limit.",
+    "geophysics": "Reject negative density compensation as internal inconsistency; small-perturbation guard is not a measured bound. Need EOS and joint data.",
+    "family_rejection": "Specify parameter domain and nuisance models before unblinding; reject all allowed points under validated statistical procedure. Do not equate missing signatures with H0 confirmation."
+  },
+  "prior_reports": {
+    "P16_LONG_TERM_BALANCE_20261202_01": "0bf5609a26730eced4522872dc74535fa21f8ac2fa3e08b1d9c78504be2337c3",
+    "P17_GEOPHYSICAL_REFERENCE_20261202_01": "6087983713a470f6b8d77af6bab2a94bbc0e54126ba64452b61be383a5e7a187"
+  },
+  "sigma_SL_project": "UNDEFINED",
+  "SL_exclusion": "UNDEFINED",
+  "repo_unchanged": true,
+  "scope": "Conditional analytic vacuum and steady heat screens only. Present mass distinct from formation mass. f and eta are synthetic sensitivity parameters, eta is fraction appearing as current steady surface heat. No accretion, radiation feedback or thermal storage; no statistical confidence assigned to 49 TW. Formal backward initial mass outside half window is diagnostic only. No novel detector fit. A passing screen is not experimental support.",
+  "artifact_sha256": {
+    "decision.py": "9776c6abaac3bb012308f5851e77254bb88834d3f1dae127005bf14876637eeb",
+    "run_study.py": "8a541fcab9ffd8e81b7d255bf28d113c64d19c588905ba54a371824098a877a6",
+    "SOURCES.md": "ef4f3a6ea90a36be699ab3f1cf70e7c6d7606dcfc69f4c95d6e70c91be85fcd2",
+    "test_decision.py": "9aacc98d642a31f6a861eeec1438263771228e2e303e783880dd2d003b88833e",
+    "tests.log": "bdabf47dd85e4ff0c24b0ee22a6a83018901f674e4724f87460f3fcb1261e73d"
+  }
+}

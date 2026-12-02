@@ -1,0 +1,45 @@
+test_anchor (test_running.T.test_anchor) ... ok
+
+test_beta (test_running.T.test_beta) ... ok
+
+test_cap (test_running.T.test_cap) ... ok
+
+test_composition (test_running.T.test_composition) ... ok
+
+test_domain (test_running.T.test_domain) ... ok
+
+test_identity (test_running.T.test_identity) ... ok
+
+test_invalid_h (test_running.T.test_invalid_h) ... ok
+
+test_inverse (test_running.T.test_inverse) ... ok
+
+test_ir (test_running.T.test_ir) ... ok
+
+test_no_limit (test_running.T.test_no_limit) ... ok
+
+test_ode (test_running.T.test_ode) ... ok
+
+test_phase (test_running.T.test_phase) ... ok
+
+test_square (test_running.T.test_square) ... ok
+
+test_top_continuity (test_running.T.test_top_continuity) ... ok
+
+test_triangle (test_running.T.test_triangle) ... ok
+
+test_uv (test_running.T.test_uv) ... ok
+
+test_vll (test_running.T.test_vll) ... ok
+
+test_zero (test_running.T.test_zero) ... ok
+
+
+
+----------------------------------------------------------------------
+
+Ran 18 tests in 0.018s
+
+
+
+OK

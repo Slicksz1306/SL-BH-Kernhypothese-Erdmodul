@@ -1,0 +1,15 @@
+{
+  "status": "PARTIAL",
+  "scope": "P5 reduced scope, observed TEV only; no new toys, no interpolation of signal templates, P4 pilot excluded from primary 14 TeV point",
+  "alpha": 0.05,
+  "inputs": {
+    "p4": "f91bc7f24bc42653c0b53bd505eb1e69fb2b8d7fc57abb73a5e7884e25b45de8",
+    "pilot": "d6bac70546e1788749c6bd21b739e39e8f86c674a8f58ee252b614483b6cb30e",
+    "cause": "6da70b8a09767151f9600886023abaa6c7a85f5ad8d77991e09e9a2f5e8ce6dd",
+    "regression": "a56f7bdf37a1b425055cc870ad4e56e52b6ec26d6650efa071f7dea3106fd09b"
+  },
+  "points": {},
+  "scientific_status": "PARTIAL",
+  "per_toy_minimizer_gate": "NOT_VALIDATED",
+  "error": "AttributeError(\"'HypoTestResult' object has no attribute 'GetBackgroundAsAlt'\")"
+}
