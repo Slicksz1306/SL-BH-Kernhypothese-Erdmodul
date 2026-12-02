@@ -1,0 +1,86 @@
+{
+  "status": "DIAGNOSTIC_COMPLETE",
+  "scope": "TEV implementation diagnostic, same observed workspace; no CLs calculation",
+  "workspace_sha256": "6727389ee9fc987c54e5e0e50cecc21ddb922a0f726eccfeaf94f608af8f5abf",
+  "previous_q_fixed": 1.375925898551941,
+  "previous_q_lhc": 2.9023208618164062,
+  "results": {
+    "direct": {
+      "pdf_class": "RooSimultaneousOpt",
+      "nuisances": 149,
+      "global_observables": 149,
+      "fits": {
+        "start0_x0": {
+          "x": 0.0,
+          "status": 0,
+          "fit_status": 0,
+          "covQual": 3,
+          "edm": 5.4517878151660595e-06,
+          "nll": -502.41229481258466,
+          "initial_nll": 2.2197860737038777e-11,
+          "fit_min_nll": -502.41229481258466,
+          "float_parameters": 149
+        },
+        "start0_x1": {
+          "x": 1.0,
+          "status": 0,
+          "fit_status": 0,
+          "covQual": 3,
+          "edm": 3.5327924768045793e-06,
+          "nll": -501.7243313406443,
+          "initial_nll": -494.4307890198316,
+          "fit_min_nll": -501.7243313406443,
+          "float_parameters": 149
+        },
+        "start1_x1": {
+          "x": 1.0,
+          "status": 0,
+          "fit_status": 0,
+          "covQual": 3,
+          "edm": 4.57661245201138e-06,
+          "nll": -501.7243303445593,
+          "initial_nll": -17.32889862914759,
+          "fit_min_nll": -501.7243303445593,
+          "float_parameters": 149
+        },
+        "start1_x0": {
+          "x": 0.0,
+          "status": -1,
+          "fit_status": -1,
+          "covQual": 3,
+          "edm": 1.064505384368622e-05,
+          "nll": -502.41228956406707,
+          "initial_nll": -495.22538501550497,
+          "fit_min_nll": -502.41228956406707,
+          "float_parameters": 149
+        }
+      },
+      "q_fixed_by_order": {
+        "0": 1.3759269438806996,
+        "1": 1.3759184390155497
+      },
+      "all_fit_status_zero": false,
+      "order_consistent": true,
+      "grid_consistent": true
+    },
+    "unoptimized": {
+      "statistic": 1.0069040001781104e-07,
+      "sha256": "746d573af61d2539660a95df92f9f60d779082f834bb214b24de7ff45b8bb0dc",
+      "valid_output": true,
+      "delta_from_grid": -1.375925797861541
+    },
+    "optimized_no_product": {
+      "statistic": -0.3029334108874622,
+      "sha256": "1e76d7a5aae75b6e57354e5c89eda25f2aaebde502d994bcb425ee4e3d96dfd6",
+      "valid_output": true,
+      "delta_from_grid": -1.678859309439403
+    },
+    "optimized": {
+      "statistic": -0.3029334108874622,
+      "sha256": "609cbd49f196e2405724df7bd992b3f7fb75eda5237ecdedc779e495b01f9f10",
+      "valid_output": true,
+      "delta_from_grid": -1.678859309439403
+    }
+  },
+  "scientific_status": "PARTIAL"
+}

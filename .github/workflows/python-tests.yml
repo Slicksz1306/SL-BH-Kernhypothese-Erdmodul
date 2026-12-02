@@ -34,3 +34,6 @@ jobs:
 
       - name: Stage 3.94 multi-gate regressions
         run: python -m unittest -v test_stage3_94_multi_gate_closure.py
+
+      - name: Verify CMS EXO-24-011 evidence
+        run: python -B research/cms_exo_24_011_20261202/verify_bundle.py
